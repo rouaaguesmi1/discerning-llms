@@ -1,0 +1,646 @@
+{
+ "map-ch1": {
+  "chapter": "1",
+  "title": "Chapter 1: what it needs, and what needs it",
+  "alt": "Chapter 1 needs nothing from other chapters. It helps in chapter 2 (why steps help), chapter 4 (steps cost computing time).",
+  "caption": "Chapter 1 among its neighbors. Can you explain every idea on a blue bow? If not, go back to that chapter first.",
+  "size": [
+   720,
+   198
+  ],
+  "source": "scripts/figures_maps.py",
+  "data": []
+ },
+ "map-ch2": {
+  "chapter": "2",
+  "title": "Chapter 2: what it needs, and what needs it",
+  "alt": "Chapter 2 needs why steps help (from chapter 1). It helps in chapter 3 (a model that writes), chapter 4 (logits), chapter 5 (logits).",
+  "caption": "Chapter 2 among its neighbors. Can you explain every idea on a blue bow? If not, go back to that chapter first.",
+  "size": [
+   720,
+   269
+  ],
+  "source": "scripts/figures_maps.py",
+  "data": []
+ },
+ "map-ch3": {
+  "chapter": "3",
+  "title": "Chapter 3: what it needs, and what needs it",
+  "alt": "Chapter 3 needs a model that writes (from chapter 2). It helps in chapter 4 (the verifier), chapter 5 (the verifier), chapter 6 (the verifier as a reward), chapter 8 (the same test).",
+  "caption": "Chapter 3 among its neighbors. Can you explain every idea on a blue bow? If not, go back to that chapter first.",
+  "size": [
+   720,
+   295
+  ],
+  "source": "scripts/figures_maps.py",
+  "data": []
+ },
+ "map-ch4": {
+  "chapter": "4",
+  "title": "Chapter 4: what it needs, and what needs it",
+  "alt": "Chapter 4 needs steps cost computing time (from chapter 1), logits (from chapter 2), the verifier (from chapter 3). It helps in chapter 5 (several answers), chapter 6 (sampling).",
+  "caption": "Chapter 4 among its neighbors. Can you explain every idea on a blue bow? If not, go back to that chapter first.",
+  "size": [
+   720,
+   295
+  ],
+  "source": "scripts/figures_maps.py",
+  "data": []
+ },
+ "map-ch5": {
+  "chapter": "5",
+  "title": "Chapter 5: what it needs, and what needs it",
+  "alt": "Chapter 5 needs logits (from chapter 2), the verifier (from chapter 3), several answers (from chapter 4). It helps in chapter 6 (log probabilities), chapter 8 (log probability of every token).",
+  "caption": "Chapter 5 among its neighbors. Can you explain every idea on a blue bow? If not, go back to that chapter first.",
+  "size": [
+   720,
+   295
+  ],
+  "source": "scripts/figures_maps.py",
+  "data": []
+ },
+ "map-ch6": {
+  "chapter": "6",
+  "title": "Chapter 6: what it needs, and what needs it",
+  "alt": "Chapter 6 needs the verifier as a reward (from chapter 3), sampling (from chapter 4), log probabilities (from chapter 5). It helps in chapter 7 (the training step).",
+  "caption": "Chapter 6 among its neighbors. Can you explain every idea on a blue bow? If not, go back to that chapter first.",
+  "size": [
+   720,
+   269
+  ],
+  "source": "scripts/figures_maps.py",
+  "data": []
+ },
+ "map-ch7": {
+  "chapter": "7",
+  "title": "Chapter 7: what it needs, and what needs it",
+  "alt": "Chapter 7 needs the training step (from chapter 6). It helps in chapter 8 (answers with <think>).",
+  "caption": "Chapter 7 among its neighbors. Can you explain every idea on a blue bow? If not, go back to that chapter first.",
+  "size": [
+   720,
+   217
+  ],
+  "source": "scripts/figures_maps.py",
+  "data": []
+ },
+ "map-ch8": {
+  "chapter": "8",
+  "title": "Chapter 8: what it needs, and what needs it",
+  "alt": "Chapter 8 needs the same test (from chapter 3), log probability of every token (from chapter 5), answers with <think> (from chapter 7). It helps in no later chapter.",
+  "caption": "Chapter 8 among its neighbors. Can you explain every idea on a blue bow? If not, go back to that chapter first.",
+  "size": [
+   720,
+   235
+  ],
+  "source": "scripts/figures_maps.py",
+  "data": []
+ },
+ "map-C": {
+  "chapter": "C",
+  "title": "Appendix C: what it needs, and what needs it",
+  "alt": "Appendix C needs logits and cache (from chapter 2). It helps in chapter 2 (how the cache works).",
+  "caption": "Appendix C and the chapters around it. Blue bows show what you need first, yellow ones where it helps.",
+  "size": [
+   720,
+   232
+  ],
+  "source": "scripts/figures_maps.py",
+  "data": []
+ },
+ "map-D": {
+  "chapter": "D",
+  "title": "Appendix D: what it needs, and what needs it",
+  "alt": "Appendix D needs the score of the base model (from chapter 3), the blocks (from appendix C). It helps in chapter 8 (where teachers come from), chapter 3 (stronger models to test).",
+  "caption": "Appendix D and the chapters around it. Blue bows show what you need first, yellow ones where it helps.",
+  "size": [
+   720,
+   284
+  ],
+  "source": "scripts/figures_maps.py",
+  "data": []
+ },
+ "map-E": {
+  "chapter": "E",
+  "title": "Appendix E: what it needs, and what needs it",
+  "alt": "Appendix E needs the cache (from chapter 2), the mask (from appendix C). It helps in chapter 6 (groups of answers), chapter 4 (many samples), chapter 3 (faster tests).",
+  "caption": "Appendix E and the chapters around it. Blue bows show what you need first, yellow ones where it helps.",
+  "size": [
+   720,
+   310
+  ],
+  "source": "scripts/figures_maps.py",
+  "data": []
+ },
+ "map-F": {
+  "chapter": "F",
+  "title": "Appendix F: what it needs, and what needs it",
+  "alt": "Appendix F needs the verifier (from chapter 3), log probabilities (from chapter 5). It helps in chapter 6 (rewards without a verifier), chapter 3 (other ways to test).",
+  "caption": "Appendix F and the chapters around it. Blue bows show what you need first, yellow ones where it helps.",
+  "size": [
+   720,
+   284
+  ],
+  "source": "scripts/figures_maps.py",
+  "data": []
+ },
+ "map-G": {
+  "chapter": "G",
+  "title": "Appendix G: what it needs, and what needs it",
+  "alt": "Appendix G needs the stop token (from chapter 2). It helps in chapter 8 (try your own student).",
+  "caption": "Appendix G and the chapters around it. Blue bows show what you need first, yellow ones where it helps.",
+  "size": [
+   720,
+   232
+  ],
+  "source": "scripts/figures_maps.py",
+  "data": []
+ },
+ "pipeline": {
+  "chapter": "1",
+  "title": "The whole workflow on one page",
+  "alt": "A base model writes answers, a verifier checks them, and the evaluation gives the share of right answers. Two ways lead from there. More computing per question leaves the weights as they are: a request for steps, temperature and top-p, a vote of several answers, scores and best of N, critique and revision, in chapters 4 and 5. Training changes the weights: rollouts and rewards, advantages and GRPO, clipping and a KL term, a reward for the format, learning from a teacher, in chapters 6 to 8. Both ways lead to the same test, and from there back to the choice.",
+  "caption": "Go around once. At the end of each round stands a measurement with the same test, and it decides what you try next.",
+  "size": [
+   720,
+   528
+  ],
+  "source": "scripts/figures_diagrams.py",
+  "data": []
+ },
+ "training-pipeline": {
+  "chapter": "1",
+  "title": "Three ways to better reasoning, from the same base model",
+  "alt": "Text becomes a base model through pretraining, and a chat model through fine-tuning. From the base model, three methods branch off: more computing per answer in chapters 4 and 5, which leaves the weights unchanged, reinforcement learning in chapters 6 and 7, and distillation in chapter 8, which both change the weights. The same test from chapter 3 measures all of them.",
+  "caption": "Compare the three boxes in the middle. Which of them changes the weights of the model, and where does the signal for the change come from?",
+  "size": [
+   720,
+   421
+  ],
+  "source": "scripts/figures_diagrams.py",
+  "data": []
+ },
+ "pattern-matching": {
+  "chapter": "1",
+  "title": "One mechanism, with and without written steps",
+  "alt": "The question 17 plus 26 plus 38 answered in two ways. At once: a single prediction has to contain the whole calculation. In steps: the model first writes 17 plus 26 equals 43, reads this 43 again, writes 43 plus 38 equals 81, and then the result. Below, a scale runs from familiar questions, where memory is enough, to new questions, where the steps have to lead to the answer.",
+  "caption": "Follow the number 43. In the second row it is written down, so the next prediction can read it. What does the text at the bottom warn you about?",
+  "size": [
+   720,
+   478
+  ],
+  "source": "scripts/figures_diagrams.py",
+  "data": []
+ },
+ "generation-loop": {
+  "chapter": "2",
+  "title": "Three rounds of text generation",
+  "alt": "Three rounds. Round 1: the most likely next token is practice with 15%. Round 2: the most likely next token is it with 62%. Round 3: the most likely next token is . with 42%.",
+  "caption": "Read one row from left to right, then look at the start of the next row: the chosen token has joined the text. How sure is the model in each round?",
+  "size": [
+   720,
+   454
+  ],
+  "source": "scripts/figures_diagrams.py",
+  "data": [
+   "experiments/results/examples.json"
+  ]
+ },
+ "kv-cache": {
+  "chapter": "2",
+  "title": "What the key-value cache saves",
+  "alt": "Two grids for a question of 5 tokens and 4 new tokens. Without a cache the model computes 5, 6, 7, 8 tokens, together 26. With a cache it computes 5, 1, 1, 1, together 8, and reads the others from memory.",
+  "caption": "Compare the two sums. How does the difference grow when the answer gets longer?",
+  "size": [
+   720,
+   325
+  ],
+  "source": "scripts/figures_diagrams.py",
+  "data": []
+ },
+ "verifier-pipeline": {
+  "chapter": "3",
+  "title": "From a written answer to a verdict",
+  "alt": "A table with five answers. So \\boxed{\\dfrac{3}{4}}.: extracted \\dfrac{3}{4}, normalized (3)/(4), same text, verdict right, in truth right. It is \\boxed{0.75}.: extracted 0.75, normalized 0.75, same value, verdict right, in truth right. The result is 3/4.: extracted 3/4, normalized 3/4, same value, verdict right, in truth right. So \\boxed{\\frac{4}{3}}.: extracted \\frac{4}{3}, normalized (4)/(3), different value, verdict wrong, in truth wrong. That is \\boxed{75\\%}.: extracted 75\\%, normalized 75, different value, verdict wrong, in truth right.",
+  "caption": "Compare the last two columns. In which row is the grader wrong, and which step caused it?",
+  "size": [
+   720,
+   400
+  ],
+  "source": "scripts/figures_diagrams.py",
+  "data": []
+ },
+ "refinement-loop": {
+  "chapter": "5",
+  "title": "Self-refinement: draft, criticize, revise, decide",
+  "alt": "The model writes a draft for a question. It criticizes the draft and writes a revision with the help of the critique. A score compares the old and the new version, the better one stays, and the next round begins with it. After the last round it becomes the final answer.",
+  "caption": "Find the place where the loop could notice that a revision is worse. What does it look at, if the solution is unknown?",
+  "size": [
+   720,
+   400
+  ],
+  "source": "scripts/figures_diagrams.py",
+  "data": []
+ },
+ "rlhf-rlvr": {
+  "chapter": "6",
+  "title": "Two sources of a reward",
+  "alt": "Reinforcement learning from human feedback: the model writes answers, people compare some of them, a reward model learns from the comparisons, and it scores all answers. Reinforcement learning with verifiable rewards: the model writes answers, and a program compares the result with the known solution. In both cases the score updates the model.",
+  "caption": "Both rows end with the same kind of update. Compare the parts in the middle: who decides what a good answer is, and what has to be built first?",
+  "size": [
+   720,
+   416
+  ],
+  "source": "scripts/figures_diagrams.py",
+  "data": []
+ },
+ "grpo-step": {
+  "chapter": "6",
+  "title": "One GRPO step in five parts",
+  "alt": "Four answers with reward, advantage, log probability, and probability before and after one update. \\boxed{15}: reward 1, advantage +0.87, probability 12.0% before and 20.3% after. \\boxed{5}: reward 0, advantage -0.87, probability 45.2% before and 36.2% after. <think>8+7=15</think>\\boxed{15}: reward 1, advantage +0.87, probability 10.3% before and 15.0% after. \\boxed{5}: reward 0, advantage -0.87, probability 45.2% before and 36.2% after.",
+  "caption": "Follow the second and the fourth answer. They are equal, wrong, and the most likely ones before the update. What happens to them, and what happens to the right answers?",
+  "size": [
+   720,
+   381
+  ],
+  "source": "scripts/figures_diagrams.py",
+  "data": [
+   "experiments/results/toy-step.json"
+  ]
+ },
+ "clipping": {
+  "chapter": "7",
+  "title": "What clipping does to a single answer",
+  "alt": "Two charts of the objective against the policy ratio, with a clip range from 0.8 to 1.2. For a good answer, the value rises with the ratio and is flat above 1.2. For a bad answer, the rule printed in the book is flat below 0.8 and falls above it. The older rule falls below 1.2 and is flat above, so a bad answer that has become more likely gets no push back.",
+  "caption": "Flat parts give no gradient. On the right side, compare what the two rules do with a bad answer that has become more likely (ratio above 1.2).",
+  "size": [
+   720,
+   437
+  ],
+  "source": "scripts/figures_diagrams.py",
+  "data": []
+ },
+ "format-reward": {
+  "chapter": "7",
+  "title": "A second reward for the format",
+  "alt": "Five answers and their rewards. right, with thoughts: answer 1, format 1, sum 2, format only with a right answer 2. right, without tags: answer 1, format 0, sum 1, format only with a right answer 1. wrong, with thoughts: answer 0, format 1, sum 1, format only with a right answer 0. right, empty thoughts: answer 1, format 1, sum 2, format only with a right answer 2. right, tags swapped: answer 1, format 0, sum 1, format only with a right answer 1.",
+  "caption": "Compare the second and the third answer. With which of the two totals does a wrong answer in the right format earn as much as a right answer without it?",
+  "size": [
+   720,
+   459
+  ],
+  "source": "scripts/figures_diagrams.py",
+  "data": []
+ },
+ "distillation-pipeline": {
+  "chapter": "8",
+  "title": "Distillation: from a teacher's text to a student's weights",
+  "alt": "A large teacher model answers 12,000 training problems with thoughts and a result. Examples longer than 2,048 tokens are removed, which leaves 6,682 examples from DeepSeek-R1 and 5,746 examples from Qwen3 235B. They are put into the format of the student, which learns to predict every token of the answer. The test uses 500 other problems.",
+  "caption": "Look at the filter. It keeps about half of the examples. Which problems do you expect to lose more often, easy or hard ones?",
+  "size": [
+   720,
+   411
+  ],
+  "source": "scripts/figures_diagrams.py",
+  "data": []
+ },
+ "qwen3-blocks": {
+  "chapter": "C",
+  "title": "Qwen3 0.6B from token IDs to scores",
+  "alt": "Token IDs pass an embedding with 1,024 numbers per token, 28 equal blocks, a normalization and an output matrix that is the embedding again, and become 151,936 scores per position. Each block normalizes, applies attention with 16 query heads and 8 key-value heads, adds the result to its input, normalizes, applies a gated feedforward layer with 3,072 inner values, and adds again.",
+  "caption": "Follow the data on the left and read its shape after every part. Then find the same places inside the block on the right. Which part lets tokens exchange information?",
+  "size": [
+   720,
+   561
+  ],
+  "source": "scripts/figures_diagrams.py",
+  "data": []
+ },
+ "prompt-wording": {
+  "chapter": "3",
+  "title": "One model, five prompts",
+  "alt": "Accuracy of the same model with five prompts. “Answer the question”, “Question:”: 15.4%. only the label becomes “Problem:”: 16.4%. only “Solve the problem”: 18%. both changes (exercise 3.4): 28.8%. first prompt, plus “step by step”: 40.2%.",
+  "caption": "Two small changes to the prompt do little on their own. Look at the row with both, and compare the sizes of the intervals with the differences.",
+  "size": [
+   720,
+   300
+  ],
+  "source": "scripts/figures_charts.py",
+  "data": [
+   "experiments/results/prompts.json"
+  ]
+ },
+ "length-limits": {
+  "chapter": "3",
+  "title": "The length limit is part of the result",
+  "alt": "Accuracy against the length limit. base model: 10.4% at 64 tokens, 11.8% at 256, 15.4% at 2,048. asked for steps: 3.4% at 64 tokens, 14.2% at 256, 40.2% at 2,048. 50 steps of GRPO: 3.8% at 64 tokens, 21.8% at 256, 45.4% at 2,048.",
+  "caption": "Read the chart at 256 tokens and again at 2,048. How would your ranking of the three models change?",
+  "size": [
+   720,
+   398
+  ],
+  "source": "scripts/figures_charts.py",
+  "data": [
+   "experiments/results/limits.json"
+  ]
+ },
+ "accuracy-by-level": {
+  "chapter": "3",
+  "title": "Easy and hard problems",
+  "alt": "Accuracy by level from 1 to 5. base model: 23.3%, 26.7%, 24.8%, 7.8%, 5.2%. asked for steps: 79.1%, 60%, 46.7%, 30.5%, 18.7%. 50 steps of GRPO: 81.4%, 70%, 55.2%, 38.3%, 16.4%.",
+  "caption": "An average hides the difficulty. Where do the methods help most, and where do they all stay low?",
+  "size": [
+   720,
+   398
+  ],
+  "source": "scripts/figures_charts.py",
+  "data": [
+   "experiments/results/base-greedy.json",
+   "experiments/results/base-cot-greedy.json",
+   "experiments/results/ckpt-grpo-ch6-50.json"
+  ]
+ },
+ "temperature": {
+  "chapter": "4",
+  "title": "One set of scores, three temperatures",
+  "alt": "Probabilities of the likely tokens. At temperature 0.5: practice 41%, all tokens that are not listed 6%. At temperature 1: practice 15%, all tokens that are not listed 52%. At temperature 1.5: practice 4%, all tokens that are not listed 83%.",
+  "caption": "Follow one token through the three columns, and then the last row. Temperature never changes the order. What does it change?",
+  "size": [
+   720,
+   310
+  ],
+  "source": "scripts/figures_charts.py",
+  "data": [
+   "experiments/results/examples.json"
+  ]
+ },
+ "top-p": {
+  "chapter": "4",
+  "title": "Top-p keeps the smallest group of likely tokens",
+  "alt": "Columns with the probabilities of the 20 most likely tokens and a line with their running sum. The sum passes 0.8 at token 9.",
+  "caption": "The running sum crosses the limit at one token. The rule printed in the book keeps this token, the older rule drops it. When does this matter most?",
+  "size": [
+   720,
+   405
+  ],
+  "source": "scripts/figures_charts.py",
+  "data": [
+   "experiments/results/examples.json"
+  ]
+ },
+ "self-consistency": {
+  "chapter": "4",
+  "title": "10 answers, one vote",
+  "alt": "What is the smallest prime number greater than 90? The answers of 10 samples: 97 8 times, 2633 1 times, 90 1 times. The vote picks 97, and the solution is 97.",
+  "caption": "Count the votes yourself. What would the vote do if most samples made the same mistake?",
+  "size": [
+   720,
+   393
+  ],
+  "source": "scripts/figures_charts.py",
+  "data": [
+   "experiments/results/examples.json"
+  ]
+ },
+ "best-of-n": {
+  "chapter": "4",
+  "title": "Best of N: a score chooses instead of a vote",
+  "alt": "What is the smallest prime number greater than 90? Ten samples with their answer, rule score and average probability per token. The rule picks sample 7, the probability sample 1.",
+  "caption": "Each score picks its own favorite. Why is the model so sure of its longest answer?",
+  "size": [
+   720,
+   449
+  ],
+  "source": "scripts/figures_charts.py",
+  "data": [
+   "experiments/results/examples.json"
+  ]
+ },
+ "cost": {
+  "chapter": "4",
+  "title": "What a right answer costs",
+  "alt": "Accuracy against tokens per problem. base model: 15.4% for 90 tokens. other prompt: 28.8% for 703 tokens. asked for steps: 40.2% for 687 tokens. 50 steps of GRPO: 45.4% for 591 tokens. reasoning variant: 52.8% for 1,346 tokens.",
+  "caption": "Up is better, left is cheaper. Which results would you call an improvement at equal cost, and which ones are simply bought with more tokens?",
+  "size": [
+   720,
+   437
+  ],
+  "source": "scripts/figures_charts.py",
+  "data": [
+   "experiments/runs.json",
+   "experiments/results/base-greedy.json",
+   "experiments/results/base-greedy-problem.json",
+   "experiments/results/base-cot-greedy.json",
+   "experiments/results/ckpt-grpo-ch6-50.json",
+   "experiments/results/reasoning-greedy.json"
+  ]
+ },
+ "token-logprobs": {
+  "chapter": "5",
+  "title": "How sure was the model of every token?",
+  "alt": "The end of a wrong answer to “What is the smallest prime number greater than 90?” 91 is 7 · 13. Numbers are log probabilities. All 195 tokens: sum −19.9, average −0.102.",
+  "caption": "Find the token where the answer goes wrong. How sure was the model there, and how sure is it of its final result?",
+  "size": [
+   720,
+   333
+  ],
+  "source": "scripts/figures_charts.py",
+  "data": [
+   "experiments/results/examples.json"
+  ]
+ },
+ "toy-grpo": {
+  "chapter": "6",
+  "title": "GRPO in the toy world: three learning rates",
+  "alt": "Hidden sums solved during GRPO training. learning rate 0.0003: from 54.7% to 99.3%, best 99.3%. 0.001: from 54.7% to 62%, best 86.7%. 0.003: from 54.7% to 6.7%, best 54.7%.",
+  "caption": "One number of the configuration decides here. What does the curve with the largest learning rate tell you about a run that you look at only once, at the end?",
+  "size": [
+   720,
+   398
+  ],
+  "source": "scripts/figures_charts.py",
+  "data": [
+   "experiments/results/toy-grpo.json"
+  ]
+ },
+ "grpo-results": {
+  "chapter": "6",
+  "title": "GRPO on MATH, tested on MATH-500",
+  "alt": "Accuracy on 500 problems. base model: 15.4% (our run). base model: 15.2% (book). base model, asked for steps: 40.2% (our run). base model, asked for steps: 40.6% (book). after 50 steps of GRPO: 45.4% (our run). after 50 steps of GRPO: 47.4% (book).",
+  "caption": "Compare the checkpoint with the second row, not only with the first one. How much of its gain does a single sentence in the prompt give you without any training?",
+  "size": [
+   720,
+   251
+  ],
+  "source": "scripts/figures_charts.py",
+  "data": [
+   "experiments/results/base-greedy.json",
+   "experiments/results/base-cot-greedy.json",
+   "experiments/results/ckpt-grpo-ch6-50.json"
+  ]
+ },
+ "published-training": {
+  "chapter": "7",
+  "title": "Four training runs of the book's author",
+  "alt": "Accuracy during four published GRPO runs. Basic loop (section 7.3): starts at 15.6%, best 46.2%, ends at 33%. Clipped ratios (section 7.4): starts at 15.6%, best 45.6%, ends at 41.6%. Clipping and KL term (7.5): starts at 15.6%, best 40.8%, ends at 0%. Format reward (7.6): starts at 50.8%, best 56.2%, ends at 35%.",
+  "caption": "Four long runs, and none of them ends at its best point. Where would you have stopped each one, and what would you have needed to measure to know it?",
+  "size": [
+   720,
+   495
+  ],
+  "source": "scripts/figures_charts.py",
+  "data": [
+   "experiments/published/training-logs.json"
+  ]
+ },
+ "grpo-variants": {
+  "chapter": "7",
+  "title": "Ten changes to GRPO in the toy world",
+  "alt": "Share of hidden sums solved at the end, average of five runs. baseline: 99.3%. two updates: 92.7%. two updates, clip 0.2: 99.3%. two updates, clip 10: 95.3%. sampled KL: 98.7%. KL as in the GRPO paper: 100%. exact KL: 97.3%. format reward: 98.7%. conditional format reward: 99.3%. half a reward without a box: 98.7%. skip silent groups: 98.7%.",
+  "caption": "Gray is the basic loop. Which changes help in this small world, which ones slow the training down, and which ones make it less reliable?",
+  "size": [
+   720,
+   760
+  ],
+  "source": "scripts/figures_charts.py",
+  "data": [
+   "experiments/results/toy-variants.json"
+  ]
+ },
+ "kl-alone": {
+  "chapter": "7",
+  "title": "A KL term on its own",
+  "alt": "Entropy over 200 training steps. term of section 7.5, one update per step: from 0.32 to 1.47. term of the GRPO paper, one update per step: from 0.32 to 0.33. term of section 7.5, two updates per step: from 0.32 to 4.47. term of the GRPO paper, two updates per step: from 0.32 to 0.35. Pure chance is 4.62.",
+  "caption": "All rewards are equal, so nothing should change. Compare the two lines in each panel: only the formula of the KL term differs. What does the one of section 7.5 push the model towards?",
+  "size": [
+   720,
+   395
+  ],
+  "source": "scripts/figures_charts.py",
+  "data": [
+   "experiments/results/toy-kl-alone.json"
+  ]
+ },
+ "ratios": {
+  "chapter": "7",
+  "title": "Eight updates with the same four answers",
+  "alt": "Policy ratios after each of eight updates. With no clipping: right answers end at 4.34 and 3.58, wrong ones at 0.02. With clip 0.2: right answers end at 2.55 and 2.50, wrong ones at 0.05.",
+  "caption": "With clipping, the gradient is zero after two updates, and still the ratios keep moving. Which part of the optimizer remembers the direction?",
+  "size": [
+   720,
+   376
+  ],
+  "source": "scripts/figures_charts.py",
+  "data": [
+   "experiments/results/toy-step.json"
+  ]
+ },
+ "length-filter": {
+  "chapter": "8",
+  "title": "What survives a limit of 2,048 tokens",
+  "alt": "Share of teacher answers with at most 2,048 tokens, by level 1 to 5. DeepSeek-R1: 95%, 80%, 70%, 49%, 25%, 56.6% overall. Qwen3 235B-A22B: 86%, 72%, 51%, 27%, 12%, 41.2% overall.",
+  "caption": "The limit looks harmless as an average. Look at level 5: what does the student learn less about, and which teacher suffers more from the filter?",
+  "size": [
+   720,
+   398
+  ],
+  "source": "scripts/figures_charts.py",
+  "data": [
+   "experiments/results/teachers.json"
+  ]
+ },
+ "toy-distillation": {
+  "chapter": "8",
+  "title": "Distillation in the toy world",
+  "alt": "Share of hidden sums solved after distillation. before the training: 55%. right answers with thoughts: 83%. right answers without tags: 77%. half of the answers wrong: 65%. half wrong, then filtered: 75%. all answers wrong: 22%. only 20 examples: 83%. no pretraining: 11%.",
+  "caption": "The lines go from the worst to the best of five runs. Which properties of the teacher's examples does the student need, and which ones does it copy although they are harmful?",
+  "size": [
+   720,
+   382
+  ],
+  "source": "scripts/figures_charts.py",
+  "data": [
+   "experiments/results/toy-distillation.json"
+  ]
+ },
+ "teacher-surprise": {
+  "chapter": "8",
+  "title": "How surprising is the teacher's text?",
+  "alt": "Loss by position in the answer. DeepSeek-R1: 1.72 for the first tokens, 0.87 for the last ones shown. Qwen3 235B: 1.63 for the first tokens, 0.71 for the last ones shown.",
+  "caption": "Both curves fall: the longer the model has read a teacher's thoughts, the easier they are to continue. Which teacher is closer to the student before any training?",
+  "size": [
+   720,
+   398
+  ],
+  "source": "scripts/figures_charts.py",
+  "data": [
+   "experiments/results/teacher-surprise.json"
+  ]
+ },
+ "results": {
+  "chapter": "8",
+  "title": "Every version of Qwen3 0.6B on one scale",
+  "alt": "Accuracy of all tested versions. base model: 15.4% (our run). base model: 15.2% (book). other prompt (exercise 3.4): 28.8% (our run). other prompt (exercise 3.4): 31.2% (book). asked for steps: 40.2% (our run). asked for steps: 40.6% (book). 50 steps of GRPO: 45.4% (our run). 50 steps of GRPO: 47.4% (book). reasoning variant: 52.8% (our run). reasoning variant: 48.2% (book). reasoning variant, longer limit, 200 problems: 53.5% (our run).",
+  "caption": "All versions of the same small model, tested with the same grader. Which differences are larger than the intervals, and where do our runs miss the published numbers?",
+  "size": [
+   720,
+   334
+  ],
+  "source": "scripts/figures_charts.py",
+  "data": [
+   "experiments/runs.json",
+   "experiments/results/base-greedy.json",
+   "experiments/results/base-greedy-problem.json",
+   "experiments/results/base-cot-greedy.json",
+   "experiments/results/base-cot-top-p.json",
+   "experiments/results/ckpt-grpo-ch6-50.json",
+   "experiments/results/ckpt-grpo-tracking-500.json",
+   "experiments/results/ckpt-grpo-clip-500.json",
+   "experiments/results/ckpt-distill-r1-3-n200.json",
+   "experiments/results/ckpt-distill-qwen3-1-n200.json",
+   "experiments/results/reasoning-greedy.json",
+   "experiments/results/reasoning-long.json"
+  ]
+ },
+ "batch-places": {
+  "chapter": "E",
+  "title": "24 answers on four places",
+  "alt": "Two timelines with four places. Fixed batches of four: 8,961 steps. A free place takes the next answer: 5,046 steps.",
+  "caption": "Pale areas are places that wait. Which single answer keeps the first batch waiting the longest, and what happens to it in the lower picture?",
+  "size": [
+   720,
+   300
+  ],
+  "source": "scripts/figures_charts.py",
+  "data": [
+   "experiments/results/outcomes.json"
+  ]
+ },
+ "multiple-choice": {
+  "chapter": "F",
+  "title": "One test, five ways to read an answer",
+  "alt": "Accuracy by the way the answer is read. most likely letter: 33.7%. first letter in the text: 29.6%. stated letter: 28.5%. option text, sum: 28.5%. option text, average per token: 36.7%. pure guessing: 25%.",
+  "caption": "The model and its answers are the same in all five rows. How large is the effect of the way we read them, compared with the distance to pure guessing?",
+  "size": [
+   720,
+   314
+  ],
+  "source": "scripts/figures_charts.py",
+  "data": [
+   "experiments/results/multiple-choice.json"
+  ]
+ },
+ "answer-position": {
+  "chapter": "F",
+  "title": "The model likes some letters more than others",
+  "alt": "Share of picks by letter. A: 18.6%. B: 46.9%. C: 25.4%. D: 9.1%. An unbiased model would pick each letter in a quarter of the cases.",
+  "caption": "The right answers are spread evenly. Which letters does the model prefer, no matter what stands behind them?",
+  "size": [
+   720,
+   331
+  ],
+  "source": "scripts/figures_charts.py",
+  "data": [
+   "experiments/results/multiple-choice.json"
+  ]
+ }
+}

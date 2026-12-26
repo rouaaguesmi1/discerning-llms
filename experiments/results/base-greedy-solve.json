@@ -1,0 +1,210 @@
+{
+  "fingerprint": "d82c98c2b09f",
+  "started": "2026-12-25T18:41:03Z",
+  "config": {
+    "name": "base-greedy-solve",
+    "dataset": "math500",
+    "limit": null,
+    "subset_seed": 0,
+    "prompt": "math-solve",
+    "suffix": "none",
+    "grader": "book",
+    "batch_size": 1,
+    "model": {
+      "variant": "base",
+      "weights": null,
+      "device": "auto",
+      "dtype": "bfloat16",
+      "compile": false
+    },
+    "generation": {
+      "max_new_tokens": 2048,
+      "temperature": 0.0,
+      "top_p": 1.0,
+      "top_p_rule": "printed",
+      "num_samples": 1,
+      "seed": 0
+    },
+    "refinement": null,
+    "notes": "X3.2: only the instruction of that prompt, \"Solve the problem\" instead of \"Answer the question\"."
+  },
+  "templates": {
+    "question": "You are a helpful math assistant.\nSolve the problem and write the final result on a new line as:\n\\boxed{ANSWER}\n\nQuestion:\n{problem}\n\nAnswer:"
+  },
+  "environment": {
+    "python": "3.12.1",
+    "system": "Windows 11",
+    "packages": {
+      "torch": "2.10.0+cu126",
+      "tokenizers": "0.23.3",
+      "sympy": "1.14.0",
+      "numpy": "2.0.2"
+    },
+    "hardware": {
+      "device": "cuda",
+      "name": "NVIDIA GeForce RTX 3050 Ti Laptop GPU",
+      "cuda": "12.6",
+      "memory_gb": 4.29
+    },
+    "code": "b3307964c98f+changes"
+  },
+  "finished": "2026-12-25T18:56:12Z",
+  "metrics": {
+    "correct": 90,
+    "total": 500,
+    "accuracy": 0.18,
+    "interval": [
+      0.148804907912759,
+      0.21607466998263444
+    ],
+    "answers": 500,
+    "graders": {
+      "book": {
+        "correct": 90,
+        "total": 500,
+        "accuracy": 0.18,
+        "interval": [
+          0.148804907912759,
+          0.21607466998263444
+        ]
+      },
+      "careful": {
+        "correct": 94,
+        "total": 500,
+        "accuracy": 0.188,
+        "interval": [
+          0.15617996413496654,
+          0.22457762431304207
+        ]
+      }
+    },
+    "no_box_share": 0.664,
+    "nothing_found_share": 0.002,
+    "cut_off_share": 0.076,
+    "undecided_share": 0.096,
+    "tokens": {
+      "total": 164507,
+      "mean": 329.014,
+      "median": 6.0,
+      "longest": 2048
+    },
+    "by_subject": {
+      "Algebra": {
+        "correct": 30,
+        "total": 124,
+        "accuracy": 0.24193548387096775,
+        "interval": [
+          0.1750499670451079,
+          0.32432996345330645
+        ]
+      },
+      "Counting & Probability": {
+        "correct": 4,
+        "total": 38,
+        "accuracy": 0.10526315789473684,
+        "interval": [
+          0.04170257347553526,
+          0.24130521722887316
+        ]
+      },
+      "Geometry": {
+        "correct": 8,
+        "total": 41,
+        "accuracy": 0.1951219512195122,
+        "interval": [
+          0.10234437385158025,
+          0.3401358518706343
+        ]
+      },
+      "Intermediate Algebra": {
+        "correct": 15,
+        "total": 97,
+        "accuracy": 0.15463917525773196,
+        "interval": [
+          0.09601122102239842,
+          0.2395795093821221
+        ]
+      },
+      "Number Theory": {
+        "correct": 11,
+        "total": 62,
+        "accuracy": 0.1774193548387097,
+        "interval": [
+          0.10206437766005086,
+          0.2904156688569637
+        ]
+      },
+      "Prealgebra": {
+        "correct": 15,
+        "total": 82,
+        "accuracy": 0.18292682926829268,
+        "interval": [
+          0.1141102185364291,
+          0.2801218842914394
+        ]
+      },
+      "Precalculus": {
+        "correct": 7,
+        "total": 56,
+        "accuracy": 0.125,
+        "interval": [
+          0.06189068695717122,
+          0.2362547655819014
+        ]
+      }
+    },
+    "by_level": {
+      "1": {
+        "correct": 19,
+        "total": 43,
+        "accuracy": 0.4418604651162791,
+        "interval": [
+          0.30433309839170514,
+          0.5889238554717591
+        ]
+      },
+      "2": {
+        "correct": 29,
+        "total": 90,
+        "accuracy": 0.32222222222222224,
+        "interval": [
+          0.2346677118619395,
+          0.4243316216720434
+        ]
+      },
+      "3": {
+        "correct": 18,
+        "total": 105,
+        "accuracy": 0.17142857142857143,
+        "interval": [
+          0.11127785378367308,
+          0.25477253962688484
+        ]
+      },
+      "4": {
+        "correct": 17,
+        "total": 128,
+        "accuracy": 0.1328125,
+        "interval": [
+          0.08460228531840389,
+          0.20242016694495388
+        ]
+      },
+      "5": {
+        "correct": 7,
+        "total": 134,
+        "accuracy": 0.05223880597014925,
+        "interval": [
+          0.025532002054082972,
+          0.1039026322956776
+        ]
+      }
+    },
+    "compute": {
+      "seconds": 908.9,
+      "tokens_per_second": 181.0,
+      "seconds_per_answer": 1.818,
+      "peak_memory_gb": 3.12
+    }
+  }
+}

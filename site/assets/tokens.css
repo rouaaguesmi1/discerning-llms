@@ -1,0 +1,30 @@
+/* Made by scripts/build_site.py from discerning_llms/visualization/theme.py. Change the colors there. */
+:root{color-scheme:light;--surface:#f4f6f8;--raise:#ffffff;--ink:#17202a;--mute:#55626f;--axis:#8996a3;--line:#d3dae1;--grid:#e2e7eb;--acc:#7a5600;--s1:#2d6fb7;--s2:#b88100;--s3:#8d2b66;--t1:#e1ebf6;--t2:#f7ecd2;--t3:#f3e3ec;--t0:#e8edf1;--right:#1a7a3c;--wrong:#b8342b;--t-right:#dff1e4;--t-wrong:#f9e2e0;--r0:#e9f0f8;--r1:#c5d9ee;--r2:#96badf;--r3:#5f95cd;--r4:#2d6fb7;--r5:#1b4d85;--on-strong:#ffffff;}
+:root[data-theme=dark]{color-scheme:dark;--surface:#141b22;--raise:#1c252e;--ink:#e7ecf1;--mute:#a3b1be;--axis:#647382;--line:#2f3b46;--grid:#25303a;--acc:#e5b649;--s1:#5b9bd8;--s2:#c08f1f;--s3:#b5497f;--t1:#1d3147;--t2:#3a2e14;--t3:#3c2132;--t0:#26313b;--right:#4fbf73;--wrong:#ee7d74;--t-right:#16331f;--t-wrong:#421f1d;--r0:#1b2836;--r1:#203c59;--r2:#2a557f;--r3:#336798;--r4:#5b9bd8;--r5:#a5cdf2;--on-strong:#0e1419;}
+@media (prefers-color-scheme:dark){:root:not([data-theme]){color-scheme:dark;--surface:#141b22;--raise:#1c252e;--ink:#e7ecf1;--mute:#a3b1be;--axis:#647382;--line:#2f3b46;--grid:#25303a;--acc:#e5b649;--s1:#5b9bd8;--s2:#c08f1f;--s3:#b5497f;--t1:#1d3147;--t2:#3a2e14;--t3:#3c2132;--t0:#26313b;--right:#4fbf73;--wrong:#ee7d74;--t-right:#16331f;--t-wrong:#421f1d;--r0:#1b2836;--r1:#203c59;--r2:#2a557f;--r3:#336798;--r4:#5b9bd8;--r5:#a5cdf2;--on-strong:#0e1419;}}
+.fi-surface{fill:var(--surface)}.st-surface{stroke:var(--surface)}
+.fi-raise{fill:var(--raise)}.st-raise{stroke:var(--raise)}
+.fi-ink{fill:var(--ink)}.st-ink{stroke:var(--ink)}
+.fi-mute{fill:var(--mute)}.st-mute{stroke:var(--mute)}
+.fi-axis{fill:var(--axis)}.st-axis{stroke:var(--axis)}
+.fi-line{fill:var(--line)}.st-line{stroke:var(--line)}
+.fi-grid{fill:var(--grid)}.st-grid{stroke:var(--grid)}
+.fi-acc{fill:var(--acc)}.st-acc{stroke:var(--acc)}
+.fi-s1{fill:var(--s1)}.st-s1{stroke:var(--s1)}
+.fi-s2{fill:var(--s2)}.st-s2{stroke:var(--s2)}
+.fi-s3{fill:var(--s3)}.st-s3{stroke:var(--s3)}
+.fi-t1{fill:var(--t1)}.st-t1{stroke:var(--t1)}
+.fi-t2{fill:var(--t2)}.st-t2{stroke:var(--t2)}
+.fi-t3{fill:var(--t3)}.st-t3{stroke:var(--t3)}
+.fi-t0{fill:var(--t0)}.st-t0{stroke:var(--t0)}
+.fi-right{fill:var(--right)}.st-right{stroke:var(--right)}
+.fi-wrong{fill:var(--wrong)}.st-wrong{stroke:var(--wrong)}
+.fi-t-right{fill:var(--t-right)}.st-t-right{stroke:var(--t-right)}
+.fi-t-wrong{fill:var(--t-wrong)}.st-t-wrong{stroke:var(--t-wrong)}
+.fi-r0{fill:var(--r0)}.st-r0{stroke:var(--r0)}
+.fi-r1{fill:var(--r1)}.st-r1{stroke:var(--r1)}
+.fi-r2{fill:var(--r2)}.st-r2{stroke:var(--r2)}
+.fi-r3{fill:var(--r3)}.st-r3{stroke:var(--r3)}
+.fi-r4{fill:var(--r4)}.st-r4{stroke:var(--r4)}
+.fi-r5{fill:var(--r5)}.st-r5{stroke:var(--r5)}
+.fi-on-strong{fill:var(--on-strong)}.st-on-strong{stroke:var(--on-strong)}

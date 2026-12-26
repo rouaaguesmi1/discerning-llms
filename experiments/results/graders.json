@@ -1,0 +1,80 @@
+{
+ "name": "graders",
+ "kind": "comparison",
+ "question": "How often do the two graders disagree on real answers?",
+ "runs": {
+  "base-greedy": "46f5d8225d43",
+  "base-cot-greedy": "5b0f5078ab21",
+  "reasoning-greedy": "4af6e5316f1d",
+  "ckpt-grpo-ch6-50": "8dc4e61e2213"
+ },
+ "finished": "2026-12-25T21:18:19Z",
+ "environment": {
+  "python": "3.12.1",
+  "system": "Windows 11",
+  "packages": {
+   "torch": "2.10.0+cu126",
+   "tokenizers": "0.23.3",
+   "sympy": "1.14.0",
+   "numpy": "2.0.2"
+  },
+  "hardware": {
+   "device": "cuda",
+   "name": "NVIDIA GeForce RTX 3050 Ti Laptop GPU",
+   "cuda": "12.6",
+   "memory_gb": 4.29
+  },
+  "code": "872791a3f87b+changes"
+ },
+ "results": {
+  "base-greedy": {
+   "answers": 500,
+   "both_accept": 77,
+   "both_reject": 418,
+   "only_book_accepts": 0,
+   "only_careful_accepts": 5,
+   "kinds_of_disputed_answers": {
+    "relation": 3,
+    "number": 1,
+    "tuple": 1
+   }
+  },
+  "base-cot-greedy": {
+   "answers": 500,
+   "both_accept": 201,
+   "both_reject": 287,
+   "only_book_accepts": 0,
+   "only_careful_accepts": 12,
+   "kinds_of_disputed_answers": {
+    "number": 9,
+    "relation": 1,
+    "tuple": 1,
+    "matrix": 1
+   }
+  },
+  "reasoning-greedy": {
+   "answers": 500,
+   "both_accept": 263,
+   "both_reject": 218,
+   "only_book_accepts": 1,
+   "only_careful_accepts": 18,
+   "kinds_of_disputed_answers": {
+    "number": 15,
+    "tuple": 3,
+    "matrix": 1
+   }
+  },
+  "ckpt-grpo-ch6-50": {
+   "answers": 500,
+   "both_accept": 227,
+   "both_reject": 257,
+   "only_book_accepts": 0,
+   "only_careful_accepts": 16,
+   "kinds_of_disputed_answers": {
+    "number": 13,
+    "matrix": 2,
+    "tuple": 1
+   }
+  }
+ }
+}

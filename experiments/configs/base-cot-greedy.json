@@ -1,0 +1,13 @@
+{
+  "name": "base-cot-greedy",
+  "dataset": "math500",
+  "prompt": "math",
+  "suffix": "cot",
+  "model": {
+    "variant": "base"
+  },
+  "generation": {
+    "max_new_tokens": 2048
+  },
+  "notes": "R4.3: chain-of-thought prompt. Book: 40.6% (Table 4.1, row 3)."
+}

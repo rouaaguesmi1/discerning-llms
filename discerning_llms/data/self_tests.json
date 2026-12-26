@@ -1,0 +1,515 @@
+{
+ "01": [
+  {
+   "question": "A model writes three wrong steps and then the right final answer. Does a final-answer verifier count it as right?",
+   "form": "yes or no",
+   "answer": "yes",
+   "hint": "Look at the second reply in section 1.",
+   "why": "The verifier reads only the final answer. Steps are ignored, right or wrong."
+  },
+  {
+   "question": "Which stage of training produces a base model?",
+   "form": "one word",
+   "answer": "pretraining",
+   "hint": "It is the stage without questions and answers.",
+   "why": "Pretraining on plain text gives a model that continues text. Everything else is added later."
+  },
+  {
+   "question": "Which of the three routes leaves the weights as they are? a) reinforcement learning, b) distillation, c) inference-time scaling",
+   "form": "a, b or c",
+   "answer": "c",
+   "hint": "It makes every single question more expensive instead.",
+   "why": "Inference-time scaling spends more computation per question. The other two routes train the model."
+  },
+  {
+   "question": "An untrained model guesses evenly among 151,936 tokens. What is its loss per token, in nats?",
+   "form": "a number with one decimal",
+   "answer": 11.93,
+   "tolerance": 0.06,
+   "hint": "It is the natural logarithm of the number of choices.",
+   "why": "ln(151,936) = 11.93. You will meet this number again in chapter 7, when a training run falls apart."
+  },
+  {
+   "question": "The base model needs 96.74 tokens per answer at 15.2% accuracy. How many tokens is that per right answer?",
+   "form": "a whole number",
+   "answer": 636.4,
+   "tolerance": 2,
+   "hint": "Divide the tokens by the share of right answers.",
+   "why": "96.74 / 0.152 = 636. For the reasoning variant it is 2,824, more than four times as many."
+  }
+ ],
+ "02": [
+  {
+   "question": "You give the model one text of 12 tokens. How many rows of scores does it return, and how many of them does the loop use to choose the next token? Write both numbers with a comma.",
+   "form": "two numbers, like 3,2",
+   "answer": "12,1",
+   "hint": "There is one row per position.",
+   "why": "The model scores a next token after every position. Only the last row says how the text goes on."
+  },
+  {
+   "question": "Which two events can end the loop? a) the stop token and the token limit, b) a full stop and an empty line, c) a low probability and a repeated word",
+   "form": "a, b or c",
+   "answer": "a",
+   "hint": "Look at the two exits of the function write.",
+   "why": "The model writes its stop token when it is done, and the limit protects you when it never does."
+  },
+  {
+   "question": "The cache of Qwen3 0.6B needs 114,688 bytes per token. How many MB does it hold after 1,000 tokens (1 MB = 1,000,000 bytes)?",
+   "form": "a number",
+   "answer": 114.7,
+   "tolerance": 0.5,
+   "hint": "Multiply, then divide by a million.",
+   "why": "About 115 MB for one answer. With ten answers at once, the caches are as large as the model."
+  },
+  {
+   "question": "A prompt of 100 tokens, 50 new tokens, with a cache. How many positions does the model process in total?",
+   "form": "a whole number",
+   "answer": 149,
+   "tolerance": 1,
+   "hint": "The prompt is read once. The last new token is never read.",
+   "why": "100 for the prompt, then one per round for 49 rounds. Without a cache it would be 6,225."
+  },
+  {
+   "question": "A cached loop and an uncached loop give different texts on a CPU with 32-bit numbers. Is that normal rounding or probably a bug? Answer normal or bug.",
+   "form": "normal or bug",
+   "answer": "bug",
+   "hint": "The cache changes how something is computed, not what.",
+   "why": "Both compute the same numbers. In 16 bits on a GPU small differences are normal, but with 32 bits you should look for a stale cache or wrong positions."
+  }
+ ],
+ "03": [
+  {
+   "question": "A response contains \\boxed{7}, then \"wait\", then \\boxed{9}. Which answer is graded?",
+   "form": "a number",
+   "answer": 9,
+   "hint": "Models correct themselves while they write.",
+   "why": "The last box counts. The first one may be a result that the model has taken back."
+  },
+  {
+   "question": "A grader rejects an answer that is right. Is that a false positive or a false negative?",
+   "form": "positive or negative",
+   "answer": "negative",
+   "hint": "The verdict is \"wrong\", and the verdict is false.",
+   "why": "A false negative hides progress. A false positive invents it. During training, the second kind is worse, because the model is rewarded for it."
+  },
+  {
+   "question": "On 106 difficult cases a grader accepts 6 wrong answers and rejects 32 right ones. In what share of the cases does it decide correctly?",
+   "form": "a share like 0.5 or 50%",
+   "answer": 0.6415,
+   "tolerance": 0.005,
+   "hint": "Both kinds of mistakes count.",
+   "why": "68 of 106 = 64%. These cases were chosen because they are difficult. On ordinary answers it is right far more often."
+  },
+  {
+   "question": "You want the uncertainty interval of your accuracy to be half as wide. How many times as many problems do you need?",
+   "form": "a whole number",
+   "answer": 4,
+   "hint": "The width shrinks with the square root of the number of problems.",
+   "why": "Four times as many. That is why the step from 50 to 500 problems helps so much, and why nobody measures single percentage points with 500."
+  },
+  {
+   "question": "Which set may you use to choose the best temperature? a) MATH-500, b) the validation problems, c) either",
+   "form": "a, b or c",
+   "answer": "b",
+   "hint": "A test you have studied for is no test.",
+   "why": "A choice made on the test set makes the final number too good. Choose on validation problems, then measure once on MATH-500."
+  }
+ ],
+ "04": [
+  {
+   "question": "Two tokens have scores 3 and 1. How many times as likely is the first one at temperature 2?",
+   "form": "a number with one decimal",
+   "answer": 2.718,
+   "tolerance": 0.06,
+   "hint": "The ratio is e to the power of (difference / temperature).",
+   "why": "e^((3 - 1) / 2) = e = 2.72. At temperature 1 it would be 7.39."
+  },
+  {
+   "question": "Probabilities 0.5, 0.25, 0.15, 0.07, 0.03 and top-p 0.8. How many tokens stay with the rule that the book prints?",
+   "form": "a whole number",
+   "answer": 3,
+   "hint": "A token stays while the mass before it is below 0.8.",
+   "why": "0, 0.5 and 0.75 are below 0.8, so three tokens stay. The older rule keeps two."
+  },
+  {
+   "question": "Five samples say 7, 12, 7, 3, 12. Ties go to the answer that appeared first. Which answer wins?",
+   "form": "a number",
+   "answer": 7,
+   "hint": "Count first, then look at the order.",
+   "why": "7 and 12 have two votes each, and 7 came first. Another order of the same samples would give 12."
+  },
+  {
+   "question": "A model gives the right answer to a question with 30% and one particular wrong answer with 60%. What does the vote's accuracy on this question approach with more and more samples?",
+   "form": "a share like 0.5 or 50%",
+   "answer": 0.0,
+   "tolerance": 0.001,
+   "hint": "Which answer is the most common?",
+   "why": "The wrong answer wins almost every vote. More samples make the vote more certain, not more right."
+  },
+  {
+   "question": "10 samples are planned. After 7 of them the counts are 5, 1 and 1. Can the winner still change? yes or no",
+   "form": "yes or no",
+   "answer": "no",
+   "hint": "Compare the lead with the number of missing samples.",
+   "why": "The lead is 4 and only 3 samples are missing. Stopping here saves 30% of the tokens and changes nothing."
+  }
+ ],
+ "05": [
+  {
+   "question": "An answer has two tokens with probabilities 0.5 and 0.25. What is its sum of log probabilities (natural logarithm)?",
+   "form": "a number with two decimals",
+   "answer": -2.0794,
+   "tolerance": 0.02,
+   "hint": "Multiply first, then take the logarithm. Or the other way round.",
+   "why": "ln(0.5) + ln(0.25) = ln(0.125) = -2.08. The average is half of it, -1.04."
+  },
+  {
+   "question": "The average log probability of an answer is -0.5. What is the typical probability per token?",
+   "form": "a share like 0.5 or 50%",
+   "answer": 0.6065,
+   "tolerance": 0.01,
+   "hint": "Undo the logarithm.",
+   "why": "e^-0.5 = 0.61. It is the geometric mean of the token probabilities."
+  },
+  {
+   "question": "A response has a box and 500 characters. What is its rule-based score?",
+   "form": "a number with two decimals",
+   "answer": 2.5518,
+   "tolerance": 0.02,
+   "hint": "2 points for the box, plus 1.5 times e to the power of -1.",
+   "why": "2 + 1.5 · 0.368 = 2.55. The content of the box plays no role."
+  },
+  {
+   "question": "The draft is right. The revision is wrong and has exactly the same score. Which one does the loop of the book keep? draft or revision",
+   "form": "draft or revision",
+   "answer": "revision",
+   "hint": "The condition is \"not lower\".",
+   "why": "A revision is accepted when its score is greater than or equal to the old one. Equal scores favor the revision."
+  },
+  {
+   "question": "A score has an AUC of 50% on a set of answers. What does it know about correctness? a) nothing, b) half of the truth, c) it is right in half of the problems",
+   "form": "a, b or c",
+   "answer": "a",
+   "hint": "Compare it with flipping a coin.",
+   "why": "At 50% a right answer is ranked above a wrong one only by chance. Below 50% the score would be systematically misleading."
+  }
+ ],
+ "06": [
+  {
+   "question": "Four answers have the rewards 1, 0, 0, 0. What is the advantage of the right one?",
+   "form": "a number with one decimal",
+   "answer": 1.5,
+   "tolerance": 0.05,
+   "hint": "The average is 0.25, and the standard deviation (divided by n - 1) is 0.5.",
+   "why": "(1 - 0.25) / 0.5 = 1.5. The three wrong answers get -0.5 each, so the sum is 0."
+  },
+  {
+   "question": "All eight answers of a group are right. What is the loss of the policy?",
+   "form": "a number",
+   "answer": 0,
+   "tolerance": 0.001,
+   "hint": "Compare every reward with the average.",
+   "why": "All advantages are 0. The same happens when all eight are wrong."
+  },
+  {
+   "question": "The model is right half of the time. How often is a group of four answers silent?",
+   "form": "a share like 0.2 or 20%",
+   "answer": 0.125,
+   "tolerance": 0.006,
+   "hint": "Add the probabilities of four right answers and of four wrong ones.",
+   "why": "0.5^4 + 0.5^4 = 0.125. With eight answers it would be 0.8%."
+  },
+  {
+   "question": "During the training the loss goes from -2 to -5. What does that say about the accuracy? a) it rises, b) it falls, c) nothing",
+   "form": "a, b or c",
+   "answer": "c",
+   "hint": "What is the loss of a group in which every answer is right?",
+   "why": "The loss only carries the gradient. Its value depends on the length of the answers and on the mix of rewards."
+  },
+  {
+   "question": "An answer has the advantage -0.5. Does the update make it more or less likely?",
+   "form": "more or less",
+   "answer": "less",
+   "hint": "Follow the two minus signs through the formula.",
+   "why": "The loss contains +0.5 times its log probability. Minimizing that lowers the log probability."
+  }
+ ],
+ "07": [
+  {
+   "question": "Eight tokens are equally likely. What is the entropy (natural logarithm)?",
+   "form": "a number with two decimals",
+   "answer": 2.0794,
+   "tolerance": 0.02,
+   "hint": "For equal probabilities it is the logarithm of the number of tokens.",
+   "why": "ln 8 = 2.08. This is the highest value that eight tokens allow."
+  },
+  {
+   "question": "An answer had the log probability -12 when it was written. After an update it has -11. What is the policy ratio?",
+   "form": "a number with one decimal",
+   "answer": 2.718,
+   "tolerance": 0.03,
+   "hint": "Exponential of new minus old.",
+   "why": "e^1 = 2.72, so the answer is now 2.7 times as likely."
+  },
+  {
+   "question": "Advantage +2, ratio 1.5, clip 0.2. What does the clipped rule use for this answer: ratio times advantage, or the limited value? Give the number.",
+   "form": "a number with one decimal",
+   "answer": 2.4,
+   "tolerance": 0.01,
+   "hint": "Limit the ratio to 1.2 first, multiply both by 2, and take the smaller one.",
+   "why": "min(1.5 * 2, 1.2 * 2) = 2.4. The value is constant around this ratio, so there is no further push."
+  },
+  {
+   "question": "The model writes one group of answers and is updated once. Clip 0.2. How many of the eight ratios are outside the range?",
+   "form": "a number",
+   "answer": 0,
+   "tolerance": 0,
+   "hint": "Which two models does the ratio compare at the first update?",
+   "why": "Both are the same model, so every ratio is exactly 1. Clipping needs at least a second update."
+  },
+  {
+   "question": "All rewards have been 0 for 50 steps. Which curve still shows whether the model gets worse? a) reward, b) entropy, c) policy loss",
+   "form": "a, b or c",
+   "answer": "b",
+   "hint": "Two of the three are constant in this situation.",
+   "why": "Without any difference in the rewards, the reward and the policy loss stay at 0. The entropy still moves when another force, such as a KL term, changes the model."
+  }
+ ],
+ "08": [
+  {
+   "question": "The student gives the four tokens of an answer the log probabilities -0.5, -1.0, -0.1 and -0.4. What is the loss?",
+   "form": "a number with one decimal",
+   "answer": 0.5,
+   "tolerance": 0.01,
+   "hint": "Average them and turn the sign around.",
+   "why": "2.0 / 4 = 0.5. The loss is the average of minus the log probability."
+  },
+  {
+   "question": "A problem has 40 tokens. The answer has 100 tokens, including the one that ends it. How many predictions count in the loss?",
+   "form": "a number",
+   "answer": 100,
+   "tolerance": 0,
+   "hint": "Which tokens does the student have to write itself?",
+   "why": "Every token of the answer is predicted once, also the last one. The tokens of the problem are given."
+  },
+  {
+   "question": "The teacher made a mistake, but its answer is well written. What does the loss do with it? a) it makes the answer more likely, b) it makes the answer less likely, c) it ignores the answer",
+   "form": "a, b or c",
+   "answer": "a",
+   "hint": "Does the loss know the right result?",
+   "why": "The loss compares the student with the text of the teacher and with nothing else. Only a filter can remove mistakes."
+  },
+  {
+   "question": "You keep only examples with at most 2,048 tokens. Which problems lose most of their examples? a) easy ones, b) hard ones, c) all the same",
+   "form": "a, b or c",
+   "answer": "b",
+   "hint": "When does a teacher write a lot?",
+   "why": "Hard problems need long solutions. At the hardest level only a quarter of the answers of DeepSeek-R1 are short enough."
+  },
+  {
+   "question": "Student A has a loss of 0.39 on the texts of its teacher, student B has 0.53 on the texts of another teacher. What follows for the number of solved problems? a) A solves more, b) B solves more, c) nothing",
+   "form": "a, b or c",
+   "answer": "c",
+   "hint": "Are both numbers about the same text?",
+   "why": "A text can be easy to predict for many reasons. Only an evaluation on the same new problems can compare the two."
+  }
+ ],
+ "C": [
+  {
+   "question": "A text with 12 tokens goes through Qwen3 0.6B. How many scores come out at the end, for all positions together?",
+   "form": "a number",
+   "answer": 1823232,
+   "tolerance": 0,
+   "hint": "One row for each token, with one score for each of the 151,936 possible next tokens.",
+   "why": "12 × 151,936 = 1,823,232. For writing, only the last row matters."
+  },
+  {
+   "question": "Which part of a block lets a token use information from other tokens? a) the feedforward layer, b) attention, c) RMSNorm",
+   "form": "a, b or c",
+   "answer": "b",
+   "hint": "Two of the three work on each token alone.",
+   "why": "Only attention mixes tokens. The feedforward layer and the normalization handle every token separately."
+  },
+  {
+   "question": "The input of RMSNorm becomes five times larger. By which factor does its output change?",
+   "form": "a number",
+   "answer": 1,
+   "tolerance": 0,
+   "hint": "The input is divided by its own size.",
+   "why": "The root mean square grows by the same factor, so the output stays the same."
+  },
+  {
+   "question": "A model has 32 query heads and 8 key-value heads. How many query heads share one key-value head?",
+   "form": "a number",
+   "answer": 4,
+   "tolerance": 0,
+   "hint": "Divide.",
+   "why": "32 / 8 = 4. This is the setting of the Qwen3 models with 4 and 8 billion weights."
+  },
+  {
+   "question": "Two tokens stand at the positions 5 and 9. In another text, the same two tokens stand at 105 and 109. Does the rotation change their score in attention?",
+   "form": "yes or no",
+   "answer": "no",
+   "hint": "What do rotary positions depend on?",
+   "why": "Only the distance counts, and it is 4 in both texts."
+  }
+ ],
+ "D": [
+  {
+   "question": "The 4B model has 4,022,468,096 different weights. How many GB do they need in bfloat16? (1 GB = 1,000,000,000 bytes)",
+   "form": "a number, one decimal is enough",
+   "answer": 8.04,
+   "tolerance": 0.06,
+   "hint": "How many bytes does one number in bfloat16 have?",
+   "why": "Two bytes for each weight: 8.04 GB. The cache and intermediate results come on top."
+  },
+  {
+   "question": "Which of these stays the same from 0.6B to 32B? a) the number of blocks, b) the number of query heads, c) the number of key-value heads, d) the row of numbers per token",
+   "form": "a, b, c or d",
+   "answer": "c",
+   "hint": "Look at the table in section 1, or remember why the cache grows so slowly.",
+   "why": "Every size has 8 key-value heads. That is why the cache of the 32B model is only 2.3 times as large as the cache of the smallest one."
+  },
+  {
+   "question": "A graphics card reads 400 GB per second. The 8B model takes 16.4 GB. How many tokens per second can it write at most, one answer at a time?",
+   "form": "a number",
+   "answer": 24.4,
+   "tolerance": 0.5,
+   "hint": "Every token needs all weights once.",
+   "why": "400 / 16.4 = 24.4. Real programs are somewhat slower."
+  },
+  {
+   "question": "What are the first 8 bytes of a safetensors file? a) the first weight, b) the length of the table of contents, c) the name of the model",
+   "form": "a, b or c",
+   "answer": "b",
+   "hint": "A program has to know where the numbers begin.",
+   "why": "First the length, then the table of contents as JSON, then the bare numbers."
+  },
+  {
+   "question": "A report gives 77.6% for a model, your own test gives 48.2%. What do you do first? a) look for a bug in your code, b) compare the conditions of both tests, c) report the average",
+   "form": "a, b or c",
+   "answer": "b",
+   "hint": "Section 7.",
+   "why": "Sampling, length limit, prompt and grader can explain large differences. Only when they agree does a difference point to a bug."
+  }
+ ],
+ "E": [
+  {
+   "question": "100 steps take 1.0 s for a single answer and 2.0 s for a batch of 16. How many times higher is the throughput of the batch?",
+   "form": "a number",
+   "answer": 8,
+   "tolerance": 0.05,
+   "hint": "Count the tokens per second in both cases.",
+   "why": "100 tokens in 1 s against 1,600 tokens in 2 s: 100 and 800 tokens per second."
+  },
+  {
+   "question": "On which side are short questions filled up when the model is going to write?",
+   "form": "left or right",
+   "answer": "left",
+   "hint": "Where does the next token come from?",
+   "why": "The next token is chosen from the last column, so every row needs its last real token there."
+  },
+  {
+   "question": "A fixed batch holds four answers with 100, 200, 300 and 1,000 tokens. What share of the places waits, over the whole batch?",
+   "form": "a share or a percentage",
+   "answer": 0.6,
+   "tolerance": 0.005,
+   "hint": "The batch runs for 1,000 steps with 4 places.",
+   "why": "1,600 of 4,000 places are used, so 60% wait."
+  },
+  {
+   "question": "How many GB does the key-value cache need for 64 answers with 2,200 tokens each? One token takes 114,688 bytes.",
+   "form": "a number",
+   "answer": 16.1,
+   "tolerance": 0.2,
+   "hint": "Multiply the three numbers.",
+   "why": "64 × 2,200 × 114,688 bytes = 16.1 GB, much more than the weights (1.19 GB)."
+  },
+  {
+   "question": "Why do larger batches hardly speed up distillation? a) training does not use the cache, b) one example already keeps the processor busy, because all its tokens are processed at once, c) the loss has to be averaged",
+   "form": "a, b or c",
+   "answer": "b",
+   "hint": "Compare the three times in section 6.",
+   "why": "Batches fill time in which the processor would wait for the memory. With a thousand tokens in one go, it does not wait."
+  }
+ ],
+ "F": [
+  {
+   "question": "A model scores 70% on questions with four options. Suppose it knows some answers and guesses the others. What share does it know?",
+   "form": "a share or a percentage",
+   "answer": 0.6,
+   "tolerance": 0.005,
+   "hint": "score = known + (1 - known) / 4",
+   "why": "(0.70 - 0.25) / 0.75 = 0.60."
+  },
+  {
+   "question": "Two models have 1,000 points each. One vote is cast, with K = 32. How many points does the winner have now?",
+   "form": "a number",
+   "answer": 1016,
+   "tolerance": 0.5,
+   "hint": "With equal ratings, the chance of the winner is 50%.",
+   "why": "32 × (1 - 0.5) = 16 points move from the loser to the winner."
+  },
+  {
+   "question": "Which of these depends on the order of the votes? a) Elo, b) Bradley–Terry, c) both",
+   "form": "a, b or c",
+   "answer": "a",
+   "hint": "Which method works through the votes one by one?",
+   "why": "Elo updates after every vote. Bradley–Terry looks for the ratings that explain all votes at once."
+  },
+  {
+   "question": "On a leaderboard, two models are 98 points apart. What does this tell you? a) the better one solves 98 more problems, b) how often the better one is preferred when the two are compared, c) that the better one is right in most cases",
+   "form": "a, b or c",
+   "answer": "b",
+   "hint": "Put the difference into the formula for the chance of the winner.",
+   "why": "98 points mean a chance of 64% in a vote between the two. How many problems they solve remains unknown."
+  },
+  {
+   "question": "A judge gives 20 right answers a 5, 5 right answers a 2, 10 wrong answers a 5 and 15 wrong answers a 1. A 4 or 5 counts as \"right\". In what share of the cases does the judge agree with the truth?",
+   "form": "a share or a percentage",
+   "answer": 0.7,
+   "tolerance": 0.005,
+   "hint": "Count the right answers with a high grade and the wrong answers with a low one.",
+   "why": "(20 + 15) of 50 cases. Of the wrong answers, 40% still got the best grade."
+  }
+ ],
+ "G": [
+  {
+   "question": "A conversation has 4 questions with 50 tokens each and 3 answers with 200 tokens each. The program sends everything. How many tokens does the model read before it answers the fourth question? Ignore the format marks.",
+   "form": "a number",
+   "answer": 800,
+   "tolerance": 0.5,
+   "hint": "All four questions and all three answers are in the prompt.",
+   "why": "4 × 50 + 3 × 200 = 800."
+  },
+  {
+   "question": "Where is the memory of a chat? a) in the weights of the model, b) in the prompt, c) in the tokenizer",
+   "form": "a, b or c",
+   "answer": "b",
+   "hint": "What changes between two messages?",
+   "why": "The weights stay the same. The program puts the earlier messages in front of the new one."
+  },
+  {
+   "question": "At which token does the reasoning variant end a message? a) <|endoftext|>, b) </think>, c) <|im_end|>",
+   "form": "a, b or c",
+   "answer": "c",
+   "hint": "Look at the prompts in section 1.",
+   "why": "The marks <|im_start|> and <|im_end|> enclose every message. </think> only ends the thoughts."
+  },
+  {
+   "question": "The conversation no longer fits, and the program drops the oldest messages. What does the model do when you ask about them? a) it says that it has forgotten them, b) it answers without knowing that something is missing, c) it stops",
+   "form": "a, b or c",
+   "answer": "b",
+   "hint": "What did the tiny model reply without the number?",
+   "why": "The model only sees the shortened prompt. Nothing in it says that something was removed."
+  },
+  {
+   "question": "The context has 4,096 tokens. 1,024 are kept for the answer. How many tokens may the prompt have?",
+   "form": "a number",
+   "answer": 3072,
+   "tolerance": 0.5,
+   "hint": "Prompt and answer share the context.",
+   "why": "4,096 - 1,024 = 3,072."
+  }
+ ]
+}

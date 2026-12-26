@@ -1,0 +1,13 @@
+{
+  "name": "base-cot-literal-greedy",
+  "dataset": "math500",
+  "prompt": "math",
+  "suffix": "cot-literal",
+  "model": {
+    "variant": "base"
+  },
+  "generation": {
+    "max_new_tokens": 2048
+  },
+  "notes": "X4.2: the suffix as a shell passes it, with the characters backslash and n instead of line breaks."
+}

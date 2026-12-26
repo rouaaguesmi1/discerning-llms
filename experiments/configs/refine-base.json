@@ -1,0 +1,21 @@
+{
+  "name": "refine-base",
+  "dataset": "math500",
+  "limit": 200,
+  "prompt": "math",
+  "suffix": "none",
+  "model": {
+    "variant": "base"
+  },
+  "generation": {
+    "temperature": 0.7,
+    "top_p": 0.9
+  },
+  "refinement": {
+    "rounds": 2,
+    "score": "none",
+    "critic": "model",
+    "critique_tokens": 192
+  },
+  "notes": "R5.1 and R5.2: self-refinement without a scorer, two rounds. Book: 25.0 and 22.0% (Table 5.1). Limited to 200 problems, a sample with the same mix of subjects and levels."
+}

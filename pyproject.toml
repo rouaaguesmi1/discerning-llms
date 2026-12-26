@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "discerning-llms"
+version = "0.1.0"
+description = "An unofficial study and experimentation companion to Build a Reasoning Model (From Scratch)"
+readme = "README.md"
+requires-python = ">=3.11,<3.14"
+license = "Apache-2.0"
+dependencies = [
+    "torch>=2.10",                  # the book's version is 2.10.0
+    "tokenizers>=0.21.2,<1",        # version 1.0 removed methods that Qwen3's tokenizer code needs
+    "sympy>=1.14",                  # equivalence of mathematical expressions
+    "numpy",
+]
+
+[project.optional-dependencies]
+notebooks = ["jupyterlab", "ipykernel", "nbformat", "nbclient"]
+test = ["pytest"]
+site = ["markdown-it-py", "playwright"]
+chat = ["chainlit>=2.8.3"]
+data = ["datasets"]
+
+[tool.setuptools.packages.find]
+include = ["discerning_llms*", "study*"]
+exclude = ["study.drills*"]
+
+[tool.setuptools.package-data]
+discerning_llms = ["data/*.json"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+filterwarnings = ["error::RuntimeWarning"]

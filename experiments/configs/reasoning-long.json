@@ -1,0 +1,16 @@
+{
+  "name": "reasoning-long",
+  "dataset": "math500",
+  "limit": 200,
+  "prompt": "math",
+  "suffix": "none",
+  "model": {
+    "variant": "reasoning"
+  },
+  "generation": {
+    "max_new_tokens": 4096,
+    "temperature": 0.6,
+    "top_p": 0.95
+  },
+  "notes": "Ours: the reasoning variant with the temperature and top-p that its report recommends, and twice the room for an answer. It separates the length limit from the way of sampling. The report gives 77.6% with up to 32,768 tokens."
+}

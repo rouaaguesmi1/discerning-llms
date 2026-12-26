@@ -1,0 +1,13 @@
+{
+  "name": "base-greedy",
+  "dataset": "math500",
+  "prompt": "math",
+  "suffix": "none",
+  "model": {
+    "variant": "base"
+  },
+  "generation": {
+    "max_new_tokens": 2048
+  },
+  "notes": "R3.1: the baseline that every later method is compared with. Book: 15.2% (Table 4.1)."
+}

@@ -1,0 +1,14 @@
+{
+  "name": "ckpt-grpo-ch6-50",
+  "dataset": "math500",
+  "prompt": "math",
+  "suffix": "none",
+  "model": {
+    "variant": "base",
+    "weights": "grpo-ch6-50"
+  },
+  "generation": {
+    "max_new_tokens": 2048
+  },
+  "notes": "R6.5: published GRPO checkpoint after 50 steps. Book: 47.4% (Table 6.1)."
+}

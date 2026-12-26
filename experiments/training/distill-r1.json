@@ -1,0 +1,31 @@
+{
+  "name": "distill-r1",
+  "model": {
+    "variant": "reasoning",
+    "weights": "weights-base",
+    "device": "auto",
+    "dtype": "bfloat16",
+    "compile": false
+  },
+  "teacher": "teacher-r1-train",
+  "prompt": "math",
+  "think_tags": true,
+  "max_tokens": 2048,
+  "need_box": false,
+  "need_correct": false,
+  "drop_duplicates": false,
+  "exclude_validation": true,
+  "limit": null,
+  "epochs": 3,
+  "batch_size": 1,
+  "micro_batch": 1,
+  "learning_rate": 1e-05,
+  "max_grad_norm": 1.0,
+  "seed": 42,
+  "validation_size": 25,
+  "eval_every": 250,
+  "eval_problems": 0,
+  "eval_max_new_tokens": 2048,
+  "checkpoint_every": 1000,
+  "notes": "Rows 3 to 5 of table 8.1, except that our 500 validation problems and their variants stay out of the training data. Set exclude_validation to false to train on the same data as the book."
+}

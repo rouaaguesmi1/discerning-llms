@@ -1,0 +1,13 @@
+{
+  "name": "base-greedy-label",
+  "dataset": "math500",
+  "prompt": "math-label",
+  "suffix": "none",
+  "model": {
+    "variant": "base"
+  },
+  "generation": {
+    "max_new_tokens": 2048
+  },
+  "notes": "X3.2: only the label of that prompt, \"Problem:\" instead of \"Question:\"."
+}

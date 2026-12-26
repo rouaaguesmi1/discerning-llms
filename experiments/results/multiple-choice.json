@@ -1,0 +1,160 @@
+{
+ "name": "multiple-choice",
+ "kind": "measurement",
+ "question": "Does the score depend on how the answer is read?",
+ "finished": "2026-12-25T20:11:07Z",
+ "environment": {
+  "python": "3.12.1",
+  "system": "Windows 11",
+  "packages": {
+   "torch": "2.10.0+cu126",
+   "tokenizers": "0.23.3",
+   "sympy": "1.14.0",
+   "numpy": "2.0.2"
+  },
+  "hardware": {
+   "device": "cuda",
+   "name": "NVIDIA GeForce RTX 3050 Ti Laptop GPU",
+   "cuda": "12.6",
+   "memory_gb": 4.29
+  },
+  "code": "b3307964c98f+changes"
+ },
+ "model": "weights-base",
+ "data": {
+  "dataset": "cais/mmlu",
+  "config": "high_school_mathematics",
+  "split": "test",
+  "license": "MIT",
+  "questions": 270,
+  "checksum": "4a4ba1d6e19db88f6d33b5a4314eb565c20ff81e632c137361808f7f9aff964f"
+ },
+ "ways": {
+  "most likely letter": {
+   "correct": 91,
+   "total": 270,
+   "accuracy": 0.337037037037037,
+   "interval": [
+    0.28329011286582056,
+    0.3953560629945679
+   ],
+   "no_answer": 0
+  },
+  "first letter in the text": {
+   "correct": 80,
+   "total": 270,
+   "accuracy": 0.2962962962962963,
+   "interval": [
+    0.24499594940564717,
+    0.3533117704198384
+   ],
+   "no_answer": 11
+  },
+  "stated letter": {
+   "correct": 77,
+   "total": 270,
+   "accuracy": 0.2851851851851852,
+   "interval": [
+    0.23463779912035782,
+    0.3417594326956089
+   ],
+   "no_answer": 48
+  },
+  "option text, sum": {
+   "correct": 77,
+   "total": 270,
+   "accuracy": 0.2851851851851852,
+   "interval": [
+    0.23463779912035782,
+    0.3417594326956089
+   ],
+   "no_answer": 0
+  },
+  "option text, average per token": {
+   "correct": 99,
+   "total": 270,
+   "accuracy": 0.36666666666666664,
+   "interval": [
+    0.31143084690002115,
+    0.42564329698575126
+   ],
+   "no_answer": 0
+  }
+ },
+ "always_the_same_letter": 0.26296296296296295,
+ "right_answers_by_letter": [
+  57,
+  71,
+  71,
+  71
+ ],
+ "rotations": [
+  {
+   "turned_by": 0,
+   "correct": 91,
+   "total": 270,
+   "accuracy": 0.337037037037037,
+   "interval": [
+    0.28329011286582056,
+    0.3953560629945679
+   ],
+   "picks_by_letter": [
+    44,
+    134,
+    72,
+    20
+   ]
+  },
+  {
+   "turned_by": 1,
+   "correct": 69,
+   "total": 270,
+   "accuracy": 0.25555555555555554,
+   "interval": [
+    0.20721060562119262,
+    0.3107586581693901
+   ],
+   "picks_by_letter": [
+    49,
+    129,
+    70,
+    22
+   ]
+  },
+  {
+   "turned_by": 2,
+   "correct": 101,
+   "total": 270,
+   "accuracy": 0.37407407407407406,
+   "interval": [
+    0.3185022472779475,
+    0.43317888861417086
+   ],
+   "picks_by_letter": [
+    54,
+    131,
+    57,
+    28
+   ]
+  },
+  {
+   "turned_by": 3,
+   "correct": 91,
+   "total": 270,
+   "accuracy": 0.337037037037037,
+   "interval": [
+    0.28329011286582056,
+    0.3953560629945679
+   ],
+   "picks_by_letter": [
+    54,
+    113,
+    75,
+    28
+   ]
+  }
+ ],
+ "same_option_in_all_orders": 0.037037037037037035,
+ "right_in_all_orders": 0.014814814814814815,
+ "agreement_of_letter_and_first_letter": 0.6703703703703704
+}

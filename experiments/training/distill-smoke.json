@@ -1,0 +1,31 @@
+{
+  "name": "distill-smoke",
+  "model": {
+    "variant": "reasoning",
+    "weights": "weights-base",
+    "device": "auto",
+    "dtype": "float32",
+    "compile": false
+  },
+  "teacher": "rule-based",
+  "prompt": "plain",
+  "think_tags": true,
+  "max_tokens": 64,
+  "need_box": false,
+  "need_correct": false,
+  "drop_duplicates": false,
+  "exclude_validation": true,
+  "limit": null,
+  "epochs": 20,
+  "batch_size": 16,
+  "micro_batch": 16,
+  "learning_rate": 0.0003,
+  "max_grad_norm": 1.0,
+  "seed": 42,
+  "validation_size": 5,
+  "eval_every": 25,
+  "eval_problems": 30,
+  "eval_max_new_tokens": 24,
+  "checkpoint_every": 0,
+  "notes": "Tiny model, one-digit sums, CPU. Checks the code, not the method."
+}

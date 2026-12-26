@@ -1,0 +1,13 @@
+{
+  "name": "reasoning-greedy",
+  "dataset": "math500",
+  "prompt": "math",
+  "suffix": "none",
+  "model": {
+    "variant": "reasoning"
+  },
+  "generation": {
+    "max_new_tokens": 2048
+  },
+  "notes": "R3.2: the reasoning variant. Book: 48.2% (Table 4.1)."
+}

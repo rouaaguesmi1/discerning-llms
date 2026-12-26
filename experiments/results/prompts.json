@@ -1,0 +1,180 @@
+{
+ "name": "prompts",
+ "kind": "comparison",
+ "question": "Why does the wording of the question matter?",
+ "runs": {
+  "base-greedy": "46f5d8225d43",
+  "base-greedy-label": "56c9b88da182",
+  "base-greedy-solve": "d82c98c2b09f",
+  "base-greedy-problem": "98d982640bc9",
+  "base-cot-greedy": "5b0f5078ab21"
+ },
+ "finished": "2026-12-25T18:56:12Z",
+ "environment": {
+  "python": "3.12.1",
+  "system": "Windows 11",
+  "packages": {
+   "torch": "2.10.0+cu126",
+   "tokenizers": "0.23.3",
+   "sympy": "1.14.0",
+   "numpy": "2.0.2"
+  },
+  "hardware": {
+   "device": "cuda",
+   "name": "NVIDIA GeForce RTX 3050 Ti Laptop GPU",
+   "cuda": "12.6",
+   "memory_gb": 4.29
+  },
+  "code": "872791a3f87b+changes"
+ },
+ "long_means_more_tokens_than": 50,
+ "results": {
+  "base-greedy": {
+   "prompt": "math",
+   "suffix": "none",
+   "correct": 77,
+   "total": 500,
+   "accuracy": 0.154,
+   "interval": [
+    0.1250106802783401,
+    0.18826536332105404
+   ],
+   "mean_tokens": 90.368,
+   "written_out": 0.134,
+   "long": {
+    "correct": 29,
+    "total": 67,
+    "accuracy": 0.43283582089552236,
+    "interval": [
+     0.3210431149754174,
+     0.5519126350920708
+    ]
+   },
+   "short": {
+    "correct": 48,
+    "total": 433,
+    "accuracy": 0.11085450346420324,
+    "interval": [
+     0.08463754958941781,
+     0.14391552568468302
+    ]
+   }
+  },
+  "base-greedy-label": {
+   "prompt": "math-label",
+   "suffix": "none",
+   "correct": 82,
+   "total": 500,
+   "accuracy": 0.164,
+   "interval": [
+    0.13412892031587176,
+    0.1989946364742914
+   ],
+   "mean_tokens": 149.26,
+   "written_out": 0.212,
+   "long": {
+    "correct": 37,
+    "total": 106,
+    "accuracy": 0.3490566037735849,
+    "interval": [
+     0.2650369085109662,
+     0.4436341129451763
+    ]
+   },
+   "short": {
+    "correct": 45,
+    "total": 394,
+    "accuracy": 0.11421319796954314,
+    "interval": [
+     0.08646232405951765,
+     0.1494141959463779
+    ]
+   }
+  },
+  "base-greedy-solve": {
+   "prompt": "math-solve",
+   "suffix": "none",
+   "correct": 90,
+   "total": 500,
+   "accuracy": 0.18,
+   "interval": [
+    0.148804907912759,
+    0.21607466998263444
+   ],
+   "mean_tokens": 329.014,
+   "written_out": 0.344,
+   "long": {
+    "correct": 49,
+    "total": 172,
+    "accuracy": 0.28488372093023256,
+    "interval": [
+     0.22270499942512229,
+     0.35646136727649885
+    ]
+   },
+   "short": {
+    "correct": 41,
+    "total": 328,
+    "accuracy": 0.125,
+    "interval": [
+     0.09349430802518072,
+     0.1651878323130383
+    ]
+   }
+  },
+  "base-greedy-problem": {
+   "prompt": "math-problem",
+   "suffix": "none",
+   "correct": 144,
+   "total": 500,
+   "accuracy": 0.288,
+   "interval": [
+    0.250043271115854,
+    0.32918944923984417
+   ],
+   "mean_tokens": 702.542,
+   "written_out": 0.826,
+   "long": {
+    "correct": 126,
+    "total": 413,
+    "accuracy": 0.3050847457627119,
+    "interval": [
+     0.2626428472211506,
+     0.3511191800601743
+    ]
+   },
+   "short": {
+    "correct": 18,
+    "total": 87,
+    "accuracy": 0.20689655172413793,
+    "interval": [
+     0.13507359604160085,
+     0.30350873561529723
+    ]
+   }
+  },
+  "base-cot-greedy": {
+   "prompt": "math",
+   "suffix": "cot",
+   "correct": 201,
+   "total": 500,
+   "accuracy": 0.402,
+   "interval": [
+    0.359928740326145,
+    0.44556563040431935
+   ],
+   "mean_tokens": 686.628,
+   "written_out": 1.0,
+   "long": {
+    "correct": 201,
+    "total": 500,
+    "accuracy": 0.402,
+    "interval": [
+     0.359928740326145,
+     0.44556563040431935
+    ]
+   },
+   "short": null
+  }
+ }
+}

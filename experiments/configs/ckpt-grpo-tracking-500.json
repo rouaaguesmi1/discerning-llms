@@ -1,0 +1,14 @@
+{
+  "name": "ckpt-grpo-tracking-500",
+  "dataset": "math500",
+  "prompt": "math",
+  "suffix": "none",
+  "model": {
+    "variant": "base",
+    "weights": "grpo-tracking-500"
+  },
+  "generation": {
+    "max_new_tokens": 2048
+  },
+  "notes": "R7.3: published baseline checkpoint after 500 steps. Log: 33.0%."
+}

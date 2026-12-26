@@ -1,0 +1,21 @@
+{
+  "name": "refine-base-misleading",
+  "dataset": "math500",
+  "limit": 200,
+  "prompt": "math",
+  "suffix": "none",
+  "model": {
+    "variant": "base"
+  },
+  "generation": {
+    "temperature": 0.7,
+    "top_p": 0.9
+  },
+  "refinement": {
+    "rounds": 1,
+    "score": "none",
+    "critic": "misleading",
+    "critique_tokens": 192
+  },
+  "notes": "X5.2: every draft gets the same false criticism. The same 200 problems as refine-base."
+}

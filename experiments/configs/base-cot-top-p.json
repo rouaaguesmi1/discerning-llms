@@ -1,0 +1,16 @@
+{
+  "name": "base-cot-top-p",
+  "dataset": "math500",
+  "limit": 200,
+  "prompt": "math",
+  "suffix": "cot",
+  "model": {
+    "variant": "base"
+  },
+  "generation": {
+    "num_samples": 10,
+    "temperature": 0.9,
+    "top_p": 0.9
+  },
+  "notes": "R4.8 to R4.11: ten samples per problem with a chain-of-thought prompt. Book: 33.4, 42.2, 48.0, 52.0% (Table 4.1). Limited to 200 problems, a sample with the same mix of subjects and levels: 2,000 answers instead of 5,000."
+}

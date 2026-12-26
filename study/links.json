@@ -1,0 +1,805 @@
+{
+ "about": "Every link that leads out of the project, with the title of the page behind it. Files for downloading have no title. Written by scripts/check_links.py.",
+ "links": {
+  "https://arxiv.org/abs/1503.02531": {
+   "title": "Distilling the Knowledge in a Neural Network",
+   "checked": "2026-12-25"
+  },
+  "https://arxiv.org/abs/1606.07947": {
+   "title": "Sequence-Level Knowledge Distillation",
+   "checked": "2026-12-25"
+  },
+  "https://arxiv.org/abs/1706.04599": {
+   "title": "On Calibration of Modern Neural Networks",
+   "checked": "2026-12-25"
+  },
+  "https://arxiv.org/abs/1707.06347": {
+   "title": "Proximal Policy Optimization Algorithms",
+   "checked": "2026-12-25"
+  },
+  "https://arxiv.org/abs/1904.09751": {
+   "title": "The Curious Case of Neural Text Degeneration",
+   "checked": "2026-12-25"
+  },
+  "https://arxiv.org/abs/1910.07467": {
+   "title": "Root Mean Square Layer Normalization",
+   "checked": "2026-12-25"
+  },
+  "https://arxiv.org/abs/2002.05202": {
+   "title": "GLU Variants Improve Transformer",
+   "checked": "2026-12-25"
+  },
+  "https://arxiv.org/abs/2009.03300": {
+   "title": "Measuring Massive Multitask Language Understanding",
+   "checked": "2026-12-25"
+  },
+  "https://arxiv.org/abs/2103.03874": {
+   "title": "Measuring Mathematical Problem Solving With the MATH Dataset",
+   "checked": "2026-12-25"
+  },
+  "https://arxiv.org/abs/2104.09864": {
+   "title": "RoFormer: Enhanced Transformer with Rotary Position Embedding",
+   "checked": "2026-12-25"
+  },
+  "https://arxiv.org/abs/2201.11903": {
+   "title": "Chain-of-Thought Prompting Elicits Reasoning in Large Language Models",
+   "checked": "2026-12-25"
+  },
+  "https://arxiv.org/abs/2203.02155": {
+   "title": "Training language models to follow instructions with human feedback",
+   "checked": "2026-12-25"
+  },
+  "https://arxiv.org/abs/2203.11171": {
+   "title": "Self-Consistency Improves Chain of Thought Reasoning in Language Models",
+   "checked": "2026-12-25"
+  },
+  "https://arxiv.org/abs/2205.11916": {
+   "title": "Large Language Models are Zero-Shot Reasoners",
+   "checked": "2026-12-25"
+  },
+  "https://arxiv.org/abs/2303.17651": {
+   "title": "Self-Refine: Iterative Refinement with Self-Feedback",
+   "checked": "2026-12-25"
+  },
+  "https://arxiv.org/abs/2305.04388": {
+   "title": "Language Models Don't Always Say What They Think: Unfaithful Explanations in Chain-of-Thought Prompting",
+   "checked": "2026-12-25"
+  },
+  "https://arxiv.org/abs/2305.13245": {
+   "title": "GQA: Training Generalized Multi-Query Transformer Models from Multi-Head Checkpoints",
+   "checked": "2026-12-25"
+  },
+  "https://arxiv.org/abs/2305.20050": {
+   "title": "Let's Verify Step by Step",
+   "checked": "2026-12-25"
+  },
+  "https://arxiv.org/abs/2306.08543": {
+   "title": "MiniLLM: On-Policy Distillation of Large Language Models",
+   "checked": "2026-12-25"
+  },
+  "https://arxiv.org/abs/2306.13649": {
+   "title": "On-Policy Distillation of Language Models: Learning from Self-Generated Mistakes",
+   "checked": "2026-12-25"
+  },
+  "https://arxiv.org/abs/2307.13702": {
+   "title": "Measuring Faithfulness in Chain-of-Thought Reasoning",
+   "checked": "2026-12-25"
+  },
+  "https://arxiv.org/abs/2309.06180": {
+   "title": "Efficient Memory Management for Large Language Model Serving with PagedAttention",
+   "checked": "2026-12-25"
+  },
+  "https://arxiv.org/abs/2310.01798": {
+   "title": "Large Language Models Cannot Self-Correct Reasoning Yet",
+   "checked": "2026-12-25"
+  },
+  "https://arxiv.org/abs/2402.03300": {
+   "title": "DeepSeekMath: Pushing the Limits of Mathematical Reasoning in Open Language Models",
+   "checked": "2026-12-25"
+  },
+  "https://arxiv.org/abs/2403.04132": {
+   "title": "Chatbot Arena: An Open Platform for Evaluating LLMs by Human Preference",
+   "checked": "2026-12-25"
+  },
+  "https://arxiv.org/abs/2404.05692": {
+   "title": "Evaluating Mathematical Reasoning Beyond Accuracy",
+   "checked": "2026-12-25"
+  },
+  "https://arxiv.org/abs/2411.15594": {
+   "title": "A Survey on LLM-as-a-Judge",
+   "checked": "2026-12-25"
+  },
+  "https://arxiv.org/abs/2412.19437": {
+   "title": "DeepSeek-V3 Technical Report",
+   "checked": "2026-12-25"
+  },
+  "https://arxiv.org/abs/2501.12948": {
+   "title": "DeepSeek-R1: Incentivizing Reasoning Capability in LLMs via Reinforcement Learning",
+   "checked": "2026-12-25"
+  },
+  "https://arxiv.org/abs/2501.19393": {
+   "title": "s1: Simple test-time scaling",
+   "checked": "2026-12-25"
+  },
+  "https://arxiv.org/abs/2502.03387": {
+   "title": "LIMO: Less is More for Reasoning",
+   "checked": "2026-12-25"
+  },
+  "https://arxiv.org/abs/2503.14476": {
+   "title": "DAPO: An Open-Source LLM Reinforcement Learning System at Scale",
+   "checked": "2026-12-25"
+  },
+  "https://arxiv.org/abs/2503.20783": {
+   "title": "Understanding R1-Zero-Like Training: A Critical Perspective",
+   "checked": "2026-12-25"
+  },
+  "https://arxiv.org/abs/2504.10481": {
+   "title": "xVerify: Efficient Answer Verifier for Reasoning Model Evaluations",
+   "checked": "2026-12-25"
+  },
+  "https://arxiv.org/abs/2504.14047": {
+   "title": "Rethinking Inference-Time Scaling: Efficiency Limits and Linguistic Signals",
+   "checked": "2026-12-25"
+  },
+  "https://arxiv.org/abs/2504.20879": {
+   "title": "The Leaderboard Illusion",
+   "checked": "2026-12-25"
+  },
+  "https://arxiv.org/abs/2505.09388": {
+   "title": "Qwen3 Technical Report",
+   "checked": "2026-12-25"
+  },
+  "https://arxiv.org/abs/2506.13585": {
+   "title": "MiniMax-M1: Scaling Test-Time Compute Efficiently with Lightning Attention",
+   "checked": "2026-12-25"
+  },
+  "https://arxiv.org/abs/2507.18071": {
+   "title": "Group Sequence Policy Optimization",
+   "checked": "2026-12-25"
+  },
+  "https://arxiv.org/abs/2511.22570": {
+   "title": "DeepSeekMath-V2: Towards Self-Verifiable Mathematical Reasoning",
+   "checked": "2026-12-25"
+  },
+  "https://arxiv.org/abs/2512.02556": {
+   "title": "DeepSeek-V3.2: Pushing the Frontier of Open Large Language Models",
+   "checked": "2026-12-25"
+  },
+  "https://arxiv.org/abs/2601.05242": {
+   "title": "GDPO: Group reward-Decoupled Normalization Policy Optimization for Multi-reward RL Optimization",
+   "checked": "2026-12-25"
+  },
+  "https://cameronrwolfe.substack.com/p/grpo-tricks": {
+   "title": "GRPO++: Tricks for Making RL Actually Work",
+   "checked": "2026-12-25"
+  },
+  "https://docs.sympy.org/latest/tutorials/intro-tutorial/index.html": {
+   "title": "Introductory Tutorial - SymPy 1.14.0 documentation",
+   "checked": "2026-12-25"
+  },
+  "https://doi.org/10.1006/jvlc.2002.0237": {
+   "title": "A Meta-Study of Algorithm Visualization Effectiveness",
+   "checked": "2026-12-25",
+   "source": "Crossref"
+  },
+  "https://doi.org/10.1007/bf02295996": {
+   "title": "Note on the Sampling Error of the Difference Between Correlated Proportions or Percentages",
+   "checked": "2026-12-25",
+   "source": "Crossref"
+  },
+  "https://doi.org/10.1007/s10648-018-9434-x": {
+   "title": "Inducing Self-Explanation: a Meta-Analysis",
+   "checked": "2026-12-25",
+   "source": "Crossref"
+  },
+  "https://doi.org/10.1007/s11251-007-9015-8": {
+   "title": "The shuffling of mathematics problems improves learning",
+   "checked": "2026-12-25",
+   "source": "Crossref"
+  },
+  "https://doi.org/10.1016/j.learninstruc.2007.09.008": {
+   "title": "Finding and fixing errors in worked examples: Can this foster learning outcomes?",
+   "checked": "2026-12-25",
+   "source": "Crossref"
+  },
+  "https://doi.org/10.1037/0033-2909.132.3.354": {
+   "title": "Distributed practice in verbal recall tasks: A review and quantitative synthesis.",
+   "checked": "2026-12-25",
+   "source": "Crossref"
+  },
+  "https://doi.org/10.1037/0278-7393.4.6.592": {
+   "title": "The generation effect: Delineation of a phenomenon.",
+   "checked": "2026-12-25",
+   "source": "Crossref"
+  },
+  "https://doi.org/10.1037/a0015729": {
+   "title": "Unsuccessful retrieval attempts enhance subsequent learning.",
+   "checked": "2026-12-25",
+   "source": "Crossref"
+  },
+  "https://doi.org/10.1037/bul0000209": {
+   "title": "Similarity matters: A meta-analysis of interleaved learning and its moderators.",
+   "checked": "2026-12-25",
+   "source": "Crossref"
+  },
+  "https://doi.org/10.1037/bul0000309": {
+   "title": "Testing (quizzing) boosts classroom learning: A systematic and meta-analytic review.",
+   "checked": "2026-12-25",
+   "source": "Crossref"
+  },
+  "https://doi.org/10.1037/edu0000367": {
+   "title": "A randomized controlled trial of interleaved mathematics practice.",
+   "checked": "2026-12-25",
+   "source": "Crossref"
+  },
+  "https://doi.org/10.1080/01621459.1927.10502953": {
+   "title": "Probable Inference, the Law of Succession, and Statistical Inference",
+   "checked": "2026-12-25",
+   "source": "Crossref"
+  },
+  "https://doi.org/10.1111/j.1467-9280.2006.01693.x": {
+   "title": "Test-Enhanced Learning: Taking Memory Tests Improves Long-Term Retention",
+   "checked": "2026-12-25",
+   "source": "Crossref"
+  },
+  "https://doi.org/10.1111/j.1467-9280.2008.02209.x": {
+   "title": "Spacing Effects in Learning: A Temporal Ridgeline of Optimal Retention",
+   "checked": "2026-12-25",
+   "source": "Crossref"
+  },
+  "https://doi.org/10.1177/1529100612453266": {
+   "title": "Improving Students’ Learning With Effective Learning Techniques: Promising Directions From Cognitive and Educational Psychology",
+   "checked": "2026-12-25",
+   "source": "Crossref"
+  },
+  "https://doi.org/10.1207/s15516709cog1803_3": {
+   "title": "Eliciting Self‐Explanations Improves Understanding",
+   "checked": "2026-12-25",
+   "source": "Crossref"
+  },
+  "https://doi.org/10.1214/aos/1079120141": {
+   "title": "MM algorithms for generalized Bradley-Terry models",
+   "checked": "2026-12-25",
+   "source": "Crossref"
+  },
+  "https://doi.org/10.3758/s13423-021-01904-1": {
+   "title": "Predicting as a learning strategy",
+   "checked": "2026-12-25",
+   "source": "Crossref"
+  },
+  "https://fengyao.notion.site/off-policy-rl": {
+   "title": "Your Efficient RL Framework Secretly Brings You Off-Policy RL Training",
+   "checked": "2026-12-26",
+   "confirmed": "in a browser"
+  },
+  "https://github.com/Chainlit/chainlit": {
+   "title": "GitHub - Chainlit/chainlit: Build Conversational AI in minutes ⚡️",
+   "checked": "2026-12-25"
+  },
+  "https://github.com/hendrycks/math": {
+   "title": "GitHub - hendrycks/math: The MATH Dataset (NeurIPS 2021)",
+   "checked": "2026-12-25"
+  },
+  "https://github.com/rasbt/LLMs-from-scratch/tree/main/ch05/08_memory_efficient_weight_loading": {
+   "title": "LLMs-from-scratch/ch05/08_memory_efficient_weight_loading at main · rasbt/LLMs-from-scratch",
+   "checked": "2026-12-25"
+  },
+  "https://github.com/rasbt/LLMs-from-scratch/tree/main/ch05/11_qwen3": {
+   "title": "LLMs-from-scratch/ch05/11_qwen3 at main · rasbt/LLMs-from-scratch",
+   "checked": "2026-12-25"
+  },
+  "https://github.com/rasbt/math_full_minus_math500": {
+   "title": "GitHub - rasbt/math_full_minus_math500: The MATH training dataset without MATH-500 test portion",
+   "checked": "2026-12-25"
+  },
+  "https://github.com/rasbt/reasoning-from-scratch": {
+   "title": "GitHub - rasbt/reasoning-from-scratch: Implement a reasoning LLM in PyTorch from scratch, step by step",
+   "checked": "2026-12-25"
+  },
+  "https://github.com/rasbt/reasoning-from-scratch/blob/v1.0/LICENSE": {
+   "title": "reasoning-from-scratch/LICENSE at v1.0 · rasbt/reasoning-from-scratch",
+   "checked": "2026-12-25"
+  },
+  "https://github.com/rasbt/reasoning-from-scratch/blob/v1.0/ch01/README.md": {
+   "title": "reasoning-from-scratch/ch01/README.md at v1.0 · rasbt/reasoning-from-scratch",
+   "checked": "2026-12-25"
+  },
+  "https://github.com/rasbt/reasoning-from-scratch/blob/v1.0/reasoning_from_scratch/ch02.py": {
+   "title": "reasoning-from-scratch/reasoning_from_scratch/ch02.py at v1.0 · rasbt/reasoning-from-scratch",
+   "checked": "2026-12-25"
+  },
+  "https://github.com/rasbt/reasoning-from-scratch/blob/v1.0/reasoning_from_scratch/ch03.py": {
+   "title": "reasoning-from-scratch/reasoning_from_scratch/ch03.py at v1.0 · rasbt/reasoning-from-scratch",
+   "checked": "2026-12-25"
+  },
+  "https://github.com/rasbt/reasoning-from-scratch/blob/v1.0/reasoning_from_scratch/ch04.py": {
+   "title": "reasoning-from-scratch/reasoning_from_scratch/ch04.py at v1.0 · rasbt/reasoning-from-scratch",
+   "checked": "2026-12-25"
+  },
+  "https://github.com/rasbt/reasoning-from-scratch/blob/v1.0/reasoning_from_scratch/ch05.py": {
+   "title": "reasoning-from-scratch/reasoning_from_scratch/ch05.py at v1.0 · rasbt/reasoning-from-scratch",
+   "checked": "2026-12-25"
+  },
+  "https://github.com/rasbt/reasoning-from-scratch/blob/v1.0/reasoning_from_scratch/ch06.py": {
+   "title": "reasoning-from-scratch/reasoning_from_scratch/ch06.py at v1.0 · rasbt/reasoning-from-scratch",
+   "checked": "2026-12-25"
+  },
+  "https://github.com/rasbt/reasoning-from-scratch/blob/v1.0/reasoning_from_scratch/ch07.py": {
+   "title": "reasoning-from-scratch/reasoning_from_scratch/ch07.py at v1.0 · rasbt/reasoning-from-scratch",
+   "checked": "2026-12-25"
+  },
+  "https://github.com/rasbt/reasoning-from-scratch/blob/v1.0/reasoning_from_scratch/ch08.py": {
+   "title": "reasoning-from-scratch/reasoning_from_scratch/ch08.py at v1.0 · rasbt/reasoning-from-scratch",
+   "checked": "2026-12-25"
+  },
+  "https://github.com/rasbt/reasoning-from-scratch/blob/v1.0/reasoning_from_scratch/qwen3.py": {
+   "title": "reasoning-from-scratch/reasoning_from_scratch/qwen3.py at v1.0 · rasbt/reasoning-from-scratch",
+   "checked": "2026-12-25"
+  },
+  "https://github.com/rasbt/reasoning-from-scratch/blob/v1.0/reasoning_from_scratch/qwen3_batched.py": {
+   "title": "reasoning-from-scratch/reasoning_from_scratch/qwen3_batched.py at v1.0 · rasbt/reasoning-from-scratch",
+   "checked": "2026-12-25"
+  },
+  "https://github.com/rasbt/reasoning-from-scratch/issues/281": {
+   "title": "7_5_plus_kl checkpoints on Hugging Face are truncated and cannot be loaded · Issue #281 · rasbt/reasoning-from-scratch",
+   "checked": "2026-12-25"
+  },
+  "https://github.com/rasbt/reasoning-from-scratch/tree/4a43236459670b92989a5771a9ca31c506ab0c9c": {
+   "title": "GitHub - rasbt/reasoning-from-scratch at 4a43236459670b92989a5771a9ca31c506ab0c9c",
+   "checked": "2026-12-25"
+  },
+  "https://github.com/rasbt/reasoning-from-scratch/tree/v1.0": {
+   "title": "GitHub - rasbt/reasoning-from-scratch at v1.0",
+   "checked": "2026-12-25"
+  },
+  "https://github.com/rasbt/reasoning-from-scratch/tree/v1.0/ch02": {
+   "title": "reasoning-from-scratch/ch02 at v1.0 · rasbt/reasoning-from-scratch",
+   "checked": "2026-12-25"
+  },
+  "https://github.com/rasbt/reasoning-from-scratch/tree/v1.0/ch03": {
+   "title": "reasoning-from-scratch/ch03 at v1.0 · rasbt/reasoning-from-scratch",
+   "checked": "2026-12-25"
+  },
+  "https://github.com/rasbt/reasoning-from-scratch/tree/v1.0/ch04": {
+   "title": "reasoning-from-scratch/ch04 at v1.0 · rasbt/reasoning-from-scratch",
+   "checked": "2026-12-25"
+  },
+  "https://github.com/rasbt/reasoning-from-scratch/tree/v1.0/ch05": {
+   "title": "reasoning-from-scratch/ch05 at v1.0 · rasbt/reasoning-from-scratch",
+   "checked": "2026-12-25"
+  },
+  "https://github.com/rasbt/reasoning-from-scratch/tree/v1.0/ch06": {
+   "title": "reasoning-from-scratch/ch06 at v1.0 · rasbt/reasoning-from-scratch",
+   "checked": "2026-12-25"
+  },
+  "https://github.com/rasbt/reasoning-from-scratch/tree/v1.0/ch07": {
+   "title": "reasoning-from-scratch/ch07 at v1.0 · rasbt/reasoning-from-scratch",
+   "checked": "2026-12-25"
+  },
+  "https://github.com/rasbt/reasoning-from-scratch/tree/v1.0/ch08": {
+   "title": "reasoning-from-scratch/ch08 at v1.0 · rasbt/reasoning-from-scratch",
+   "checked": "2026-12-25"
+  },
+  "https://github.com/rasbt/reasoning-from-scratch/tree/v1.0/chC": {
+   "title": "reasoning-from-scratch/chC at v1.0 · rasbt/reasoning-from-scratch",
+   "checked": "2026-12-25"
+  },
+  "https://github.com/rasbt/reasoning-from-scratch/tree/v1.0/chD": {
+   "title": "reasoning-from-scratch/chD at v1.0 · rasbt/reasoning-from-scratch",
+   "checked": "2026-12-25"
+  },
+  "https://github.com/rasbt/reasoning-from-scratch/tree/v1.0/chE": {
+   "title": "reasoning-from-scratch/chE at v1.0 · rasbt/reasoning-from-scratch",
+   "checked": "2026-12-25"
+  },
+  "https://github.com/rasbt/reasoning-from-scratch/tree/v1.0/chF": {
+   "title": "reasoning-from-scratch/chF at v1.0 · rasbt/reasoning-from-scratch",
+   "checked": "2026-12-25"
+  },
+  "https://github.com/rasbt/reasoning-from-scratch/tree/v1.0/chG": {
+   "title": "reasoning-from-scratch/chG at v1.0 · rasbt/reasoning-from-scratch",
+   "checked": "2026-12-25"
+  },
+  "https://huggingface.co/Qwen/Qwen3-0.6B": {
+   "title": "Qwen/Qwen3-0.6B · Hugging Face",
+   "checked": "2026-12-25"
+  },
+  "https://huggingface.co/Qwen/Qwen3-0.6B-Base": {
+   "title": "Qwen/Qwen3-0.6B-Base · Hugging Face",
+   "checked": "2026-12-25"
+  },
+  "https://huggingface.co/datasets/EleutherAI/hendrycks_math": {
+   "title": "EleutherAI/hendrycks_math · Datasets at Hugging Face",
+   "checked": "2026-12-25"
+  },
+  "https://huggingface.co/datasets/HuggingFaceH4/MATH-500": {
+   "title": "HuggingFaceH4/MATH-500 · Datasets at Hugging Face",
+   "checked": "2026-12-25"
+  },
+  "https://huggingface.co/datasets/cais/mmlu": {
+   "title": "cais/mmlu · Datasets at Hugging Face",
+   "checked": "2026-12-25"
+  },
+  "https://huggingface.co/datasets/hendrycks/competition_math/discussions/5": {
+   "title": "hendrycks/competition_math · 🚩 Report: Legal issue(s)",
+   "checked": "2026-12-25"
+  },
+  "https://huggingface.co/datasets/rasbt/math_distill": {
+   "title": "rasbt/math_distill · Datasets at Hugging Face",
+   "checked": "2026-12-25"
+  },
+  "https://huggingface.co/datasets/rasbt/math_distill/resolve/f48286d924d7568010c9e2ea7f2f94dac703b99e/data/deepseek-r1-math-train.json": {
+   "title": "",
+   "checked": "2026-12-25"
+  },
+  "https://huggingface.co/datasets/rasbt/math_distill/resolve/f48286d924d7568010c9e2ea7f2f94dac703b99e/data/deepseek-r1-math500.json": {
+   "title": "",
+   "checked": "2026-12-25"
+  },
+  "https://huggingface.co/datasets/rasbt/math_distill/resolve/f48286d924d7568010c9e2ea7f2f94dac703b99e/data/qwen3-235b-a22b-math-train.json": {
+   "title": "",
+   "checked": "2026-12-25"
+  },
+  "https://huggingface.co/datasets/rasbt/math_distill/resolve/f48286d924d7568010c9e2ea7f2f94dac703b99e/data/qwen3-235b-a22b-math500.json": {
+   "title": "",
+   "checked": "2026-12-25"
+  },
+  "https://huggingface.co/docs/huggingface_hub/guides/cli": {
+   "title": "Command Line Interface (CLI) · Hugging Face",
+   "checked": "2026-12-25"
+  },
+  "https://huggingface.co/docs/safetensors/index": {
+   "title": "Safetensors · Hugging Face",
+   "checked": "2026-12-25"
+  },
+  "https://huggingface.co/rasbt/qwen3-from-scratch": {
+   "title": "rasbt/qwen3-from-scratch · Hugging Face",
+   "checked": "2026-12-25"
+  },
+  "https://huggingface.co/rasbt/qwen3-from-scratch-distill-checkpoints": {
+   "title": "rasbt/qwen3-from-scratch-distill-checkpoints · Hugging Face",
+   "checked": "2026-12-25"
+  },
+  "https://huggingface.co/rasbt/qwen3-from-scratch-distill-checkpoints/resolve/3042e7a7977338f4b39e80733bf75de1e9628bd9/ch08_distill_deepseek_r1/checkpoints/qwen3-0.6B-distill-step06682-epoch1.pth": {
+   "title": "",
+   "checked": "2026-12-25"
+  },
+  "https://huggingface.co/rasbt/qwen3-from-scratch-distill-checkpoints/resolve/3042e7a7977338f4b39e80733bf75de1e9628bd9/ch08_distill_deepseek_r1/checkpoints/qwen3-0.6B-distill-step13364-epoch2.pth": {
+   "title": "",
+   "checked": "2026-12-25"
+  },
+  "https://huggingface.co/rasbt/qwen3-from-scratch-distill-checkpoints/resolve/3042e7a7977338f4b39e80733bf75de1e9628bd9/ch08_distill_deepseek_r1/checkpoints/qwen3-0.6B-distill-step20046-epoch3.pth": {
+   "title": "",
+   "checked": "2026-12-25"
+  },
+  "https://huggingface.co/rasbt/qwen3-from-scratch-distill-checkpoints/resolve/3042e7a7977338f4b39e80733bf75de1e9628bd9/ch08_distill_qwen3_235b_a22b/checkpoints/qwen3-0.6B-distill-step05746-epoch1.pth": {
+   "title": "",
+   "checked": "2026-12-25"
+  },
+  "https://huggingface.co/rasbt/qwen3-from-scratch-distill-checkpoints/resolve/3042e7a7977338f4b39e80733bf75de1e9628bd9/ch08_distill_qwen3_235b_a22b/checkpoints/qwen3-0.6B-distill-step11492-epoch2.pth": {
+   "title": "",
+   "checked": "2026-12-25"
+  },
+  "https://huggingface.co/rasbt/qwen3-from-scratch-distill-checkpoints/resolve/3042e7a7977338f4b39e80733bf75de1e9628bd9/ch08_distill_qwen3_235b_a22b/checkpoints/qwen3-0.6B-distill-step17238-epoch3.pth": {
+   "title": "",
+   "checked": "2026-12-25"
+  },
+  "https://huggingface.co/rasbt/qwen3-from-scratch-grpo-checkpoints": {
+   "title": "rasbt/qwen3-from-scratch-grpo-checkpoints · Hugging Face",
+   "checked": "2026-12-25"
+  },
+  "https://huggingface.co/rasbt/qwen3-from-scratch-grpo-checkpoints/resolve/de7546f4ce41b924b26587fb9fb9a3d46b659938/7_3_plus_tracking/checkpoints/qwen3-0.6B-rlvr-grpo-step00050.pth": {
+   "title": "",
+   "checked": "2026-12-25"
+  },
+  "https://huggingface.co/rasbt/qwen3-from-scratch-grpo-checkpoints/resolve/de7546f4ce41b924b26587fb9fb9a3d46b659938/7_3_plus_tracking/checkpoints/qwen3-0.6B-rlvr-grpo-step00100.pth": {
+   "title": "",
+   "checked": "2026-12-25"
+  },
+  "https://huggingface.co/rasbt/qwen3-from-scratch-grpo-checkpoints/resolve/de7546f4ce41b924b26587fb9fb9a3d46b659938/7_3_plus_tracking/checkpoints/qwen3-0.6B-rlvr-grpo-step00150.pth": {
+   "title": "",
+   "checked": "2026-12-25"
+  },
+  "https://huggingface.co/rasbt/qwen3-from-scratch-grpo-checkpoints/resolve/de7546f4ce41b924b26587fb9fb9a3d46b659938/7_3_plus_tracking/checkpoints/qwen3-0.6B-rlvr-grpo-step00200.pth": {
+   "title": "",
+   "checked": "2026-12-25"
+  },
+  "https://huggingface.co/rasbt/qwen3-from-scratch-grpo-checkpoints/resolve/de7546f4ce41b924b26587fb9fb9a3d46b659938/7_3_plus_tracking/checkpoints/qwen3-0.6B-rlvr-grpo-step00250.pth": {
+   "title": "",
+   "checked": "2026-12-25"
+  },
+  "https://huggingface.co/rasbt/qwen3-from-scratch-grpo-checkpoints/resolve/de7546f4ce41b924b26587fb9fb9a3d46b659938/7_3_plus_tracking/checkpoints/qwen3-0.6B-rlvr-grpo-step00300.pth": {
+   "title": "",
+   "checked": "2026-12-25"
+  },
+  "https://huggingface.co/rasbt/qwen3-from-scratch-grpo-checkpoints/resolve/de7546f4ce41b924b26587fb9fb9a3d46b659938/7_3_plus_tracking/checkpoints/qwen3-0.6B-rlvr-grpo-step00350.pth": {
+   "title": "",
+   "checked": "2026-12-25"
+  },
+  "https://huggingface.co/rasbt/qwen3-from-scratch-grpo-checkpoints/resolve/de7546f4ce41b924b26587fb9fb9a3d46b659938/7_3_plus_tracking/checkpoints/qwen3-0.6B-rlvr-grpo-step00400.pth": {
+   "title": "",
+   "checked": "2026-12-25"
+  },
+  "https://huggingface.co/rasbt/qwen3-from-scratch-grpo-checkpoints/resolve/de7546f4ce41b924b26587fb9fb9a3d46b659938/7_3_plus_tracking/checkpoints/qwen3-0.6B-rlvr-grpo-step00450.pth": {
+   "title": "",
+   "checked": "2026-12-25"
+  },
+  "https://huggingface.co/rasbt/qwen3-from-scratch-grpo-checkpoints/resolve/de7546f4ce41b924b26587fb9fb9a3d46b659938/7_3_plus_tracking/checkpoints/qwen3-0.6B-rlvr-grpo-step00500.pth": {
+   "title": "",
+   "checked": "2026-12-25"
+  },
+  "https://huggingface.co/rasbt/qwen3-from-scratch-grpo-checkpoints/resolve/de7546f4ce41b924b26587fb9fb9a3d46b659938/7_4_plus_clip_ratio/checkpoints/qwen3-0.6B-rlvr-grpo-step00050.pth": {
+   "title": "",
+   "checked": "2026-12-25"
+  },
+  "https://huggingface.co/rasbt/qwen3-from-scratch-grpo-checkpoints/resolve/de7546f4ce41b924b26587fb9fb9a3d46b659938/7_4_plus_clip_ratio/checkpoints/qwen3-0.6B-rlvr-grpo-step00100.pth": {
+   "title": "",
+   "checked": "2026-12-25"
+  },
+  "https://huggingface.co/rasbt/qwen3-from-scratch-grpo-checkpoints/resolve/de7546f4ce41b924b26587fb9fb9a3d46b659938/7_4_plus_clip_ratio/checkpoints/qwen3-0.6B-rlvr-grpo-step00150.pth": {
+   "title": "",
+   "checked": "2026-12-25"
+  },
+  "https://huggingface.co/rasbt/qwen3-from-scratch-grpo-checkpoints/resolve/de7546f4ce41b924b26587fb9fb9a3d46b659938/7_4_plus_clip_ratio/checkpoints/qwen3-0.6B-rlvr-grpo-step00200.pth": {
+   "title": "",
+   "checked": "2026-12-25"
+  },
+  "https://huggingface.co/rasbt/qwen3-from-scratch-grpo-checkpoints/resolve/de7546f4ce41b924b26587fb9fb9a3d46b659938/7_4_plus_clip_ratio/checkpoints/qwen3-0.6B-rlvr-grpo-step00250.pth": {
+   "title": "",
+   "checked": "2026-12-25"
+  },
+  "https://huggingface.co/rasbt/qwen3-from-scratch-grpo-checkpoints/resolve/de7546f4ce41b924b26587fb9fb9a3d46b659938/7_4_plus_clip_ratio/checkpoints/qwen3-0.6B-rlvr-grpo-step00300.pth": {
+   "title": "",
+   "checked": "2026-12-25"
+  },
+  "https://huggingface.co/rasbt/qwen3-from-scratch-grpo-checkpoints/resolve/de7546f4ce41b924b26587fb9fb9a3d46b659938/7_4_plus_clip_ratio/checkpoints/qwen3-0.6B-rlvr-grpo-step00350.pth": {
+   "title": "",
+   "checked": "2026-12-25"
+  },
+  "https://huggingface.co/rasbt/qwen3-from-scratch-grpo-checkpoints/resolve/de7546f4ce41b924b26587fb9fb9a3d46b659938/7_4_plus_clip_ratio/checkpoints/qwen3-0.6B-rlvr-grpo-step00400.pth": {
+   "title": "",
+   "checked": "2026-12-25"
+  },
+  "https://huggingface.co/rasbt/qwen3-from-scratch-grpo-checkpoints/resolve/de7546f4ce41b924b26587fb9fb9a3d46b659938/7_4_plus_clip_ratio/checkpoints/qwen3-0.6B-rlvr-grpo-step00450.pth": {
+   "title": "",
+   "checked": "2026-12-25"
+  },
+  "https://huggingface.co/rasbt/qwen3-from-scratch-grpo-checkpoints/resolve/de7546f4ce41b924b26587fb9fb9a3d46b659938/7_4_plus_clip_ratio/checkpoints/qwen3-0.6B-rlvr-grpo-step00500.pth": {
+   "title": "",
+   "checked": "2026-12-25"
+  },
+  "https://huggingface.co/rasbt/qwen3-from-scratch-grpo-checkpoints/resolve/de7546f4ce41b924b26587fb9fb9a3d46b659938/7_6_plus_format_reward/checkpoints/qwen3-0.6B-rlvr-grpo-step00050.pth": {
+   "title": "",
+   "checked": "2026-12-25"
+  },
+  "https://huggingface.co/rasbt/qwen3-from-scratch-grpo-checkpoints/resolve/de7546f4ce41b924b26587fb9fb9a3d46b659938/7_6_plus_format_reward/checkpoints/qwen3-0.6B-rlvr-grpo-step00100.pth": {
+   "title": "",
+   "checked": "2026-12-25"
+  },
+  "https://huggingface.co/rasbt/qwen3-from-scratch-grpo-checkpoints/resolve/de7546f4ce41b924b26587fb9fb9a3d46b659938/7_6_plus_format_reward/checkpoints/qwen3-0.6B-rlvr-grpo-step00150.pth": {
+   "title": "",
+   "checked": "2026-12-25"
+  },
+  "https://huggingface.co/rasbt/qwen3-from-scratch-grpo-checkpoints/resolve/de7546f4ce41b924b26587fb9fb9a3d46b659938/7_6_plus_format_reward/checkpoints/qwen3-0.6B-rlvr-grpo-step00200.pth": {
+   "title": "",
+   "checked": "2026-12-25"
+  },
+  "https://huggingface.co/rasbt/qwen3-from-scratch-grpo-checkpoints/resolve/de7546f4ce41b924b26587fb9fb9a3d46b659938/7_6_plus_format_reward/checkpoints/qwen3-0.6B-rlvr-grpo-step00250.pth": {
+   "title": "",
+   "checked": "2026-12-25"
+  },
+  "https://huggingface.co/rasbt/qwen3-from-scratch-grpo-checkpoints/resolve/de7546f4ce41b924b26587fb9fb9a3d46b659938/7_6_plus_format_reward/checkpoints/qwen3-0.6B-rlvr-grpo-step00300.pth": {
+   "title": "",
+   "checked": "2026-12-25"
+  },
+  "https://huggingface.co/rasbt/qwen3-from-scratch-grpo-checkpoints/resolve/de7546f4ce41b924b26587fb9fb9a3d46b659938/7_6_plus_format_reward/checkpoints/qwen3-0.6B-rlvr-grpo-step00350.pth": {
+   "title": "",
+   "checked": "2026-12-25"
+  },
+  "https://huggingface.co/rasbt/qwen3-from-scratch-grpo-checkpoints/resolve/de7546f4ce41b924b26587fb9fb9a3d46b659938/7_6_plus_format_reward/checkpoints/qwen3-0.6B-rlvr-grpo-step00400.pth": {
+   "title": "",
+   "checked": "2026-12-25"
+  },
+  "https://huggingface.co/rasbt/qwen3-from-scratch-grpo-checkpoints/resolve/de7546f4ce41b924b26587fb9fb9a3d46b659938/7_6_plus_format_reward/checkpoints/qwen3-0.6B-rlvr-grpo-step00450.pth": {
+   "title": "",
+   "checked": "2026-12-25"
+  },
+  "https://huggingface.co/rasbt/qwen3-from-scratch-grpo-checkpoints/resolve/de7546f4ce41b924b26587fb9fb9a3d46b659938/7_6_plus_format_reward/checkpoints/qwen3-0.6B-rlvr-grpo-step00500.pth": {
+   "title": "",
+   "checked": "2026-12-25"
+  },
+  "https://huggingface.co/rasbt/qwen3-from-scratch-grpo-checkpoints/resolve/de7546f4ce41b924b26587fb9fb9a3d46b659938/grpo_original_no_kl/qwen3-0.6B-rlvr-grpo-step00050.pth": {
+   "title": "",
+   "checked": "2026-12-25"
+  },
+  "https://huggingface.co/rasbt/qwen3-from-scratch-grpo-checkpoints/resolve/de7546f4ce41b924b26587fb9fb9a3d46b659938/grpo_original_no_kl/qwen3-0.6B-rlvr-grpo-step00100.pth": {
+   "title": "",
+   "checked": "2026-12-25"
+  },
+  "https://huggingface.co/rasbt/qwen3-from-scratch-grpo-checkpoints/resolve/de7546f4ce41b924b26587fb9fb9a3d46b659938/grpo_original_no_kl/qwen3-0.6B-rlvr-grpo-step00500.pth": {
+   "title": "",
+   "checked": "2026-12-25"
+  },
+  "https://huggingface.co/rasbt/qwen3-from-scratch-grpo-checkpoints/resolve/de7546f4ce41b924b26587fb9fb9a3d46b659938/grpo_original_no_kl/qwen3-0.6B-rlvr-grpo-step01000.pth": {
+   "title": "",
+   "checked": "2026-12-25"
+  },
+  "https://huggingface.co/rasbt/qwen3-from-scratch-grpo-checkpoints/resolve/de7546f4ce41b924b26587fb9fb9a3d46b659938/grpo_original_no_kl/qwen3-0.6B-rlvr-grpo-step01500.pth": {
+   "title": "",
+   "checked": "2026-12-25"
+  },
+  "https://huggingface.co/rasbt/qwen3-from-scratch-grpo-checkpoints/resolve/de7546f4ce41b924b26587fb9fb9a3d46b659938/grpo_original_no_kl/qwen3-0.6B-rlvr-grpo-step03000.pth": {
+   "title": "",
+   "checked": "2026-12-25"
+  },
+  "https://huggingface.co/rasbt/qwen3-from-scratch-grpo-checkpoints/resolve/de7546f4ce41b924b26587fb9fb9a3d46b659938/grpo_original_no_kl/qwen3-0.6B-rlvr-grpo-step05000.pth": {
+   "title": "",
+   "checked": "2026-12-25"
+  },
+  "https://huggingface.co/rasbt/qwen3-from-scratch-grpo-checkpoints/resolve/de7546f4ce41b924b26587fb9fb9a3d46b659938/grpo_original_no_kl/qwen3-0.6B-rlvr-grpo-step09000.pth": {
+   "title": "",
+   "checked": "2026-12-25"
+  },
+  "https://huggingface.co/rasbt/qwen3-from-scratch/resolve/8a3862bde98adf1c10e551bc4a400bf836f11e78/qwen3-0.6B-base.pth": {
+   "title": "",
+   "checked": "2026-12-25"
+  },
+  "https://huggingface.co/rasbt/qwen3-from-scratch/resolve/8a3862bde98adf1c10e551bc4a400bf836f11e78/qwen3-0.6B-reasoning.pth": {
+   "title": "",
+   "checked": "2026-12-25"
+  },
+  "https://huggingface.co/rasbt/qwen3-from-scratch/resolve/8a3862bde98adf1c10e551bc4a400bf836f11e78/tokenizer-base.json": {
+   "title": "",
+   "checked": "2026-12-25"
+  },
+  "https://huggingface.co/rasbt/qwen3-from-scratch/resolve/8a3862bde98adf1c10e551bc4a400bf836f11e78/tokenizer-reasoning.json": {
+   "title": "",
+   "checked": "2026-12-25"
+  },
+  "https://machinelearning.apple.com/research/illusion-of-thinking": {
+   "title": "The Illusion of Thinking: Understanding the Strengths and Limitations of Reasoning Models via the Lens of Problem Complexity",
+   "checked": "2026-12-25"
+  },
+  "https://magazine.sebastianraschka.com/p/coding-the-kv-cache-in-llms": {
+   "title": "Understanding and Coding the KV Cache in LLMs from Scratch",
+   "checked": "2026-12-25"
+  },
+  "https://magazine.sebastianraschka.com/p/llm-evaluation-4-approaches": {
+   "title": "Understanding the 4 Main Approaches to LLM Evaluation (From Scratch)",
+   "checked": "2026-12-25"
+  },
+  "https://magazine.sebastianraschka.com/p/qwen3-from-scratch": {
+   "title": "Understanding and Implementing Qwen3 From Scratch",
+   "checked": "2026-12-25"
+  },
+  "https://magazine.sebastianraschka.com/p/state-of-llm-reasoning-and-inference-scaling": {
+   "title": "The State of LLM Reasoning Model Inference",
+   "checked": "2026-12-25"
+  },
+  "https://magazine.sebastianraschka.com/p/the-big-llm-architecture-comparison": {
+   "title": "The Big LLM Architecture Comparison",
+   "checked": "2026-12-25"
+  },
+  "https://magazine.sebastianraschka.com/p/the-state-of-llm-reasoning-model-training": {
+   "title": "The State of Reinforcement Learning for LLM Reasoning",
+   "checked": "2026-12-25"
+  },
+  "https://magazine.sebastianraschka.com/p/understanding-and-coding-self-attention": {
+   "title": "Understanding and Coding Self-Attention, Multi-Head Attention, Causal-Attention, and Cross-Attention in LLMs",
+   "checked": "2026-12-25"
+  },
+  "https://magazine.sebastianraschka.com/p/understanding-reasoning-llms": {
+   "title": "Understanding Reasoning LLMs",
+   "checked": "2026-12-25"
+  },
+  "https://ollama.com": {
+   "title": "Ollama · Ready for work",
+   "checked": "2026-12-25"
+  },
+  "https://openai.com/index/introducing-openai-o1-preview/": {
+   "title": "Introducing OpenAI o1",
+   "checked": "2026-12-25"
+  },
+  "https://pytorch.org/get-started/locally/": {
+   "title": "Get Started Locally - PyTorch",
+   "checked": "2026-12-25"
+  },
+  "https://qwen.ai/blog?id=qwen3": {
+   "title": "Qwen3: Think Deeper, Act Faster",
+   "checked": "2026-12-26",
+   "confirmed": "in a browser"
+  },
+  "https://raw.githubusercontent.com/rasbt/math_full_minus_math500/1636438eae81f1a7179de613f1c4aa52782b3a18/math_full_minus_math500.json": {
+   "title": "",
+   "checked": "2026-12-25"
+  },
+  "https://raw.githubusercontent.com/rasbt/reasoning-from-scratch/cf4053a04dee9d1777b723644a6897cbee8507df/ch03/01_main-chapter-code/math500_test.json": {
+   "title": "",
+   "checked": "2026-12-25"
+  },
+  "https://raw.githubusercontent.com/rasbt/reasoning-from-scratch/cf4053a04dee9d1777b723644a6897cbee8507df/ch03/01_main-chapter-code/math_new50_exercise.json": {
+   "title": "",
+   "checked": "2026-12-25"
+  },
+  "https://research.google.com/colaboratory/faq.html": {
+   "title": "Google Colab",
+   "checked": "2026-12-25"
+  },
+  "https://sebastianraschka.com/blog/2025/bpe-from-scratch.html": {
+   "title": "Implementing A Byte Pair Encoding (BPE) Tokenizer From Scratch",
+   "checked": "2026-12-25"
+  },
+  "https://sebastianraschka.com/faq/docs/probability-vs-likelihood.html": {
+   "title": "What is the difference between likelihood and probability?",
+   "checked": "2026-12-25"
+  },
+  "https://sebastianraschka.com/reasoning-from-scratch/": {
+   "title": "Build a Reasoning Model (From Scratch)",
+   "checked": "2026-12-25"
+  },
+  "https://sebastianraschka.com/teaching/pytorch-1h": {
+   "title": "PyTorch in One Hour: From Tensors to Training Neural Networks on Multiple GPUs",
+   "checked": "2026-12-25"
+  },
+  "https://thinkingmachines.ai/blog/on-policy-distillation/": {
+   "title": "On-Policy Distillation",
+   "checked": "2026-12-25"
+  },
+  "https://www.anyscale.com/blog/continuous-batching-llm-inference": {
+   "title": "Achieve 23x LLM Inference Throughput & Reduce p50 Latency",
+   "checked": "2026-12-25"
+  },
+  "https://www.kaggle.com/docs/efficient-gpu-usage": {
+   "title": "Efficient GPU Usage Tips Documentation",
+   "checked": "2026-12-25"
+  },
+  "https://www.lesswrong.com/posts/AcKRB8wDpdaN6v6ru/interpreting-gpt-the-logit-lens": {
+   "title": "interpreting GPT: the logit lens",
+   "checked": "2026-12-25"
+  },
+  "https://www.manning.com/books/build-a-reasoning-model-from-scratch": {
+   "title": "Build a Reasoning Model (From Scratch) - Sebastian Raschka",
+   "checked": "2026-12-25"
+  },
+  "https://www.usenix.org/conference/osdi22/presentation/yu": {
+   "title": "Orca: A Distributed Serving System for {Transformer-Based} Generative Models",
+   "checked": "2026-12-25"
+  },
+  "https://www.youtube.com/playlist?list=PLfrHAQCRxtUs": {
+   "title": "Build A Reasoning Model (From Scratch) (Sebastian Raschka)",
+   "checked": "2026-12-26"
+  },
+  "https://www.youtube.com/watch?v=237Hf7Q3lgg": {
+   "title": "Build A Reasoning Model From Scratch 6: Reinforcement Learning 1 (Implementing GRPO for RLVR) (Sebastian Raschka)",
+   "checked": "2026-12-26"
+  },
+  "https://www.youtube.com/watch?v=BJua0yjO5dk": {
+   "title": "Build A Reasoning Model From Scratch 2: Loading a Base Model, Text Generation, and KV Caching (Sebastian Raschka)",
+   "checked": "2026-12-26"
+  },
+  "https://www.youtube.com/watch?v=JQJ_8_jSAoY": {
+   "title": "Build A Reasoning Model From Scratch 3: The Verifier for Evaluation and RL with Verifiable Rewards (Sebastian Raschka)",
+   "checked": "2026-12-26"
+  },
+  "https://www.youtube.com/watch?v=Kh9mqTzjuEQ": {
+   "title": "Build A Reasoning Model From Scratch 1: Motivation & Code Setup (Sebastian Raschka)",
+   "checked": "2026-12-26"
+  },
+  "https://www.youtube.com/watch?v=TVMyOJ_3Gxo": {
+   "title": "Build A Reasoning Model From Scratch 5: Inference Scaling 2 (Logprob Scoring, Self-Refinement) (Sebastian Raschka)",
+   "checked": "2026-12-26"
+  },
+  "https://www.youtube.com/watch?v=VxfUrUrrczs": {
+   "title": "Build A Reasoning Model From Scratch 7: Reinforcement Learning 2 (Tracking, KL Terms, And More) (Sebastian Raschka)",
+   "checked": "2026-12-26"
+  },
+  "https://www.youtube.com/watch?v=msp69FR5NZs": {
+   "title": "Build A Reasoning Model From Scratch 8: Distillation (Sebastian Raschka)",
+   "checked": "2026-12-26"
+  },
+  "https://www.youtube.com/watch?v=t5y-kS9nNxU": {
+   "title": "Build A Reasoning Model From Scratch 4: Inference Scaling 1 (Temperature, Top-p, Self-Consistency) (Sebastian Raschka)",
+   "checked": "2026-12-26"
+  }
+ }
+}

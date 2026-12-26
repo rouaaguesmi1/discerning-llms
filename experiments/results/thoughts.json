@@ -1,0 +1,47 @@
+{
+ "name": "thoughts",
+ "kind": "comparison",
+ "question": "How long are the thoughts, and how long is the visible answer?",
+ "runs": {
+  "reasoning-greedy": "4af6e5316f1d"
+ },
+ "finished": "2026-12-25T21:18:19Z",
+ "environment": {
+  "python": "3.12.1",
+  "system": "Windows 11",
+  "packages": {
+   "torch": "2.10.0+cu126",
+   "tokenizers": "0.23.3",
+   "sympy": "1.14.0",
+   "numpy": "2.0.2"
+  },
+  "hardware": {
+   "device": "cuda",
+   "name": "NVIDIA GeForce RTX 3050 Ti Laptop GPU",
+   "cuda": "12.6",
+   "memory_gb": 4.29
+  },
+  "code": "b3307964c98f+changes"
+ },
+ "results": {
+  "reasoning-greedy": {
+   "answers": 500,
+   "ended_with_thoughts": 300,
+   "question": {
+    "mean": 51.626666666666665,
+    "median": 38.5,
+    "longest": 342
+   },
+   "visible": {
+    "mean": 22.423333333333332,
+    "median": 6.0,
+    "longest": 628
+   },
+   "thoughts": {
+    "mean": 856.02,
+    "median": 736.5,
+    "longest": 2019
+   }
+  }
+ }
+}

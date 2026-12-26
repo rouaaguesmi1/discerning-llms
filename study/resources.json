@@ -1,0 +1,1214 @@
+{
+ "checked": "2026-12-25",
+ "note": "Every link was opened and its title compared on this date.",
+ "resources": [
+  {
+   "id": "book",
+   "kind": "book",
+   "title": "Build a Reasoning Model (From Scratch)",
+   "by": "Sebastian Raschka",
+   "year": 2026,
+   "url": "https://www.manning.com/books/build-a-reasoning-model-from-scratch",
+   "chapters": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F",
+    "G"
+   ],
+   "why": "The book this project follows. Read the chapter first, then come here."
+  },
+  {
+   "id": "code",
+   "kind": "code",
+   "title": "rasbt/reasoning-from-scratch",
+   "by": "Sebastian Raschka",
+   "year": 2025,
+   "url": "https://github.com/rasbt/reasoning-from-scratch",
+   "chapters": [
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "C",
+    "D",
+    "E",
+    "F",
+    "G"
+   ],
+   "why": "The official code, with scripts, logs and errata. Apache-2.0."
+  },
+  {
+   "id": "companion",
+   "kind": "page",
+   "title": "Companion page of the book",
+   "by": "Sebastian Raschka",
+   "year": null,
+   "url": "https://sebastianraschka.com/reasoning-from-scratch/",
+   "chapters": [
+    "1"
+   ],
+   "why": "The author's own overview of the book, videos and articles."
+  },
+  {
+   "id": "playlist",
+   "kind": "video",
+   "title": "Build A Reasoning Model (From Scratch), all eight videos",
+   "by": "Sebastian Raschka",
+   "year": 2026,
+   "url": "https://www.youtube.com/playlist?list=PLfrHAQCRxtUs",
+   "chapters": [
+    "1"
+   ],
+   "why": "The free video course by the author, one video per chapter.",
+   "minutes": 663
+  },
+  {
+   "id": "video-1",
+   "kind": "video",
+   "title": "Motivation & Code Setup",
+   "by": "Sebastian Raschka",
+   "year": 2026,
+   "url": "https://www.youtube.com/watch?v=Kh9mqTzjuEQ",
+   "chapters": [
+    "1"
+   ],
+   "why": "The author codes this chapter live.",
+   "minutes": 43
+  },
+  {
+   "id": "video-2",
+   "kind": "video",
+   "title": "Loading a Base Model, Text Generation, and KV Caching",
+   "by": "Sebastian Raschka",
+   "year": 2026,
+   "url": "https://www.youtube.com/watch?v=BJua0yjO5dk",
+   "chapters": [
+    "2"
+   ],
+   "why": "The author codes this chapter live.",
+   "minutes": 96
+  },
+  {
+   "id": "video-3",
+   "kind": "video",
+   "title": "The Verifier for Evaluation and RL with Verifiable Rewards",
+   "by": "Sebastian Raschka",
+   "year": 2026,
+   "url": "https://www.youtube.com/watch?v=JQJ_8_jSAoY",
+   "chapters": [
+    "3"
+   ],
+   "why": "The author codes this chapter live.",
+   "minutes": 86
+  },
+  {
+   "id": "video-4",
+   "kind": "video",
+   "title": "Inference Scaling 1 (Temperature, Top-p, Self-Consistency)",
+   "by": "Sebastian Raschka",
+   "year": 2026,
+   "url": "https://www.youtube.com/watch?v=t5y-kS9nNxU",
+   "chapters": [
+    "4"
+   ],
+   "why": "The author codes this chapter live.",
+   "minutes": 97
+  },
+  {
+   "id": "video-5",
+   "kind": "video",
+   "title": "Inference Scaling 2 (Logprob Scoring, Self-Refinement)",
+   "by": "Sebastian Raschka",
+   "year": 2026,
+   "url": "https://www.youtube.com/watch?v=TVMyOJ_3Gxo",
+   "chapters": [
+    "5"
+   ],
+   "why": "The author codes this chapter live.",
+   "minutes": 68
+  },
+  {
+   "id": "video-6",
+   "kind": "video",
+   "title": "Reinforcement Learning 1 (Implementing GRPO for RLVR)",
+   "by": "Sebastian Raschka",
+   "year": 2026,
+   "url": "https://www.youtube.com/watch?v=237Hf7Q3lgg",
+   "chapters": [
+    "6"
+   ],
+   "why": "The author codes this chapter live.",
+   "minutes": 86
+  },
+  {
+   "id": "video-7",
+   "kind": "video",
+   "title": "Reinforcement Learning 2 (Tracking, KL Terms, And More)",
+   "by": "Sebastian Raschka",
+   "year": 2026,
+   "url": "https://www.youtube.com/watch?v=VxfUrUrrczs",
+   "chapters": [
+    "7"
+   ],
+   "why": "The author codes this chapter live.",
+   "minutes": 106
+  },
+  {
+   "id": "video-8",
+   "kind": "video",
+   "title": "Distillation",
+   "by": "Sebastian Raschka",
+   "year": 2026,
+   "url": "https://www.youtube.com/watch?v=msp69FR5NZs",
+   "chapters": [
+    "8"
+   ],
+   "why": "The author codes this chapter live.",
+   "minutes": 81
+  },
+  {
+   "id": "understanding-reasoning",
+   "kind": "article",
+   "title": "Understanding Reasoning LLMs",
+   "by": "Sebastian Raschka",
+   "year": 2025,
+   "url": "https://magazine.sebastianraschka.com/p/understanding-reasoning-llms",
+   "chapters": [
+    "1",
+    "6",
+    "8"
+   ],
+   "why": "Four ways to build a reasoning model, with DeepSeek-R1 as the running example."
+  },
+  {
+   "id": "deepseek-r1",
+   "kind": "paper",
+   "title": "DeepSeek-R1: Incentivizing Reasoning Capability in LLMs via Reinforcement Learning",
+   "by": "DeepSeek-AI",
+   "year": 2025,
+   "url": "https://arxiv.org/abs/2501.12948",
+   "chapters": [
+    "1",
+    "6",
+    "8"
+   ],
+   "why": "Showed openly that verifiable rewards alone can produce step-by-step reasoning, and that small models can learn it from the traces."
+  },
+  {
+   "id": "o1",
+   "kind": "article",
+   "title": "Introducing OpenAI o1",
+   "by": "OpenAI",
+   "year": 2024,
+   "url": "https://openai.com/index/introducing-openai-o1-preview/",
+   "chapters": [
+    "1"
+   ],
+   "why": "The announcement that made reasoning models a category."
+  },
+  {
+   "id": "illusion",
+   "kind": "paper",
+   "title": "The Illusion of Thinking",
+   "by": "Parshin Shojaee et al.",
+   "year": 2025,
+   "url": "https://machinelearning.apple.com/research/illusion-of-thinking",
+   "chapters": [
+    "1"
+   ],
+   "why": "Puzzles whose difficulty can be turned up, and where reasoning models break down."
+  },
+  {
+   "id": "unfaithful",
+   "kind": "paper",
+   "title": "Language Models Don't Always Say What They Think",
+   "by": "Miles Turpin et al.",
+   "year": 2023,
+   "url": "https://arxiv.org/abs/2305.04388",
+   "chapters": [
+    "1",
+    "4"
+   ],
+   "why": "Written reasoning can leave out what really decided the answer."
+  },
+  {
+   "id": "faithfulness",
+   "kind": "paper",
+   "title": "Measuring Faithfulness in Chain-of-Thought Reasoning",
+   "by": "Tamera Lanham et al.",
+   "year": 2023,
+   "url": "https://arxiv.org/abs/2307.13702",
+   "chapters": [
+    "1",
+    "4"
+   ],
+   "why": "Tests that change the written steps and watch whether the answer follows."
+  },
+  {
+   "id": "kv-cache",
+   "kind": "article",
+   "title": "Understanding and Coding the KV Cache in LLMs from Scratch",
+   "by": "Sebastian Raschka",
+   "year": 2025,
+   "url": "https://magazine.sebastianraschka.com/p/coding-the-kv-cache-in-llms",
+   "chapters": [
+    "2",
+    "C"
+   ],
+   "why": "The cache in small steps, from the naive loop to a faster version."
+  },
+  {
+   "id": "qwen3-scratch",
+   "kind": "article",
+   "title": "Understanding and Implementing Qwen3 From Scratch",
+   "by": "Sebastian Raschka",
+   "year": 2025,
+   "url": "https://magazine.sebastianraschka.com/p/qwen3-from-scratch",
+   "chapters": [
+    "2",
+    "C",
+    "D"
+   ],
+   "why": "A walk through the architecture used in the book."
+  },
+  {
+   "id": "qwen3-blog",
+   "kind": "article",
+   "title": "Qwen3: Think Deeper, Act Faster",
+   "by": "Qwen team",
+   "year": 2025,
+   "url": "https://qwen.ai/blog?id=qwen3",
+   "chapters": [
+    "2",
+    "D"
+   ],
+   "why": "Model sizes and benchmark results from the makers."
+  },
+  {
+   "id": "qwen3-paper",
+   "kind": "paper",
+   "title": "Qwen3 Technical Report",
+   "by": "An Yang et al.",
+   "year": 2025,
+   "url": "https://arxiv.org/abs/2505.09388",
+   "chapters": [
+    "2",
+    "C",
+    "D"
+   ],
+   "why": "How the base and reasoning variants were trained."
+  },
+  {
+   "id": "pytorch-hour",
+   "kind": "article",
+   "title": "PyTorch in One Hour",
+   "by": "Sebastian Raschka",
+   "year": 2025,
+   "url": "https://sebastianraschka.com/teaching/pytorch-1h",
+   "chapters": [
+    "2"
+   ],
+   "why": "Tensors, gradients and training loops, if PyTorch is new to you."
+  },
+  {
+   "id": "bpe",
+   "kind": "article",
+   "title": "BPE Tokenizer From Scratch",
+   "by": "Sebastian Raschka",
+   "year": 2025,
+   "url": "https://sebastianraschka.com/blog/2025/bpe-from-scratch.html",
+   "chapters": [
+    "2"
+   ],
+   "why": "Where the odd pieces of words come from."
+  },
+  {
+   "id": "rope",
+   "kind": "paper",
+   "title": "RoFormer: Enhanced Transformer with Rotary Position Embedding",
+   "by": "Jianlin Su et al.",
+   "year": 2021,
+   "url": "https://arxiv.org/abs/2104.09864",
+   "chapters": [
+    "C"
+   ],
+   "why": "The original idea of rotating queries and keys."
+  },
+  {
+   "id": "gqa",
+   "kind": "paper",
+   "title": "GQA: Training Generalized Multi-Query Transformer Models from Multi-Head Checkpoints",
+   "by": "Joshua Ainslie et al.",
+   "year": 2023,
+   "url": "https://arxiv.org/abs/2305.13245",
+   "chapters": [
+    "C"
+   ],
+   "why": "Why several query heads can share one key-value head."
+  },
+  {
+   "id": "rmsnorm",
+   "kind": "paper",
+   "title": "Root Mean Square Layer Normalization",
+   "by": "Biao Zhang, Rico Sennrich",
+   "year": 2019,
+   "url": "https://arxiv.org/abs/1910.07467",
+   "chapters": [
+    "C"
+   ],
+   "why": "Normalization without subtracting the mean."
+  },
+  {
+   "id": "glu",
+   "kind": "paper",
+   "title": "GLU Variants Improve Transformer",
+   "by": "Noam Shazeer",
+   "year": 2020,
+   "url": "https://arxiv.org/abs/2002.05202",
+   "chapters": [
+    "C"
+   ],
+   "why": "Four pages behind the gated feedforward layer."
+  },
+  {
+   "id": "vllm",
+   "kind": "paper",
+   "title": "Efficient Memory Management for Large Language Model Serving with PagedAttention",
+   "by": "Woosuk Kwon et al.",
+   "year": 2023,
+   "url": "https://arxiv.org/abs/2309.06180",
+   "chapters": [
+    "E"
+   ],
+   "why": "How servers pack many answers of unknown length into one GPU."
+  },
+  {
+   "id": "eval-approaches",
+   "kind": "article",
+   "title": "Understanding the 4 Main Approaches to LLM Evaluation (From Scratch)",
+   "by": "Sebastian Raschka",
+   "year": 2025,
+   "url": "https://magazine.sebastianraschka.com/p/llm-evaluation-4-approaches",
+   "chapters": [
+    "3",
+    "F"
+   ],
+   "why": "Multiple choice, verifiers, leaderboards and judges, side by side."
+  },
+  {
+   "id": "math",
+   "kind": "paper",
+   "title": "Measuring Mathematical Problem Solving With the MATH Dataset",
+   "by": "Dan Hendrycks et al.",
+   "year": 2021,
+   "url": "https://arxiv.org/abs/2103.03874",
+   "chapters": [
+    "3"
+   ],
+   "why": "Where the problems and their five levels come from."
+  },
+  {
+   "id": "verify-steps",
+   "kind": "paper",
+   "title": "Let's Verify Step by Step",
+   "by": "Hunter Lightman et al.",
+   "year": 2023,
+   "url": "https://arxiv.org/abs/2305.20050",
+   "chapters": [
+    "3"
+   ],
+   "why": "Source of the MATH-500 split, and a case for checking steps instead of results."
+  },
+  {
+   "id": "beyond-accuracy",
+   "kind": "paper",
+   "title": "Evaluating Mathematical Reasoning Beyond Accuracy",
+   "by": "Shijie Xia et al.",
+   "year": 2024,
+   "url": "https://arxiv.org/abs/2404.05692",
+   "chapters": [
+    "3"
+   ],
+   "why": "Grades the steps too, which our verifier cannot do."
+  },
+  {
+   "id": "xverify",
+   "kind": "paper",
+   "title": "xVerify: Efficient Answer Verifier for Reasoning Model Evaluations",
+   "by": "Ding Chen et al.",
+   "year": 2025,
+   "url": "https://arxiv.org/abs/2504.10481",
+   "chapters": [
+    "3"
+   ],
+   "why": "A small model as the verifier, for answers that rules cannot compare."
+  },
+  {
+   "id": "sympy",
+   "kind": "docs",
+   "title": "SymPy introductory tutorial",
+   "by": "SymPy team",
+   "year": null,
+   "url": "https://docs.sympy.org/latest/tutorials/intro-tutorial/index.html",
+   "chapters": [
+    "3"
+   ],
+   "why": "The library that decides whether two expressions are equal."
+  },
+  {
+   "id": "mmlu",
+   "kind": "paper",
+   "title": "Measuring Massive Multitask Language Understanding",
+   "by": "Dan Hendrycks et al.",
+   "year": 2020,
+   "url": "https://arxiv.org/abs/2009.03300",
+   "chapters": [
+    "F"
+   ],
+   "why": "The multiple-choice benchmark of appendix F."
+  },
+  {
+   "id": "arena",
+   "kind": "paper",
+   "title": "Chatbot Arena: An Open Platform for Evaluating LLMs by Human Preference",
+   "by": "Wei-Lin Chiang et al.",
+   "year": 2024,
+   "url": "https://arxiv.org/abs/2403.04132",
+   "chapters": [
+    "F"
+   ],
+   "why": "How votes of visitors become a ranking."
+  },
+  {
+   "id": "leaderboard-illusion",
+   "kind": "paper",
+   "title": "The Leaderboard Illusion",
+   "by": "Shivalika Singh et al.",
+   "year": 2025,
+   "url": "https://arxiv.org/abs/2504.20879",
+   "chapters": [
+    "F"
+   ],
+   "why": "What can go wrong with such rankings."
+  },
+  {
+   "id": "judge-survey",
+   "kind": "paper",
+   "title": "A Survey on LLM-as-a-Judge",
+   "by": "Jiawei Gu et al.",
+   "year": 2024,
+   "url": "https://arxiv.org/abs/2411.15594",
+   "chapters": [
+    "F"
+   ],
+   "why": "Known biases of models that grade other models."
+  },
+  {
+   "id": "bradley-terry",
+   "kind": "paper",
+   "title": "MM algorithms for generalized Bradley-Terry models",
+   "by": "David R. Hunter",
+   "year": 2004,
+   "url": "https://doi.org/10.1214/aos/1079120141",
+   "chapters": [
+    "F"
+   ],
+   "why": "The method behind our ratings that ignore the order of votes."
+  },
+  {
+   "id": "wilson",
+   "kind": "paper",
+   "title": "Probable Inference, the Law of Succession, and Statistical Inference",
+   "by": "Edwin B. Wilson",
+   "year": 1927,
+   "url": "https://doi.org/10.1080/01621459.1927.10502953",
+   "chapters": [
+    "3"
+   ],
+   "why": "The interval we print next to every accuracy."
+  },
+  {
+   "id": "mcnemar",
+   "kind": "paper",
+   "title": "Note on the Sampling Error of the Difference Between Correlated Proportions or Percentages",
+   "by": "Quinn McNemar",
+   "year": 1947,
+   "url": "https://doi.org/10.1007/bf02295996",
+   "chapters": [
+    "3"
+   ],
+   "why": "The test for two methods on the same problems."
+  },
+  {
+   "id": "cot",
+   "kind": "paper",
+   "title": "Chain-of-Thought Prompting Elicits Reasoning in Large Language Models",
+   "by": "Jason Wei et al.",
+   "year": 2022,
+   "url": "https://arxiv.org/abs/2201.11903",
+   "chapters": [
+    "4"
+   ],
+   "why": "Worked examples in the prompt make large models write steps."
+  },
+  {
+   "id": "zero-shot-cot",
+   "kind": "paper",
+   "title": "Large Language Models are Zero-Shot Reasoners",
+   "by": "Takeshi Kojima et al.",
+   "year": 2022,
+   "url": "https://arxiv.org/abs/2205.11916",
+   "chapters": [
+    "4"
+   ],
+   "why": "One added sentence is enough, without examples."
+  },
+  {
+   "id": "nucleus",
+   "kind": "paper",
+   "title": "The Curious Case of Neural Text Degeneration",
+   "by": "Ari Holtzman et al.",
+   "year": 2019,
+   "url": "https://arxiv.org/abs/1904.09751",
+   "chapters": [
+    "4"
+   ],
+   "why": "Introduced top-p sampling, and shows why the most likely text is dull."
+  },
+  {
+   "id": "self-consistency",
+   "kind": "paper",
+   "title": "Self-Consistency Improves Chain of Thought Reasoning in Language Models",
+   "by": "Xuezhi Wang et al.",
+   "year": 2022,
+   "url": "https://arxiv.org/abs/2203.11171",
+   "chapters": [
+    "4"
+   ],
+   "why": "Sample several solutions and let the answers vote."
+  },
+  {
+   "id": "inference-scaling",
+   "kind": "article",
+   "title": "The State of LLM Reasoning Model Inference",
+   "by": "Sebastian Raschka",
+   "year": 2025,
+   "url": "https://magazine.sebastianraschka.com/p/state-of-llm-reasoning-and-inference-scaling",
+   "chapters": [
+    "4",
+    "5"
+   ],
+   "why": "A tour of inference-time methods beyond the book."
+  },
+  {
+   "id": "self-refine",
+   "kind": "paper",
+   "title": "Self-Refine: Iterative Refinement with Self-Feedback",
+   "by": "Aman Madaan et al.",
+   "year": 2023,
+   "url": "https://arxiv.org/abs/2303.17651",
+   "chapters": [
+    "5"
+   ],
+   "why": "The loop of draft, feedback and revision."
+  },
+  {
+   "id": "scaling-limits",
+   "kind": "paper",
+   "title": "Rethinking Inference-Time Scaling: Efficiency Limits and Linguistic Signals",
+   "by": "Junlin Wang et al.",
+   "year": 2025,
+   "url": "https://arxiv.org/abs/2504.14047",
+   "chapters": [
+    "4",
+    "5"
+   ],
+   "why": "Compares voting and best-of-N without a verifier. The book cites it under its first title, \"Think Deep, Think Fast\"."
+  },
+  {
+   "id": "deepseekmath-v2",
+   "kind": "paper",
+   "title": "DeepSeekMath-V2: Towards Self-Verifiable Mathematical Reasoning",
+   "by": "Zhihong Shao et al.",
+   "year": 2025,
+   "url": "https://arxiv.org/abs/2511.22570",
+   "chapters": [
+    "5"
+   ],
+   "why": "What refinement can reach when the model is trained to check itself."
+  },
+  {
+   "id": "likelihood",
+   "kind": "article",
+   "title": "What is the difference between likelihood and probability?",
+   "by": "Sebastian Raschka",
+   "year": null,
+   "url": "https://sebastianraschka.com/faq/docs/probability-vs-likelihood.html",
+   "chapters": [
+    "5"
+   ],
+   "why": "Two words that chapter 5 needs you to keep apart."
+  },
+  {
+   "id": "calibration",
+   "kind": "paper",
+   "title": "On Calibration of Modern Neural Networks",
+   "by": "Chuan Guo et al.",
+   "year": 2017,
+   "url": "https://arxiv.org/abs/1706.04599",
+   "chapters": [
+    "5"
+   ],
+   "why": "Why a confident network is not automatically a right one."
+  },
+  {
+   "id": "instructgpt",
+   "kind": "paper",
+   "title": "Training language models to follow instructions with human feedback",
+   "by": "Long Ouyang et al.",
+   "year": 2022,
+   "url": "https://arxiv.org/abs/2203.02155",
+   "chapters": [
+    "6"
+   ],
+   "why": "The RLHF pipeline that verifiable rewards simplify."
+  },
+  {
+   "id": "deepseekmath",
+   "kind": "paper",
+   "title": "DeepSeekMath: Pushing the Limits of Mathematical Reasoning in Open Language Models",
+   "by": "Zhihong Shao et al.",
+   "year": 2024,
+   "url": "https://arxiv.org/abs/2402.03300",
+   "chapters": [
+    "6",
+    "7"
+   ],
+   "why": "Introduced GRPO."
+  },
+  {
+   "id": "rl-state",
+   "kind": "article",
+   "title": "The State of Reinforcement Learning for LLM Reasoning",
+   "by": "Sebastian Raschka",
+   "year": 2025,
+   "url": "https://magazine.sebastianraschka.com/p/the-state-of-llm-reasoning-model-training",
+   "chapters": [
+    "6",
+    "7"
+   ],
+   "why": "From PPO to GRPO, with the equations next to each other."
+  },
+  {
+   "id": "ppo",
+   "kind": "paper",
+   "title": "Proximal Policy Optimization Algorithms",
+   "by": "John Schulman et al.",
+   "year": 2017,
+   "url": "https://arxiv.org/abs/1707.06347",
+   "chapters": [
+    "7"
+   ],
+   "why": "Where the clipped ratio comes from."
+  },
+  {
+   "id": "dapo",
+   "kind": "paper",
+   "title": "DAPO: An Open-Source LLM Reinforcement Learning System at Scale",
+   "by": "Qiying Yu et al.",
+   "year": 2025,
+   "url": "https://arxiv.org/abs/2503.14476",
+   "chapters": [
+    "7"
+   ],
+   "why": "Drops the KL term and skips groups without a signal, among other changes."
+  },
+  {
+   "id": "dr-grpo",
+   "kind": "paper",
+   "title": "Understanding R1-Zero-Like Training: A Critical Perspective",
+   "by": "Zichen Liu et al.",
+   "year": 2025,
+   "url": "https://arxiv.org/abs/2503.20783",
+   "chapters": [
+    "7"
+   ],
+   "why": "Finds that normalizing per answer favors long wrong answers."
+  },
+  {
+   "id": "gspo",
+   "kind": "paper",
+   "title": "Group Sequence Policy Optimization",
+   "by": "Chujie Zheng et al.",
+   "year": 2025,
+   "url": "https://arxiv.org/abs/2507.18071",
+   "chapters": [
+    "7"
+   ],
+   "why": "Policy ratios for whole answers, like in the book."
+  },
+  {
+   "id": "gdpo",
+   "kind": "paper",
+   "title": "GDPO: Group reward-Decoupled Normalization Policy Optimization for Multi-reward RL Optimization",
+   "by": "Shih-Yang Liu et al.",
+   "year": 2026,
+   "url": "https://arxiv.org/abs/2601.05242",
+   "chapters": [
+    "7"
+   ],
+   "why": "What happens when several rewards are added before they are normalized."
+  },
+  {
+   "id": "minimax-m1",
+   "kind": "paper",
+   "title": "MiniMax-M1: Scaling Test-Time Compute Efficiently with Lightning Attention",
+   "by": "MiniMax",
+   "year": 2025,
+   "url": "https://arxiv.org/abs/2506.13585",
+   "chapters": [
+    "7"
+   ],
+   "why": "Introduces another way of clipping."
+  },
+  {
+   "id": "deepseek-v32",
+   "kind": "paper",
+   "title": "DeepSeek-V3.2: Pushing the Frontier of Open Large Language Models",
+   "by": "DeepSeek-AI",
+   "year": 2025,
+   "url": "https://arxiv.org/abs/2512.02556",
+   "chapters": [
+    "7"
+   ],
+   "why": "GRPO changes used at scale."
+  },
+  {
+   "id": "grpo-tricks",
+   "kind": "article",
+   "title": "GRPO++: Tricks for Making RL Actually Work",
+   "by": "Cameron R. Wolfe",
+   "year": 2026,
+   "url": "https://cameronrwolfe.substack.com/p/grpo-tricks",
+   "chapters": [
+    "7"
+   ],
+   "why": "A long, careful comparison of GRPO variants."
+  },
+  {
+   "id": "off-policy",
+   "kind": "article",
+   "title": "Your Efficient RL Framework Secretly Brings You Off-Policy RL Training",
+   "by": "Feng Yao et al.",
+   "year": 2025,
+   "url": "https://fengyao.notion.site/off-policy-rl",
+   "chapters": [
+    "7"
+   ],
+   "why": "Sampling and training with slightly different numbers is enough to derail a run."
+  },
+  {
+   "id": "distillation",
+   "kind": "paper",
+   "title": "Distilling the Knowledge in a Neural Network",
+   "by": "Geoffrey Hinton et al.",
+   "year": 2015,
+   "url": "https://arxiv.org/abs/1503.02531",
+   "chapters": [
+    "8"
+   ],
+   "why": "The classic form, where the student sees the teacher's probabilities."
+  },
+  {
+   "id": "minillm",
+   "kind": "paper",
+   "title": "MiniLLM: On-Policy Distillation of Large Language Models",
+   "by": "Yuxian Gu et al.",
+   "year": 2023,
+   "url": "https://arxiv.org/abs/2306.08543",
+   "chapters": [
+    "8"
+   ],
+   "why": "Soft distillation for language models."
+  },
+  {
+   "id": "s1",
+   "kind": "paper",
+   "title": "s1: Simple test-time scaling",
+   "by": "Niklas Muennighoff et al.",
+   "year": 2025,
+   "url": "https://arxiv.org/abs/2501.19393",
+   "chapters": [
+    "4",
+    "8"
+   ],
+   "why": "A thousand carefully chosen examples, and a simple way to make a model think longer or shorter."
+  },
+  {
+   "id": "limo",
+   "kind": "paper",
+   "title": "LIMO: Less is More for Reasoning",
+   "by": "Yixin Ye et al.",
+   "year": 2025,
+   "url": "https://arxiv.org/abs/2502.03387",
+   "chapters": [
+    "8"
+   ],
+   "why": "Argues that a small set of very good examples can be enough."
+  },
+  {
+   "id": "on-policy-kd",
+   "kind": "paper",
+   "title": "On-Policy Distillation of Language Models: Learning from Self-Generated Mistakes",
+   "by": "Rishabh Agarwal et al.",
+   "year": 2023,
+   "url": "https://arxiv.org/abs/2306.13649",
+   "chapters": [
+    "8"
+   ],
+   "why": "The student writes and the teacher corrects."
+  },
+  {
+   "id": "sequence-kd",
+   "kind": "paper",
+   "title": "Sequence-Level Knowledge Distillation",
+   "by": "Yoon Kim and Alexander M. Rush",
+   "year": 2016,
+   "url": "https://arxiv.org/abs/1606.07947",
+   "chapters": [
+    "8"
+   ],
+   "why": "Learning from the finished text of the teacher, long before reasoning models."
+  },
+  {
+   "id": "on-policy-blog",
+   "kind": "article",
+   "title": "On-Policy Distillation",
+   "by": "Thinking Machines Lab",
+   "year": 2025,
+   "url": "https://thinkingmachines.ai/blog/on-policy-distillation/",
+   "chapters": [
+    "8"
+   ],
+   "why": "A middle way between chapters 6 and 8, with measurements."
+  },
+  {
+   "id": "logit-lens",
+   "kind": "article",
+   "title": "interpreting GPT: the logit lens",
+   "by": "nostalgebraist",
+   "year": 2020,
+   "url": "https://www.lesswrong.com/posts/AcKRB8wDpdaN6v6ru/interpreting-gpt-the-logit-lens",
+   "chapters": [
+    "C"
+   ],
+   "why": "Looks at what a model would say after every block."
+  },
+  {
+   "id": "architectures",
+   "kind": "article",
+   "title": "The Big LLM Architecture Comparison",
+   "by": "Sebastian Raschka",
+   "year": 2025,
+   "url": "https://magazine.sebastianraschka.com/p/the-big-llm-architecture-comparison",
+   "chapters": [
+    "C",
+    "D"
+   ],
+   "why": "How other model families differ from Qwen3."
+  },
+  {
+   "id": "self-attention",
+   "kind": "article",
+   "title": "Understanding and Coding Self-Attention, Multi-Head Attention, Causal-Attention, and Cross-Attention in LLMs",
+   "by": "Sebastian Raschka",
+   "year": 2024,
+   "url": "https://magazine.sebastianraschka.com/p/understanding-and-coding-self-attention",
+   "chapters": [
+    "C",
+    "E"
+   ],
+   "why": "Attention in small steps, with code. The last part is for paying readers."
+  },
+  {
+   "id": "safetensors",
+   "kind": "docs",
+   "title": "Safetensors",
+   "by": "Hugging Face",
+   "year": null,
+   "url": "https://huggingface.co/docs/safetensors/index",
+   "chapters": [
+    "D"
+   ],
+   "why": "The file format of the official weights."
+  },
+  {
+   "id": "scratch-loading",
+   "kind": "code",
+   "title": "Memory-efficient Model Weight Loading",
+   "by": "Sebastian Raschka",
+   "year": null,
+   "url": "https://github.com/rasbt/LLMs-from-scratch/tree/main/ch05/08_memory_efficient_weight_loading",
+   "chapters": [
+    "D"
+   ],
+   "why": "From the author's earlier book: loading a model without holding the weights twice."
+  },
+  {
+   "id": "scratch-qwen3",
+   "kind": "code",
+   "title": "Qwen3 From Scratch",
+   "by": "Sebastian Raschka",
+   "year": null,
+   "url": "https://github.com/rasbt/LLMs-from-scratch/tree/main/ch05/11_qwen3",
+   "chapters": [
+    "C",
+    "D"
+   ],
+   "why": "The author's notebooks with the same architecture in all sizes."
+  },
+  {
+   "id": "orca",
+   "kind": "paper",
+   "title": "Orca: A Distributed Serving System for Transformer-Based Generative Models",
+   "by": "Gyeong-In Yu et al.",
+   "year": 2022,
+   "url": "https://www.usenix.org/conference/osdi22/presentation/yu",
+   "chapters": [
+    "E"
+   ],
+   "why": "The paper that introduced batches with changing members."
+  },
+  {
+   "id": "continuous-batching",
+   "kind": "article",
+   "title": "Achieve 23x LLM Inference Throughput & Reduce p50 Latency",
+   "by": "Cade Daniel et al.",
+   "year": 2023,
+   "url": "https://www.anyscale.com/blog/continuous-batching-llm-inference",
+   "chapters": [
+    "E"
+   ],
+   "why": "A readable introduction to continuous batching, with measurements."
+  },
+  {
+   "id": "hf-cli",
+   "kind": "docs",
+   "title": "Command Line Interface (CLI)",
+   "by": "Hugging Face",
+   "year": null,
+   "url": "https://huggingface.co/docs/huggingface_hub/guides/cli",
+   "chapters": [
+    "D"
+   ],
+   "why": "How to download model files with one command."
+  },
+  {
+   "id": "chainlit",
+   "kind": "code",
+   "title": "Chainlit",
+   "by": "Chainlit",
+   "year": null,
+   "url": "https://github.com/Chainlit/chainlit",
+   "chapters": [
+    "G"
+   ],
+   "why": "The package that draws the chat window."
+  },
+  {
+   "id": "data-math500",
+   "kind": "data",
+   "title": "HuggingFaceH4/MATH-500",
+   "by": "Hugging Face H4",
+   "year": 2024,
+   "url": "https://huggingface.co/datasets/HuggingFaceH4/MATH-500",
+   "chapters": [
+    "3"
+   ],
+   "why": "The 500 test problems of all our experiments, chosen by the authors of “Let's Verify Step by Step”. The page names no license."
+  },
+  {
+   "id": "data-math-train",
+   "kind": "data",
+   "title": "rasbt/math_full_minus_math500",
+   "by": "Sebastian Raschka",
+   "year": 2025,
+   "url": "https://github.com/rasbt/math_full_minus_math500",
+   "chapters": [
+    "6"
+   ],
+   "why": "The 12,000 training problems: the MATH data without the 500 test problems. Apache-2.0."
+  },
+  {
+   "id": "data-math-distill",
+   "kind": "data",
+   "title": "rasbt/math_distill",
+   "by": "Sebastian Raschka",
+   "year": 2026,
+   "url": "https://huggingface.co/datasets/rasbt/math_distill",
+   "chapters": [
+    "8"
+   ],
+   "why": "The answers of DeepSeek-R1 and Qwen3 235B-A22B to the training problems and to MATH-500. Apache-2.0."
+  },
+  {
+   "id": "data-mmlu",
+   "kind": "data",
+   "title": "cais/mmlu",
+   "by": "Center for AI Safety",
+   "year": 2022,
+   "url": "https://huggingface.co/datasets/cais/mmlu",
+   "chapters": [
+    "F"
+   ],
+   "why": "The multiple-choice questions of appendix F, in 57 subjects. MIT."
+  },
+  {
+   "id": "weights-qwen3",
+   "kind": "data",
+   "title": "rasbt/qwen3-from-scratch",
+   "by": "Sebastian Raschka",
+   "year": 2025,
+   "url": "https://huggingface.co/rasbt/qwen3-from-scratch",
+   "chapters": [
+    "2"
+   ],
+   "why": "The weights of the base and the reasoning variant with their tokenizers, 1.5 GB each. Apache-2.0."
+  },
+  {
+   "id": "weights-grpo",
+   "kind": "data",
+   "title": "rasbt/qwen3-from-scratch-grpo-checkpoints",
+   "by": "Sebastian Raschka",
+   "year": 2026,
+   "url": "https://huggingface.co/rasbt/qwen3-from-scratch-grpo-checkpoints",
+   "chapters": [
+    "6",
+    "7"
+   ],
+   "why": "The models after GRPO, saved at many steps, 1.5 GB each. You can test them without any training. Apache-2.0."
+  },
+  {
+   "id": "weights-distill",
+   "kind": "data",
+   "title": "rasbt/qwen3-from-scratch-distill-checkpoints",
+   "by": "Sebastian Raschka",
+   "year": 2026,
+   "url": "https://huggingface.co/rasbt/qwen3-from-scratch-distill-checkpoints",
+   "chapters": [
+    "8"
+   ],
+   "why": "The students of both teachers after each epoch, 1.5 GB each. Apache-2.0."
+  },
+  {
+   "id": "testing-effect",
+   "kind": "paper",
+   "title": "Test-Enhanced Learning: Taking Memory Tests Improves Long-Term Retention",
+   "by": "Henry L. Roediger, Jeffrey D. Karpicke",
+   "year": 2006,
+   "url": "https://doi.org/10.1111/j.1467-9280.2006.01693.x",
+   "chapters": [
+    "study"
+   ],
+   "why": "Recalling beats rereading after a week, though not after five minutes."
+  },
+  {
+   "id": "spacing",
+   "kind": "paper",
+   "title": "Distributed Practice in Verbal Recall Tasks: A Review and Quantitative Synthesis",
+   "by": "Nicholas J. Cepeda et al.",
+   "year": 2006,
+   "url": "https://doi.org/10.1037/0033-2909.132.3.354",
+   "chapters": [
+    "study"
+   ],
+   "why": "The evidence for spreading practice over time."
+  },
+  {
+   "id": "spacing-ridgeline",
+   "kind": "paper",
+   "title": "Spacing Effects in Learning: A Temporal Ridgeline of Optimal Retention",
+   "by": "Nicholas J. Cepeda et al.",
+   "year": 2008,
+   "url": "https://doi.org/10.1111/j.1467-9280.2008.02209.x",
+   "chapters": [
+    "study"
+   ],
+   "why": "The best gap between sessions grows with the time you want to remember."
+  },
+  {
+   "id": "interleaving",
+   "kind": "paper",
+   "title": "The Shuffling of Mathematics Problems Improves Learning",
+   "by": "Doug Rohrer, Kelli Taylor",
+   "year": 2007,
+   "url": "https://doi.org/10.1007/s11251-007-9015-8",
+   "chapters": [
+    "study"
+   ],
+   "why": "Mixed practice feels harder and works better for choosing a method."
+  },
+  {
+   "id": "generation-effect",
+   "kind": "paper",
+   "title": "The Generation Effect: Delineation of a Phenomenon",
+   "by": "Norman J. Slamecka, Peter Graf",
+   "year": 1978,
+   "url": "https://doi.org/10.1037/0278-7393.4.6.592",
+   "chapters": [
+    "study"
+   ],
+   "why": "What you produce yourself, you remember better."
+  },
+  {
+   "id": "wrong-guesses",
+   "kind": "paper",
+   "title": "Unsuccessful Retrieval Attempts Enhance Subsequent Learning",
+   "by": "Nate Kornell et al.",
+   "year": 2009,
+   "url": "https://doi.org/10.1037/a0015729",
+   "chapters": [
+    "study"
+   ],
+   "why": "Why guessing first helps, even when the guess is wrong."
+  },
+  {
+   "id": "self-explanation",
+   "kind": "paper",
+   "title": "Eliciting Self-Explanations Improves Understanding",
+   "by": "Michelene T. H. Chi et al.",
+   "year": 1994,
+   "url": "https://doi.org/10.1207/s15516709cog1803_3",
+   "chapters": [
+    "study"
+   ],
+   "why": "Students who explained each line understood more."
+  },
+  {
+   "id": "techniques",
+   "kind": "paper",
+   "title": "Improving Students' Learning With Effective Learning Techniques",
+   "by": "John Dunlosky et al.",
+   "year": 2013,
+   "url": "https://doi.org/10.1177/1529100612453266",
+   "chapters": [
+    "study"
+   ],
+   "why": "A sober review of ten study techniques and their limits."
+  }
+ ]
+}

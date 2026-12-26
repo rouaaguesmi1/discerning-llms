@@ -1,0 +1,38 @@
+{
+ "about": "All evaluation runs in the order of the tables: the name of the run, its label, its group, and the published value it is compared with. A value from the source 'book' names its table or page. The source 'upstream' means the training logs in the author's repository. Values of the book were measured on 500 problems.",
+ "groups": {
+  "prompt": "The untrained base model, asked in different ways",
+  "sampling": "The untrained base model, answers drawn at random",
+  "trained": "Checkpoints that the author trained from the base model",
+  "reasoning": "The published reasoning variant",
+  "refinement": "Drafts of the base model after critique and revision",
+  "validation": "Choosing a temperature on validation problems"
+ },
+ "runs": [
+  {"name": "base-greedy", "label": "base model", "group": "prompt", "published": 0.152, "source": "book", "where": "table 4.1"},
+  {"name": "base-greedy-label", "label": "other label (“Problem:”)", "group": "prompt"},
+  {"name": "base-greedy-solve", "label": "other instruction (“Solve the problem”)", "group": "prompt"},
+  {"name": "base-greedy-problem", "label": "other prompt (exercise 3.4)", "group": "prompt", "published": 0.312, "source": "book", "where": "p. 320"},
+  {"name": "base-cot-greedy", "label": "asked for steps", "group": "prompt", "published": 0.406, "source": "book", "where": "table 4.1"},
+  {"name": "base-cot-literal-greedy", "label": "asked for steps, typed line breaks", "group": "prompt"},
+  {"name": "base-top-p", "label": "top-p sampling", "group": "sampling", "published": 0.178, "source": "book", "where": "table 4.1", "votes": {"3": 0.296, "5": 0.278, "10": 0.316}},
+  {"name": "base-top-p-older", "label": "top-p sampling, older rule", "group": "sampling", "published": 0.178, "source": "book", "where": "table 4.1", "votes": {"3": 0.296}},
+  {"name": "base-cot-top-p", "label": "asked for steps, top-p sampling", "group": "sampling", "published": 0.334, "source": "book", "where": "table 4.1", "votes": {"3": 0.422, "5": 0.480, "10": 0.520}},
+  {"name": "base-cot-top-p-older", "label": "asked for steps, top-p sampling, older rule", "group": "sampling", "published": 0.334, "source": "book", "where": "table 4.1", "votes": {"3": 0.422}},
+  {"name": "ckpt-grpo-ch6-50", "label": "50 steps of GRPO", "group": "trained", "published": 0.474, "source": "book", "where": "table 6.1"},
+  {"name": "ckpt-grpo-tracking-500", "label": "500 steps of GRPO", "group": "trained", "published": 0.330, "source": "upstream", "where": "log of section 7.3"},
+  {"name": "ckpt-grpo-clip-500", "label": "500 steps of GRPO with clipping", "group": "trained", "published": 0.416, "source": "upstream", "where": "log of section 7.4"},
+  {"name": "ckpt-distill-r1-3-n200", "label": "distilled from DeepSeek-R1, 3 epochs", "group": "trained", "published": 0.336, "source": "book", "where": "table 8.1"},
+  {"name": "ckpt-distill-qwen3-1-n200", "label": "distilled from Qwen3 235B, 1 epoch", "group": "trained", "published": 0.450, "source": "book", "where": "table 8.1"},
+  {"name": "reasoning-greedy", "label": "reasoning variant", "group": "reasoning", "published": 0.482, "source": "book", "where": "table 4.1; p. 91 prints 50.8%"},
+  {"name": "reasoning-long", "label": "reasoning variant, longer limit", "group": "reasoning"},
+  {"name": "refine-base", "label": "critique by the model itself", "group": "refinement", "rounds": {"1": 0.250, "2": 0.220}, "source": "book", "where": "table 5.1"},
+  {"name": "refine-base-misleading", "label": "always the same false critique", "group": "refinement"},
+  {"name": "refine-base-shuffled", "label": "critique of another problem", "group": "refinement"},
+  {"name": "refine-base-cot", "label": "asked for steps, then critique", "group": "refinement"},
+  {"name": "val-temperature-0.3", "label": "temperature 0.3", "group": "validation"},
+  {"name": "val-temperature-0.6", "label": "temperature 0.6", "group": "validation"},
+  {"name": "val-temperature-0.9", "label": "temperature 0.9", "group": "validation"},
+  {"name": "val-temperature-1.2", "label": "temperature 1.2", "group": "validation"}
+ ]
+}

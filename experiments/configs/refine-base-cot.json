@@ -1,0 +1,20 @@
+{
+  "name": "refine-base-cot",
+  "dataset": "math500",
+  "prompt": "math",
+  "suffix": "cot",
+  "model": {
+    "variant": "base"
+  },
+  "generation": {
+    "temperature": 0.7,
+    "top_p": 0.9
+  },
+  "refinement": {
+    "rounds": 1,
+    "score": "none",
+    "critic": "model",
+    "critique_tokens": 192
+  },
+  "notes": "Self-refinement on top of a chain-of-thought prompt. The book reports no improvement but no numbers (p. 176)."
+}

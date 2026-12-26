@@ -1,0 +1,14 @@
+{
+  "name": "ckpt-distill-qwen3-1",
+  "dataset": "math500",
+  "prompt": "math",
+  "suffix": "none",
+  "model": {
+    "variant": "reasoning",
+    "weights": "distill-qwen3-1"
+  },
+  "generation": {
+    "max_new_tokens": 4096
+  },
+  "notes": "R8.6: published student of Qwen3 235B-A22B after 1 epoch. Book: 45.0% (Table 8.1)."
+}

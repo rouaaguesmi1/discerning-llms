@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Discerning LLMs</title>
+<meta name="description" content="An interactive study companion to Build a Reasoning Model (From Scratch): one small language model, changed one step at a time, with every step measured.">
+<script>/* the chosen colors, before the first paint */try{const t=localStorage.getItem("discerning-llms:theme");if(t==="dark"||t==="light")document.documentElement.dataset.theme=t}catch{}</script>
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/tokens.css">
+<link rel="stylesheet" href="assets/site.css">
+<script defer src="data/labs.js"></script>
+<script defer src="data/kb.js"></script>
+<script defer src="assets/engine.js"></script>
+<script defer src="assets/ui.js"></script>
+<script defer src="assets/labs.js"></script>
+<script defer src="assets/hub.js"></script>
+</head>
+<body>
+<a class="skip" href="#start">Skip to the content</a>
+<div class="rail">
+<div class="top"><a class="brand" href="index.html"><svg width="26" height="20" viewBox="0 0 26 20" aria-hidden="true"><path d="M1 18.5h24M2 18v-6M7.5 18v-3.5M13 18v-6M18.5 18v-3.5M24 18v-6" class="none st-axis" stroke-width="2"/><path d="M8.5 1h9v5l-4.5 5l-4.5-5z" class="fi-acc"/></svg>Discerning LLMs</a></div>
+<nav class="scale" aria-label="Sections of this page"><ol>
+<li><a href="#start">Start</a></li><li><a href="#route">Route</a></li><li><a href="#pipeline">Pipeline</a></li><li><a href="#baseline">Baseline</a></li><li><a href="#inference">Inference</a></li><li><a href="#refinement">Refinement</a></li>
+<li><a href="#grpo">GRPO</a></li><li><a href="#distillation">Distillation</a></li><li><a href="#runs">Runs</a></li><li><a href="#quiz">Quiz</a></li><li><a href="#lookup">Look it up</a></li><li><a href="#sources">Sources</a></li>
+</ol><span class="pointer" aria-hidden="true"></span></nav>
+<div class="tools"><a class="other" href="book.html">Chapters</a><a class="other code" href="{{repository}}">Code</a><button type="button" class="icon-button" id="theme" aria-label="Change the colors"></button></div>
+</div>
+<div class="page">
+<main>
+
+<section id="start" class="hero">
+<h1>Understand what makes models reason.</h1>
+<p class="intro">A study companion to <a href="https://www.manning.com/books/build-a-reasoning-model-from-scratch"><cite>Build a Reasoning Model (From Scratch)</cite></a> by Sebastian Raschka. We take one small language model and change one thing at a time: the question, the sampling, the weights. After every change we ask the same thing: does it solve more problems, and what does that cost?</p>
+<div id="hero"></div>
+<dl class="legend-of-origins">
+<div><dt>Recorded run</dt><dd>Qwen3 0.6B answered on our laptop. Every answer was saved, and the settings are in the repository.</dd></div>
+<div><dt>Tiny model</dt><dd>A Qwen3 with 51,456 weights that adds small numbers. It shows how something works, not how well.</dd></div>
+<div><dt>Calculated here</dt><dd>Your browser does the arithmetic while you move a slider. Tests compare it with the Python code.</dd></div>
+<div><dt>Published by the author</dt><dd>Training logs and teacher answers that Sebastian Raschka put online. We analyzed them and did not repeat them.</dd></div>
+</dl>
+</section>
+
+<section id="route">
+<h2>Your route through the book</h2>
+<p class="intro">Read a chapter in the book first. Then read our summary, run the notebook, and answer the questions a day later. Chapters 1 to 4 are the base for everything else, and appendix C can wait until you want to see inside the model.</p>
+<p class="intro" id="progress" aria-live="polite"></p>
+<ol class="route">
+{{route}}
+</ol>
+</section>
+
+<section id="pipeline">
+<h2>The whole pipeline, stage by stage</h2>
+<p class="intro">Fifteen stages, and only three ways to change a result: ask differently, choose among more answers, or change the weights. The verifier stands in the middle, because all three need to know what a right answer is.</p>
+<div data-lab="pipeline"></div>
+</section>
+
+<section id="baseline">
+<h2>First, a number to beat</h2>
+<p class="intro">Without a baseline, every improvement is an impression. And without a grader you can trust, the baseline is one too.</p>
+<div id="guess"></div>
+<div data-lab="verifier"></div>
+<div data-lab="length-limits"></div>
+</section>
+
+<section id="inference">
+<h2>More thinking, same weights</h2>
+<p class="intro">A model solves more problems when it may write more, answer several times, or pick its best answer. No weight changes. The price comes with every single answer.</p>
+<div data-lab="kv-cache"></div>
+<div data-lab="next-token"></div>
+<div data-lab="best-of-n"></div>
+</section>
+
+<section id="refinement">
+<h2>Does checking its own work help?</h2>
+<p class="intro">A critique sounds like progress. Look at what a small model really writes about its own draft, and at how often a revision breaks something that was right.</p>
+<div data-lab="refinement"></div>
+</section>
+
+<section id="grpo">
+<h2>Learning from rewards</h2>
+<p class="intro">GRPO draws a group of answers, pays the right ones, and makes the paid ones more likely. That is the whole idea. The rest of chapters 6 and 7 is about keeping it from going wrong.</p>
+<div data-lab="grpo"></div>
+<div data-lab="toy-training"></div>
+<div data-lab="clipping"></div>
+<div data-lab="training-log"></div>
+</section>
+
+<section id="distillation">
+<h2>Learning from a teacher</h2>
+<p class="intro">A large model writes solutions, a filter throws some away, and a small model learns to copy the rest. What the filter throws away decides what the student can learn.</p>
+<div data-lab="distillation-flow"></div>
+</section>
+
+<section id="runs">
+<h2>Every run on one bench</h2>
+<p class="intro">All finished runs used the same test problems, the same grader and the same computer. The author’s trained checkpoints were tested here too. We did not train the 0.6B model ourselves, and the notebooks show how you can do it on a larger GPU.</p>
+<div data-lab="trade-off"></div>
+<div id="dashboard"></div>
+<div id="pairs"></div>
+<noscript>{{results}}</noscript>
+</section>
+
+<section id="quiz">
+<h2>Remember it</h2>
+<p class="intro">{{cards}} questions: say it in your own words, calculate it, find the mistake, predict what happens. Reading a page twice feels like learning. Answering a question without looking is learning.</p>
+<div id="cards"></div>
+</section>
+
+<section id="lookup">
+<h2>Look it up</h2>
+<p class="intro">{{concepts}} terms with a short meaning, an explanation, a common mistake and the place in the book. Ask in your own words. The search forgives typing mistakes and shows why it found something.</p>
+<div id="finder"></div>
+</section>
+
+<section id="sources">
+<h2>Go to the sources</h2>
+<p class="intro">Videos, articles, code and papers that belong to the chapters. We opened every link and checked that it leads where it says.</p>
+{{sources}}
+</section>
+
+</main>
+<footer>
+<p>This is an independent study project. It is not the book, and it does not replace it: the chapters here are our own short summaries, with our own figures and examples. The book is by Sebastian Raschka and published by Manning.</p>
+<p>Everything is in the <a href="{{repository}}">repository</a>: the code, the notebooks, the recorded runs, and a list of what we could <a href="{{repository}}/blob/main/docs/LIMITATIONS.md">not show or not repeat</a>. Adapted parts are named in <a href="{{repository}}/blob/main/NOTICE.md">NOTICE.md</a>.</p>
+</footer>
+</div>
+</body>
+</html>

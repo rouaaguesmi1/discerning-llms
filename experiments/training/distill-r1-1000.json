@@ -1,0 +1,31 @@
+{
+  "name": "distill-r1-1000",
+  "model": {
+    "variant": "reasoning",
+    "weights": "weights-base",
+    "device": "auto",
+    "dtype": "bfloat16",
+    "compile": false
+  },
+  "teacher": "teacher-r1-train",
+  "prompt": "math",
+  "think_tags": true,
+  "max_tokens": 2048,
+  "need_box": false,
+  "need_correct": false,
+  "drop_duplicates": false,
+  "exclude_validation": true,
+  "limit": 1000,
+  "epochs": 3,
+  "batch_size": 1,
+  "micro_batch": 1,
+  "learning_rate": 1e-05,
+  "max_grad_norm": 1.0,
+  "seed": 42,
+  "validation_size": 25,
+  "eval_every": 100,
+  "eval_problems": 0,
+  "eval_max_new_tokens": 2048,
+  "checkpoint_every": 1000,
+  "notes": "Ours: 1,000 examples, for a study of the data size."
+}

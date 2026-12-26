@@ -1,0 +1,17 @@
+{
+  "name": "val-temperature-0.9",
+  "dataset": "validation",
+  "limit": 100,
+  "prompt": "math",
+  "suffix": "cot",
+  "model": {
+    "variant": "base"
+  },
+  "generation": {
+    "num_samples": 3,
+    "temperature": 0.9,
+    "top_p": 0.9,
+    "max_new_tokens": 1024
+  },
+  "notes": "X4.3: how temperature changes variety and accuracy. Validation problems, everything else fixed. At most 1,024 tokens per answer instead of the book's 2,048, because long answers do not fit side by side into 4 GB."
+}

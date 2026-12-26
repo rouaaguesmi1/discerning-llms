@@ -1,0 +1,73 @@
+{
+ "name": "missing-boxes",
+ "kind": "comparison",
+ "question": "What happens to answers that forget the box?",
+ "runs": {
+  "base-greedy": "46f5d8225d43",
+  "base-cot-greedy": "5b0f5078ab21",
+  "reasoning-greedy": "4af6e5316f1d",
+  "ckpt-grpo-ch6-50": "8dc4e61e2213"
+ },
+ "finished": "2026-12-25T21:18:19Z",
+ "environment": {
+  "python": "3.12.1",
+  "system": "Windows 11",
+  "packages": {
+   "torch": "2.10.0+cu126",
+   "tokenizers": "0.23.3",
+   "sympy": "1.14.0",
+   "numpy": "2.0.2"
+  },
+  "hardware": {
+   "device": "cuda",
+   "name": "NVIDIA GeForce RTX 3050 Ti Laptop GPU",
+   "cuda": "12.6",
+   "memory_gb": 4.29
+  },
+  "code": "872791a3f87b+changes"
+ },
+ "results": {
+  "base-greedy": {
+   "answers": 500,
+   "without_box": 104,
+   "cut_off": 4,
+   "counted_right": 11,
+   "right_but_overlooked": 1,
+   "overlooked": [
+    "math500/90"
+   ]
+  },
+  "base-cot-greedy": {
+   "answers": 500,
+   "without_box": 111,
+   "cut_off": 55,
+   "counted_right": 23,
+   "right_but_overlooked": 5,
+   "overlooked": [
+    "math500/253",
+    "math500/269",
+    "math500/28",
+    "math500/325",
+    "math500/472"
+   ]
+  },
+  "reasoning-greedy": {
+   "answers": 500,
+   "without_box": 191,
+   "cut_off": 191,
+   "counted_right": 8,
+   "right_but_overlooked": 0,
+   "overlooked": []
+  },
+  "ckpt-grpo-ch6-50": {
+   "answers": 500,
+   "without_box": 36,
+   "cut_off": 33,
+   "counted_right": 1,
+   "right_but_overlooked": 1,
+   "overlooked": [
+    "math500/4"
+   ]
+  }
+ }
+}

@@ -1,0 +1,114 @@
+{
+ "name": "pairs",
+ "kind": "comparison",
+ "question": "Which of two methods solves more of the same problems?",
+ "runs": {
+  "base-greedy": "46f5d8225d43",
+  "base-cot-greedy": "5b0f5078ab21",
+  "base-greedy-problem": "98d982640bc9",
+  "base-greedy-label": "56c9b88da182",
+  "base-greedy-solve": "d82c98c2b09f",
+  "ckpt-grpo-ch6-50": "8dc4e61e2213",
+  "reasoning-greedy": "4af6e5316f1d"
+ },
+ "finished": "2026-12-25T21:18:19Z",
+ "environment": {
+  "python": "3.12.1",
+  "system": "Windows 11",
+  "packages": {
+   "torch": "2.10.0+cu126",
+   "tokenizers": "0.23.3",
+   "sympy": "1.14.0",
+   "numpy": "2.0.2"
+  },
+  "hardware": {
+   "device": "cuda",
+   "name": "NVIDIA GeForce RTX 3050 Ti Laptop GPU",
+   "cuda": "12.6",
+   "memory_gb": 4.29
+  },
+  "code": "872791a3f87b+changes"
+ },
+ "pairs": [
+  {
+   "first": "base-greedy",
+   "second": "base-cot-greedy",
+   "problems": 500,
+   "both": 51,
+   "only_first": 26,
+   "only_second": 150,
+   "difference": 0.248,
+   "p_value": 2.162406656117245e-22
+  },
+  {
+   "first": "base-greedy",
+   "second": "base-greedy-problem",
+   "problems": 500,
+   "both": 49,
+   "only_first": 28,
+   "only_second": 95,
+   "difference": 0.134,
+   "p_value": 1.0165802779652929e-09
+  },
+  {
+   "first": "base-greedy",
+   "second": "base-greedy-label",
+   "problems": 500,
+   "both": 54,
+   "only_first": 23,
+   "only_second": 28,
+   "difference": 0.01,
+   "p_value": 0.5758493477318467
+  },
+  {
+   "first": "base-greedy",
+   "second": "base-greedy-solve",
+   "problems": 500,
+   "both": 47,
+   "only_first": 30,
+   "only_second": 43,
+   "difference": 0.026,
+   "p_value": 0.15971168311801956
+  },
+  {
+   "first": "base-greedy-label",
+   "second": "base-greedy-problem",
+   "problems": 500,
+   "both": 51,
+   "only_first": 31,
+   "only_second": 93,
+   "difference": 0.124,
+   "p_value": 2.2005721799037128e-08
+  },
+  {
+   "first": "base-greedy-solve",
+   "second": "base-greedy-problem",
+   "problems": 500,
+   "both": 64,
+   "only_first": 26,
+   "only_second": 80,
+   "difference": 0.108,
+   "p_value": 1.4269643738923106e-07
+  },
+  {
+   "first": "base-cot-greedy",
+   "second": "ckpt-grpo-ch6-50",
+   "problems": 500,
+   "both": 163,
+   "only_first": 38,
+   "only_second": 64,
+   "difference": 0.052,
+   "p_value": 0.0129204519111262
+  },
+  {
+   "first": "base-cot-greedy",
+   "second": "reasoning-greedy",
+   "problems": 500,
+   "both": 161,
+   "only_first": 40,
+   "only_second": 103,
+   "difference": 0.126,
+   "p_value": 1.373306355227154e-07
+  }
+ ]
+}

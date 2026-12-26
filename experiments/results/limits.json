@@ -1,0 +1,233 @@
+{
+ "name": "limits",
+ "kind": "comparison",
+ "question": "What would the same answers have scored with a shorter length limit?",
+ "runs": {
+  "base-greedy": "46f5d8225d43",
+  "base-cot-greedy": "5b0f5078ab21",
+  "reasoning-greedy": "4af6e5316f1d",
+  "reasoning-long": "1c8b60e6c3c6",
+  "ckpt-grpo-ch6-50": "8dc4e61e2213"
+ },
+ "finished": "2026-12-25T23:04:44Z",
+ "environment": {
+  "python": "3.12.1",
+  "system": "Windows 11",
+  "packages": {
+   "torch": "2.10.0+cu126",
+   "tokenizers": "0.23.3",
+   "sympy": "1.14.0",
+   "numpy": "2.0.2"
+  },
+  "hardware": {
+   "device": "cuda",
+   "name": "NVIDIA GeForce RTX 3050 Ti Laptop GPU",
+   "cuda": "12.6",
+   "memory_gb": 4.29
+  },
+  "code": "872791a3f87b+changes"
+ },
+ "results": {
+  "base-greedy": {
+   "problems": 500,
+   "tokens": {
+    "total": 45184,
+    "mean": 90.368,
+    "median": 6.5,
+    "longest": 2048
+   },
+   "limits": [
+    64,
+    128,
+    256,
+    512,
+    768,
+    1024,
+    1536,
+    2048
+   ],
+   "accuracy": [
+    0.104,
+    0.106,
+    0.118,
+    0.144,
+    0.15,
+    0.152,
+    0.152,
+    0.154
+   ],
+   "finished": [
+    0.868,
+    0.872,
+    0.892,
+    0.946,
+    0.97,
+    0.98,
+    0.986,
+    0.992
+   ]
+  },
+  "base-cot-greedy": {
+   "problems": 500,
+   "tokens": {
+    "total": 343314,
+    "mean": 686.628,
+    "median": 467.5,
+    "longest": 2048
+   },
+   "limits": [
+    64,
+    128,
+    256,
+    512,
+    768,
+    1024,
+    1536,
+    2048
+   ],
+   "accuracy": [
+    0.034,
+    0.042,
+    0.142,
+    0.334,
+    0.378,
+    0.384,
+    0.398,
+    0.402
+   ],
+   "finished": [
+    0.0,
+    0.004,
+    0.156,
+    0.542,
+    0.742,
+    0.816,
+    0.876,
+    0.89
+   ]
+  },
+  "reasoning-greedy": {
+   "problems": 500,
+   "tokens": {
+    "total": 673133,
+    "mean": 1346.266,
+    "median": 1405.5,
+    "longest": 2048
+   },
+   "limits": [
+    64,
+    128,
+    256,
+    512,
+    768,
+    1024,
+    1536,
+    2048
+   ],
+   "accuracy": [
+    0.028,
+    0.018,
+    0.068,
+    0.21,
+    0.326,
+    0.394,
+    0.496,
+    0.528
+   ],
+   "finished": [
+    0.0,
+    0.0,
+    0.0,
+    0.158,
+    0.306,
+    0.412,
+    0.53,
+    0.6
+   ]
+  },
+  "reasoning-long": {
+   "problems": 200,
+   "tokens": {
+    "total": 435577,
+    "mean": 2177.885,
+    "median": 1480.0,
+    "longest": 4096
+   },
+   "limits": [
+    64,
+    128,
+    256,
+    512,
+    768,
+    1024,
+    1536,
+    2048,
+    3072,
+    4096
+   ],
+   "accuracy": [
+    0.015,
+    0.02,
+    0.075,
+    0.15,
+    0.305,
+    0.37,
+    0.45,
+    0.45,
+    0.5,
+    0.535
+   ],
+   "finished": [
+    0.0,
+    0.0,
+    0.0,
+    0.1,
+    0.305,
+    0.405,
+    0.505,
+    0.55,
+    0.615,
+    0.695
+   ]
+  },
+  "ckpt-grpo-ch6-50": {
+   "problems": 500,
+   "tokens": {
+    "total": 295577,
+    "mean": 591.154,
+    "median": 393.5,
+    "longest": 2048
+   },
+   "limits": [
+    64,
+    128,
+    256,
+    512,
+    768,
+    1024,
+    1536,
+    2048
+   ],
+   "accuracy": [
+    0.038,
+    0.054,
+    0.218,
+    0.384,
+    0.432,
+    0.448,
+    0.454,
+    0.454
+   ],
+   "finished": [
+    0.006,
+    0.024,
+    0.232,
+    0.606,
+    0.784,
+    0.86,
+    0.916,
+    0.93
+   ]
+  }
+ }
+}

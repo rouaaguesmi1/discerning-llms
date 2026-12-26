@@ -1,0 +1,14 @@
+{
+  "name": "ckpt-distill-r1-3",
+  "dataset": "math500",
+  "prompt": "math",
+  "suffix": "none",
+  "model": {
+    "variant": "reasoning",
+    "weights": "distill-r1-3"
+  },
+  "generation": {
+    "max_new_tokens": 4096
+  },
+  "notes": "R8.5: published student of DeepSeek-R1 after 3 epochs. Book: 33.6% (Table 8.1)."
+}

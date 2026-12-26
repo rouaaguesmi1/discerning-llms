@@ -1,0 +1,16 @@
+{
+  "name": "base-cot-top-p-older",
+  "dataset": "math500",
+  "prompt": "math",
+  "suffix": "cot",
+  "model": {
+    "variant": "base"
+  },
+  "generation": {
+    "num_samples": 3,
+    "top_p_rule": "older",
+    "temperature": 0.9,
+    "top_p": 0.9
+  },
+  "notes": "X4.1: the same with the older top-p rule, three samples."
+}

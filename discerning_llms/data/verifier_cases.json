@@ -1,0 +1,956 @@
+[
+ {
+  "kind": "whole numbers",
+  "prediction": "42",
+  "reference": "42",
+  "equal": true,
+  "note": "",
+  "book": true,
+  "careful": true
+ },
+ {
+  "kind": "whole numbers",
+  "prediction": "42",
+  "reference": "24",
+  "equal": false,
+  "note": "",
+  "book": false,
+  "careful": false
+ },
+ {
+  "kind": "whole numbers",
+  "prediction": "042",
+  "reference": "42",
+  "equal": true,
+  "note": "a leading zero",
+  "book": false,
+  "careful": true
+ },
+ {
+  "kind": "whole numbers",
+  "prediction": "$42$",
+  "reference": "42",
+  "equal": true,
+  "note": "math delimiters",
+  "book": true,
+  "careful": true
+ },
+ {
+  "kind": "whole numbers",
+  "prediction": "42.",
+  "reference": "42",
+  "equal": true,
+  "note": "a final period",
+  "book": true,
+  "careful": true
+ },
+ {
+  "kind": "whole numbers",
+  "prediction": "-7",
+  "reference": "7",
+  "equal": false,
+  "note": "the sign matters",
+  "book": false,
+  "careful": false
+ },
+ {
+  "kind": "whole numbers",
+  "prediction": "−7",
+  "reference": "-7",
+  "equal": true,
+  "note": "Unicode minus sign",
+  "book": false,
+  "careful": true
+ },
+ {
+  "kind": "whole numbers",
+  "prediction": "+7",
+  "reference": "7",
+  "equal": true,
+  "note": "",
+  "book": true,
+  "careful": true
+ },
+ {
+  "kind": "thousands",
+  "prediction": "1,234",
+  "reference": "1234",
+  "equal": true,
+  "note": "",
+  "book": true,
+  "careful": true
+ },
+ {
+  "kind": "thousands",
+  "prediction": "10,\\!080",
+  "reference": "10080",
+  "equal": true,
+  "note": "how the MATH dataset prints it",
+  "book": true,
+  "careful": true
+ },
+ {
+  "kind": "thousands",
+  "prediction": "1,23",
+  "reference": "123",
+  "equal": false,
+  "note": "not a valid separator, so two numbers",
+  "book": false,
+  "careful": false
+ },
+ {
+  "kind": "thousands",
+  "prediction": "1.234",
+  "reference": "1234",
+  "equal": false,
+  "note": "",
+  "book": false,
+  "careful": false
+ },
+ {
+  "kind": "thousands",
+  "prediction": "58,500",
+  "reference": "58,501",
+  "equal": false,
+  "note": "",
+  "book": false,
+  "careful": false
+ },
+ {
+  "kind": "fractions",
+  "prediction": "\\frac{14}{3}",
+  "reference": "14/3",
+  "equal": true,
+  "note": "",
+  "book": true,
+  "careful": true
+ },
+ {
+  "kind": "fractions",
+  "prediction": "\\dfrac{14}{3}",
+  "reference": "\\frac{14}{3}",
+  "equal": true,
+  "note": "",
+  "book": true,
+  "careful": true
+ },
+ {
+  "kind": "fractions",
+  "prediction": "\\frac{28}{6}",
+  "reference": "\\frac{14}{3}",
+  "equal": true,
+  "note": "not in lowest terms",
+  "book": true,
+  "careful": true
+ },
+ {
+  "kind": "fractions",
+  "prediction": "\\frac43",
+  "reference": "\\frac{4}{3}",
+  "equal": true,
+  "note": "no braces",
+  "book": false,
+  "careful": true
+ },
+ {
+  "kind": "fractions",
+  "prediction": "\\frac{3}{14}",
+  "reference": "\\frac{14}{3}",
+  "equal": false,
+  "note": "upside down",
+  "book": false,
+  "careful": false
+ },
+ {
+  "kind": "fractions",
+  "prediction": "-\\frac{1}{2}",
+  "reference": "\\frac{-1}{2}",
+  "equal": true,
+  "note": "",
+  "book": true,
+  "careful": true
+ },
+ {
+  "kind": "fractions",
+  "prediction": "1\\frac{4}{5}",
+  "reference": "\\frac{9}{5}",
+  "equal": true,
+  "note": "mixed number",
+  "book": false,
+  "careful": true
+ },
+ {
+  "kind": "fractions",
+  "prediction": "1\\frac{4}{5}",
+  "reference": "\\frac{4}{5}",
+  "equal": false,
+  "note": "mixed number read as a product",
+  "book": true,
+  "careful": false
+ },
+ {
+  "kind": "fractions",
+  "prediction": "3 1/2",
+  "reference": "3.5",
+  "equal": true,
+  "note": "mixed number in plain text",
+  "book": true,
+  "careful": true
+ },
+ {
+  "kind": "fractions",
+  "prediction": "\\frac{1}{0}",
+  "reference": "0",
+  "equal": false,
+  "note": "division by zero",
+  "book": false,
+  "careful": false
+ },
+ {
+  "kind": "decimals",
+  "prediction": "0.5",
+  "reference": "\\frac{1}{2}",
+  "equal": true,
+  "note": "",
+  "book": true,
+  "careful": true
+ },
+ {
+  "kind": "decimals",
+  "prediction": ".5",
+  "reference": "0.5",
+  "equal": true,
+  "note": "",
+  "book": true,
+  "careful": true
+ },
+ {
+  "kind": "decimals",
+  "prediction": "0.50",
+  "reference": "0.5",
+  "equal": true,
+  "note": "",
+  "book": true,
+  "careful": true
+ },
+ {
+  "kind": "decimals",
+  "prediction": "0.333",
+  "reference": "\\frac{1}{3}",
+  "equal": false,
+  "note": "rounded",
+  "book": false,
+  "careful": false
+ },
+ {
+  "kind": "decimals",
+  "prediction": "0.\\overline{3}",
+  "reference": "\\frac{1}{3}",
+  "equal": true,
+  "note": "repeating decimal",
+  "book": false,
+  "careful": true
+ },
+ {
+  "kind": "decimals",
+  "prediction": "3.14",
+  "reference": "\\pi",
+  "equal": false,
+  "note": "rounded",
+  "book": false,
+  "careful": false
+ },
+ {
+  "kind": "decimals",
+  "prediction": "0.1+0.2",
+  "reference": "0.3",
+  "equal": true,
+  "note": "needs exact decimals",
+  "book": false,
+  "careful": true
+ },
+ {
+  "kind": "scientific notation",
+  "prediction": "1e3",
+  "reference": "1000",
+  "equal": true,
+  "note": "",
+  "book": true,
+  "careful": true
+ },
+ {
+  "kind": "scientific notation",
+  "prediction": "6.72 \\times 10^{-5}",
+  "reference": ".0000672",
+  "equal": true,
+  "note": "",
+  "book": false,
+  "careful": true
+ },
+ {
+  "kind": "scientific notation",
+  "prediction": "6.72 \\times 10^{5}",
+  "reference": ".0000672",
+  "equal": false,
+  "note": "sign of the exponent",
+  "book": false,
+  "careful": false
+ },
+ {
+  "kind": "roots and constants",
+  "prediction": "\\sqrt{12}",
+  "reference": "2\\sqrt{3}",
+  "equal": true,
+  "note": "",
+  "book": true,
+  "careful": true
+ },
+ {
+  "kind": "roots and constants",
+  "prediction": "11\\sqrt2",
+  "reference": "11\\sqrt{2}",
+  "equal": true,
+  "note": "no braces",
+  "book": false,
+  "careful": true
+ },
+ {
+  "kind": "roots and constants",
+  "prediction": "\\frac{1}{\\sqrt{2}}",
+  "reference": "\\frac{\\sqrt{2}}{2}",
+  "equal": true,
+  "note": "",
+  "book": true,
+  "careful": true
+ },
+ {
+  "kind": "roots and constants",
+  "prediction": "\\sqrt{5}",
+  "reference": "\\sqrt{6}",
+  "equal": false,
+  "note": "",
+  "book": false,
+  "careful": false
+ },
+ {
+  "kind": "roots and constants",
+  "prediction": "\\sqrt[3]{8}",
+  "reference": "2",
+  "equal": true,
+  "note": "cube root",
+  "book": false,
+  "careful": true
+ },
+ {
+  "kind": "roots and constants",
+  "prediction": "2\\pi",
+  "reference": "\\pi \\cdot 2",
+  "equal": true,
+  "note": "",
+  "book": false,
+  "careful": true
+ },
+ {
+  "kind": "roots and constants",
+  "prediction": "2\\pi",
+  "reference": "6.28",
+  "equal": false,
+  "note": "rounded",
+  "book": false,
+  "careful": false
+ },
+ {
+  "kind": "roots and constants",
+  "prediction": "2π",
+  "reference": "2\\pi",
+  "equal": true,
+  "note": "Unicode letter",
+  "book": false,
+  "careful": true
+ },
+ {
+  "kind": "powers",
+  "prediction": "2^{10}",
+  "reference": "1024",
+  "equal": true,
+  "note": "",
+  "book": true,
+  "careful": true
+ },
+ {
+  "kind": "powers",
+  "prediction": "2^10",
+  "reference": "1024",
+  "equal": true,
+  "note": "no braces",
+  "book": true,
+  "careful": true
+ },
+ {
+  "kind": "powers",
+  "prediction": "x²",
+  "reference": "x^2",
+  "equal": true,
+  "note": "superscript character",
+  "book": true,
+  "careful": true
+ },
+ {
+  "kind": "powers",
+  "prediction": "x^2",
+  "reference": "x^3",
+  "equal": false,
+  "note": "",
+  "book": false,
+  "careful": false
+ },
+ {
+  "kind": "powers",
+  "prediction": "2^{200}",
+  "reference": "2^{201}",
+  "equal": false,
+  "note": "",
+  "book": false,
+  "careful": false
+ },
+ {
+  "kind": "algebra",
+  "prediction": "x^2+2x+1",
+  "reference": "(x+1)^2",
+  "equal": true,
+  "note": "",
+  "book": true,
+  "careful": true
+ },
+ {
+  "kind": "algebra",
+  "prediction": "ab+2a+5b+10",
+  "reference": "(a+5)(b+2)",
+  "equal": true,
+  "note": "",
+  "book": true,
+  "careful": true
+ },
+ {
+  "kind": "algebra",
+  "prediction": "q - p",
+  "reference": "p - q",
+  "equal": false,
+  "note": "",
+  "book": false,
+  "careful": false
+ },
+ {
+  "kind": "algebra",
+  "prediction": "2k+2",
+  "reference": "2(k+1)",
+  "equal": true,
+  "note": "",
+  "book": true,
+  "careful": true
+ },
+ {
+  "kind": "algebra",
+  "prediction": "3R^2",
+  "reference": "3r^2",
+  "equal": false,
+  "note": "capital and small letters are different variables",
+  "book": true,
+  "careful": false
+ },
+ {
+  "kind": "algebra",
+  "prediction": "3+4i",
+  "reference": "4i+3",
+  "equal": true,
+  "note": "complex number",
+  "book": true,
+  "careful": true
+ },
+ {
+  "kind": "algebra",
+  "prediction": "\\frac{9a+11}{20}",
+  "reference": "\\frac{11+9a}{20}",
+  "equal": true,
+  "note": "",
+  "book": true,
+  "careful": true
+ },
+ {
+  "kind": "algebra",
+  "prediction": "\\cot x",
+  "reference": "\\frac{\\cos x}{\\sin x}",
+  "equal": true,
+  "note": "",
+  "book": false,
+  "careful": true
+ },
+ {
+  "kind": "units",
+  "prediction": "5\\text{ cm}",
+  "reference": "5",
+  "equal": true,
+  "note": "",
+  "book": false,
+  "careful": true
+ },
+ {
+  "kind": "units",
+  "prediction": "5 cm",
+  "reference": "5",
+  "equal": true,
+  "note": "unit in plain text",
+  "book": false,
+  "careful": true
+ },
+ {
+  "kind": "units",
+  "prediction": "90^\\circ",
+  "reference": "90",
+  "equal": true,
+  "note": "",
+  "book": true,
+  "careful": true
+ },
+ {
+  "kind": "units",
+  "prediction": "90 degrees",
+  "reference": "90^\\circ",
+  "equal": true,
+  "note": "",
+  "book": false,
+  "careful": true
+ },
+ {
+  "kind": "units",
+  "prediction": "864\\text{ square inches}",
+  "reference": "864 \\mbox{ inches}^2",
+  "equal": true,
+  "note": "",
+  "book": false,
+  "careful": true
+ },
+ {
+  "kind": "units",
+  "prediction": "5\\text{ m}",
+  "reference": "5\\text{ cm}",
+  "equal": false,
+  "note": "different units",
+  "book": false,
+  "careful": true
+ },
+ {
+  "kind": "units",
+  "prediction": "\\$18.90",
+  "reference": "18.90",
+  "equal": true,
+  "note": "dollar sign",
+  "book": false,
+  "careful": true
+ },
+ {
+  "kind": "units",
+  "prediction": "50\\%",
+  "reference": "50",
+  "equal": true,
+  "note": "percent sign left out",
+  "book": true,
+  "careful": true
+ },
+ {
+  "kind": "units",
+  "prediction": "50\\%",
+  "reference": "0.5",
+  "equal": true,
+  "note": "",
+  "book": false,
+  "careful": true
+ },
+ {
+  "kind": "units",
+  "prediction": "50\\%",
+  "reference": "5",
+  "equal": false,
+  "note": "",
+  "book": false,
+  "careful": false
+ },
+ {
+  "kind": "tuples and intervals",
+  "prediction": "(1,2)",
+  "reference": "( 1, 2 )",
+  "equal": true,
+  "note": "",
+  "book": true,
+  "careful": true
+ },
+ {
+  "kind": "tuples and intervals",
+  "prediction": "(2,1)",
+  "reference": "(1,2)",
+  "equal": false,
+  "note": "order matters",
+  "book": false,
+  "careful": false
+ },
+ {
+  "kind": "tuples and intervals",
+  "prediction": "[0,9]",
+  "reference": "(0,9)",
+  "equal": false,
+  "note": "closed or open interval",
+  "book": true,
+  "careful": false
+ },
+ {
+  "kind": "tuples and intervals",
+  "prediction": "\\left(\\frac{3}{5},\\frac{8}{3}\\right]",
+  "reference": "(0.6, \\frac{8}{3}]",
+  "equal": true,
+  "note": "",
+  "book": true,
+  "careful": true
+ },
+ {
+  "kind": "tuples and intervals",
+  "prediction": "(2,\\infty)",
+  "reference": "(2, +\\infty)",
+  "equal": true,
+  "note": "",
+  "book": false,
+  "careful": true
+ },
+ {
+  "kind": "tuples and intervals",
+  "prediction": "(1,2,3)",
+  "reference": "(1,2)",
+  "equal": false,
+  "note": "",
+  "book": false,
+  "careful": false
+ },
+ {
+  "kind": "tuples and intervals",
+  "prediction": "[-2,7]",
+  "reference": "x \\in [-2,7]",
+  "equal": true,
+  "note": "",
+  "book": false,
+  "careful": true
+ },
+ {
+  "kind": "sets",
+  "prediction": "-2, 1",
+  "reference": "1, -2",
+  "equal": true,
+  "note": "order does not matter",
+  "book": false,
+  "careful": true
+ },
+ {
+  "kind": "sets",
+  "prediction": "1, 2",
+  "reference": "1, 2, 3",
+  "equal": false,
+  "note": "one is missing",
+  "book": false,
+  "careful": false
+ },
+ {
+  "kind": "sets",
+  "prediction": "\\{1,2\\}",
+  "reference": "1, 2",
+  "equal": true,
+  "note": "",
+  "book": false,
+  "careful": true
+ },
+ {
+  "kind": "sets",
+  "prediction": "1+\\sqrt{19}, 1-\\sqrt{19}",
+  "reference": "1 \\pm \\sqrt{19}",
+  "equal": true,
+  "note": "both values of plus-minus",
+  "book": false,
+  "careful": true
+ },
+ {
+  "kind": "sets",
+  "prediction": "2 and 3",
+  "reference": "2, 3",
+  "equal": true,
+  "note": "",
+  "book": false,
+  "careful": true
+ },
+ {
+  "kind": "sets",
+  "prediction": "(3,\\infty) \\cup (-\\infty,2)",
+  "reference": "(-\\infty,2) \\cup (3,\\infty)",
+  "equal": true,
+  "note": "union in another order",
+  "book": false,
+  "careful": true
+ },
+ {
+  "kind": "matrices",
+  "prediction": "\\begin{pmatrix}1\\\\2\\end{pmatrix}",
+  "reference": "\\begin{pmatrix} 1 \\\\ 2 \\end{pmatrix}",
+  "equal": true,
+  "note": "only the spaces differ",
+  "book": false,
+  "careful": true
+ },
+ {
+  "kind": "matrices",
+  "prediction": "\\begin{pmatrix} 2 \\\\ 1 \\end{pmatrix}",
+  "reference": "\\begin{pmatrix} 1 \\\\ 2 \\end{pmatrix}",
+  "equal": false,
+  "note": "",
+  "book": false,
+  "careful": false
+ },
+ {
+  "kind": "matrices",
+  "prediction": "\\begin{pmatrix} 1 & 2 \\end{pmatrix}",
+  "reference": "\\begin{pmatrix} 1 \\\\ 2 \\end{pmatrix}",
+  "equal": false,
+  "note": "row and column",
+  "book": false,
+  "careful": false
+ },
+ {
+  "kind": "matrices",
+  "prediction": "\\begin{bmatrix} 0.5 \\\\ 2 \\end{bmatrix}",
+  "reference": "\\begin{pmatrix} 1/2 \\\\ 2 \\end{pmatrix}",
+  "equal": true,
+  "note": "another bracket style",
+  "book": false,
+  "careful": true
+ },
+ {
+  "kind": "equations",
+  "prediction": "x=5",
+  "reference": "5",
+  "equal": true,
+  "note": "",
+  "book": false,
+  "careful": true
+ },
+ {
+  "kind": "equations",
+  "prediction": "5",
+  "reference": "x=5",
+  "equal": true,
+  "note": "",
+  "book": false,
+  "careful": true
+ },
+ {
+  "kind": "equations",
+  "prediction": "2x-y+3=0",
+  "reference": "y = 2x + 3",
+  "equal": true,
+  "note": "the same line",
+  "book": false,
+  "careful": true
+ },
+ {
+  "kind": "equations",
+  "prediction": "y = 3x + 2",
+  "reference": "y = 2x + 3",
+  "equal": false,
+  "note": "",
+  "book": false,
+  "careful": false
+ },
+ {
+  "kind": "equations",
+  "prediction": "5 > x",
+  "reference": "x < 5",
+  "equal": true,
+  "note": "",
+  "book": false,
+  "careful": true
+ },
+ {
+  "kind": "equations",
+  "prediction": "x > 5",
+  "reference": "x < 5",
+  "equal": false,
+  "note": "",
+  "book": false,
+  "careful": false
+ },
+ {
+  "kind": "words",
+  "prediction": "\\text{Evelyn}",
+  "reference": "Evelyn",
+  "equal": true,
+  "note": "",
+  "book": true,
+  "careful": true
+ },
+ {
+  "kind": "words",
+  "prediction": "evelyn",
+  "reference": "\\text{Evelyn}",
+  "equal": true,
+  "note": "",
+  "book": true,
+  "careful": true
+ },
+ {
+  "kind": "words",
+  "prediction": "seat",
+  "reference": "\\text{east}",
+  "equal": false,
+  "note": "same letters, other word",
+  "book": true,
+  "careful": false
+ },
+ {
+  "kind": "words",
+  "prediction": "no",
+  "reference": "on",
+  "equal": false,
+  "note": "same letters, other word",
+  "book": true,
+  "careful": false
+ },
+ {
+  "kind": "words",
+  "prediction": "odd",
+  "reference": "\\text{even}",
+  "equal": false,
+  "note": "",
+  "book": false,
+  "careful": false
+ },
+ {
+  "kind": "words",
+  "prediction": "(C)",
+  "reference": "\\text{(C)}",
+  "equal": true,
+  "note": "",
+  "book": true,
+  "careful": true
+ },
+ {
+  "kind": "words",
+  "prediction": "C",
+  "reference": "\\text{(C)}",
+  "equal": true,
+  "note": "",
+  "book": true,
+  "careful": true
+ },
+ {
+  "kind": "words",
+  "prediction": "B",
+  "reference": "\\text{(C)}",
+  "equal": false,
+  "note": "",
+  "book": false,
+  "careful": false
+ },
+ {
+  "kind": "number bases",
+  "prediction": "204_5",
+  "reference": "204_{5}",
+  "equal": true,
+  "note": "",
+  "book": true,
+  "careful": true
+ },
+ {
+  "kind": "number bases",
+  "prediction": "204",
+  "reference": "204_5",
+  "equal": true,
+  "note": "the question names the base",
+  "book": false,
+  "careful": true
+ },
+ {
+  "kind": "number bases",
+  "prediction": "204_6",
+  "reference": "204_5",
+  "equal": false,
+  "note": "",
+  "book": false,
+  "careful": false
+ },
+ {
+  "kind": "number bases",
+  "prediction": "10101_2",
+  "reference": "101012",
+  "equal": false,
+  "note": "Python reads the underscore as a separator",
+  "book": true,
+  "careful": false
+ },
+ {
+  "kind": "broken or hostile",
+  "prediction": "\\frac{1}{",
+  "reference": "\\frac{1}{2}",
+  "equal": false,
+  "note": "cut off",
+  "book": false,
+  "careful": false
+ },
+ {
+  "kind": "broken or hostile",
+  "prediction": "",
+  "reference": "5",
+  "equal": false,
+  "note": "empty",
+  "book": false,
+  "careful": false
+ },
+ {
+  "kind": "broken or hostile",
+  "prediction": "((((",
+  "reference": "5",
+  "equal": false,
+  "note": "",
+  "book": false,
+  "careful": false
+ },
+ {
+  "kind": "broken or hostile",
+  "prediction": "9**9**9**9",
+  "reference": "5",
+  "equal": false,
+  "note": "too large to compute",
+  "book": false,
+  "careful": false
+ },
+ {
+  "kind": "broken or hostile",
+  "prediction": "The answer is 5.",
+  "reference": "5",
+  "equal": false,
+  "note": "a sentence; extraction should have found the number",
+  "book": false,
+  "careful": false
+ },
+ {
+  "kind": "broken or hostile",
+  "prediction": "__import__('os').getcwd()",
+  "reference": "5",
+  "equal": false,
+  "note": "Python code",
+  "book": false,
+  "careful": false
+ },
+ {
+  "kind": "broken or hostile",
+  "prediction": "exec(chr(49))",
+  "reference": "1",
+  "equal": false,
+  "note": "Python code without quotes",
+  "book": false,
+  "careful": false
+ }
+]

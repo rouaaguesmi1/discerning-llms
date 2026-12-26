@@ -1,0 +1,54 @@
+# --- The book is copyrighted. Never commit it or text extracted from it. ---
+*.pdf
+*.epub
+book/
+book_text/
+extracted_text/
+
+# --- Model weights and checkpoints ---
+# No bare "models/" rule here: it would also hide the package folder discerning_llms/models/.
+*.pth
+*.pt
+*.ckpt
+*.safetensors
+*.gguf
+checkpoints/
+
+# --- Datasets: MATH problems and anything that quotes them stay out of Git ---
+# Exact file names on purpose: a pattern like math500*.json would also hide our own result files.
+/data/
+math500_test.json
+math_new50_exercise.json
+math_train.json
+math_full_minus_math500.json
+deepseek-r1-math-*.json
+qwen3-235b-a22b-math-*.json
+
+# --- Local experiment output. Runs are saved outside the repository, so these rules are a safety net.
+# Small approved results go in experiments/results/. ---
+/experiments/runs/
+answers.jsonl
+
+# --- Secrets ---
+.env
+.env.*
+!.env.example
+
+# --- Python and Jupyter ---
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+.cache/
+
+# --- Editors and operating systems ---
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
