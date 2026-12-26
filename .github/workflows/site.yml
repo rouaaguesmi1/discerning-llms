@@ -1,0 +1,77 @@
+# Tests every push. Publishes the website from main, and only if every check passes.
+#
+# Nothing is published while the repository is private. To publish for the first time:
+#   1. make the repository public (GitHub Pages needs that on the free plan)
+#   2. Settings > Pages > Build and deployment > Source: GitHub Actions
+#   3. Actions > "Tests and website" > Run workflow
+name: Tests and website
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: pyproject.toml
+      - uses: actions/setup-node@v6
+        with:
+          node-version: "24"
+      - name: Install (PyTorch without GPU support)
+        run: |
+          pip install torch --index-url https://download.pytorch.org/whl/cpu
+          pip install -e ".[test,site,notebooks]"
+          playwright install --with-deps chromium
+      - name: Tests, offline and without model weights
+        id: tests
+        shell: bash
+        run: python -m pytest -ra --tb=short | tee tests.log
+      - name: Show which tests failed, also to people who are not logged in
+        if: failure() && steps.tests.outcome == 'failure'
+        run: |
+          grep -E "^(FAILED|ERROR) " tests.log | head -9 | sed 's/^/::error title=Test::/'
+          grep -E "^E  " tests.log | head -9 | sed 's/^/::warning title=Reason::/'
+          echo "::notice title=Machine::$(nproc) processors, $(lscpu | sed -n 's/^Model name: *//p')"
+      - name: Generated files belong to their sources
+        run: |
+          python scripts/build_study_assets.py --check
+          python scripts/summaries.py
+          python scripts/report_results.py --check
+          python scripts/build_site.py --check
+      - name: Collect the static files
+        run: |
+          mkdir _site
+          cp -r site/index.html site/book.html site/kb.json site/assets site/data _site/
+      - uses: actions/upload-pages-artifact@v5
+        if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request' && !github.event.repository.private
+        with:
+          path: _site
+
+  publish:
+    needs: check
+    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request' && !github.event.repository.private
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    concurrency:
+      group: pages
+      cancel-in-progress: false
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v5
